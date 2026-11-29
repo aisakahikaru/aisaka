@@ -52,7 +52,7 @@
       "title": "スキンクリア クレンズ オイル 350mL｜使い方・香り・つめかえ用の仕様",
       "status": "published",
       "created_at": "2026-09-25T00:22:59+09:00",
-      "updated_at": "2026-11-25T10:05:32+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-07T10:00:05+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -61,7 +61,7 @@
         "../../../products/beauty/attenir-10000250/",
         "../../../products/beauty/cetaphil-official-gkk-10000124/",
         "../../../products/beauty/rakuten24-11254138/",
-        "../../../products/mens-beauty/suntorywellness-10000443/"
+        "../../../products/beauty/sk-ii-10003011/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -718,7 +718,7 @@
       "title": "はぐくみ太郎 こっそり鉄分｜使い方と原材料",
       "status": "published",
       "created_at": "2026-09-26T10:02:16+09:00",
-      "updated_at": "2026-11-23T10:00:07+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-23T10:00:07+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -727,7 +727,7 @@
         "../../../products/food/kyowashokken-10000095/",
         "../../../products/baby/yamabikoya-10000344/",
         "../../../products/food/sunao-syokudou-10001311/",
-        "../../../products/baby/netbaby-10028658/"
+        "../../../products/food/apro916-10000035/"
       ],
       "review_changes": 5,
       "missing_count": 0,
@@ -1325,16 +1325,16 @@
       "title": "マナラ ホットクレンジングゲル マッサージプラス｜使い方と商品情報",
       "status": "published",
       "created_at": "2026-09-26T10:13:05+09:00",
-      "updated_at": "2026-11-26T10:04:19+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-25T10:00:08+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/beauty/sk-ii-10003011/",
         "../../../products/beauty/aestura-japan-10000007/",
         "../../../products/beauty/larocheposay-10000116/",
-        "../../../products/beauty/cetaphil-official-gkk-10000127/",
-        "../../../products/mens-beauty/suntorywellness-10000443/"
+        "../../../products/beauty/cetaphil-official-gkk-10000127/"
       ],
       "review_changes": 5,
       "missing_count": 0,
@@ -1456,16 +1456,16 @@
       "title": "Yunth 生ビタミンC美白美容液｜成分・使い方・個包装",
       "status": "published",
       "created_at": "2026-09-27T10:02:13+09:00",
-      "updated_at": "2026-11-26T10:04:19+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-15T10:00:11+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 4,
       "related": [
+        "../../../products/beauty/sk-ii-10003011/",
         "../../../products/beauty/aestura-japan-10000007/",
         "../../../products/beauty/larocheposay-10000116/",
-        "../../../products/beauty/cetaphil-official-gkk-10000127/",
-        "../../../products/beauty/cetaphil-official-gkk-10000124/"
+        "../../../products/beauty/cetaphil-official-gkk-10000127/"
       ],
       "review_changes": 5,
       "missing_count": 0,
@@ -1586,7 +1586,7 @@
       "title": "令和8年産 福島県産ひとめぼれ白米｜5kg袋でお届け",
       "status": "published",
       "created_at": "2026-09-27T10:04:26+09:00",
-      "updated_at": "2026-11-16T10:00:05+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-16T10:00:05+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -1595,7 +1595,7 @@
         "../../../products/food/jcrops-10000347/",
         "../../../products/food/komatirain-10000001/",
         "../../../products/food/kawasaki-beikoku-10000016/",
-        "../../../products/food/kumamoto-food-10003339/"
+        "../../../products/food/fuchigami-10000074/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -2585,7 +2585,7 @@
       "title": "BAMBI WATER スタイルナイトブラ｜サイズ・素材・着用方法",
       "status": "published",
       "created_at": "2026-09-28T10:10:01+09:00",
-      "updated_at": "2026-11-24T10:07:21+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-02T10:00:11+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -2593,8 +2593,8 @@
       "related": [
         "../../../products/fashion/sockkobe-10011322/",
         "../../../products/fashion/gunze-10039151/",
-        "../../../products/fashion/linoulu-10000507/",
-        "../../../products/fashion/linoulu-10000506/"
+        "../../../products/fashion/tu-hacci-10004895/",
+        "../../../products/fashion/linoulu-10000507/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -2850,7 +2850,7 @@
       "title": "綿コットンのハイウエストショーツ｜サイズ・仕様の確認ポイント",
       "status": "published",
       "created_at": "2026-09-29T10:03:35+09:00",
-      "updated_at": "2026-11-24T10:07:21+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-11T10:00:11+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -2858,8 +2858,8 @@
       "related": [
         "../../../products/fashion/sockkobe-10011322/",
         "../../../products/fashion/gunze-10039151/",
-        "../../../products/fashion/bradelisny-10001848/",
-        "../../../products/fashion/evercloset-10000048/"
+        "../../../products/fashion/tu-hacci-10005040/",
+        "../../../products/fashion/bradelisny-10001848/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -4312,8 +4312,8 @@
       "title": "ザプロ ホエイプロテイン 1kg｜フレーバー・内容量と保存方法",
       "status": "published",
       "created_at": "2026-10-01T10:05:56+09:00",
-      "updated_at": "2026-11-18T10:04:25+09:00",
-      "last_checked_at": "2026-10-31T10:00:03+09:00",
+      "updated_at": "2026-11-29T10:00:15+09:00",
+      "last_checked_at": "2026-11-29T10:00:15+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
@@ -4379,8 +4379,8 @@
       "title": "EENOUR ゴルフレーザー距離計 U800+/U1000PRO+の仕様と違い",
       "status": "published",
       "created_at": "2026-10-01T10:08:08+09:00",
-      "updated_at": "2026-11-21T10:04:46+09:00",
-      "last_checked_at": "2026-10-31T10:00:05+09:00",
+      "updated_at": "2026-11-29T10:00:16+09:00",
+      "last_checked_at": "2026-11-29T10:00:16+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 0,
@@ -4778,7 +4778,7 @@
       "title": "熊本県産ヒノヒカリ10kg｜白米・無洗米と保存方法",
       "status": "published",
       "created_at": "2026-10-02T10:01:55+09:00",
-      "updated_at": "2026-11-14T10:04:34+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-04T10:00:16+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -4786,8 +4786,8 @@
       "related": [
         "../../../products/food/hseason-10000260/",
         "../../../products/food/irisplaza-r-10170526/",
-        "../../../products/food/kumamoto-food-10003339/",
-        "../../../products/food/kouragumi-10000004/"
+        "../../../products/food/fuchigami-10000074/",
+        "../../../products/food/kumamoto-food-10003339/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -5189,7 +5189,7 @@
       "title": "はあちゅう×welleg ハンズフリースニーカーのサイズ感と特徴",
       "status": "published",
       "created_at": "2026-10-02T10:10:10+09:00",
-      "updated_at": "2026-11-24T10:07:21+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-05T10:00:11+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -5197,8 +5197,8 @@
       "related": [
         "../../../products/fashion/renfrojapan-10000086/",
         "../../../products/fashion/renfrojapan-10000244/",
-        "../../../products/fashion/linoulu-10000507/",
-        "../../../products/fashion/bradelisny-10001848/"
+        "../../../products/fashion/tu-hacci-10005040/",
+        "../../../products/fashion/linoulu-10000507/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -5255,7 +5255,7 @@
       "title": "プリュ シートマスク2点セット｜選べる商品と枚数",
       "status": "published",
       "created_at": "2026-10-02T10:11:21+09:00",
-      "updated_at": "2026-11-25T10:05:31+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-05T10:00:12+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -5264,7 +5264,7 @@
         "../../../products/beauty/aestura-japan-10000007/",
         "../../../products/beauty/cetaphil-official-gkk-10000124/",
         "../../../products/beauty/rakuten24-11254138/",
-        "../../../products/mens-beauty/suntorywellness-10000443/"
+        "../../../products/beauty/sk-ii-10003011/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -6116,7 +6116,7 @@
       "title": "令和8年産 秋田県産あきたこまち｜容量・小分け・送料",
       "status": "published",
       "created_at": "2026-10-04T10:02:17+09:00",
-      "updated_at": "2026-11-13T10:00:09+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-13T10:00:09+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -6125,7 +6125,7 @@
         "../../../products/food/jcrops-10001511/",
         "../../../products/food/jcrops-10000347/",
         "../../../products/food/kawasaki-beikoku-10000016/",
-        "../../../products/food/kumamoto-food-10003339/"
+        "../../../products/food/fuchigami-10000074/"
       ],
       "review_changes": 5,
       "missing_count": 0,
@@ -7189,16 +7189,16 @@
       "title": "AESTURA アトバリア 365 クリーム｜成分・容量と特徴",
       "status": "published",
       "created_at": "2026-10-05T10:10:45+09:00",
-      "updated_at": "2026-11-25T10:05:31+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-18T10:00:09+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/beauty/sk-ii-10003011/",
         "../../../products/beauty/cetaphil-official-gkk-10000124/",
         "../../../products/beauty/rakuten24-11254138/",
-        "../../../products/beauty/larocheposay-10000039/",
-        "../../../products/beauty/anuajapan-10000361/"
+        "../../../products/beauty/larocheposay-10000039/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -7320,7 +7320,7 @@
       "title": "カシュクールレース脇高ブラ｜サイズ・仕様と選び方",
       "status": "published",
       "created_at": "2026-10-05T10:14:04+09:00",
-      "updated_at": "2026-11-18T10:00:12+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-18T10:00:12+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -7329,7 +7329,7 @@
         "../../../products/fashion/linoulu-10000507/",
         "../../../products/food/ringerhut-10000331/",
         "../../../products/baby/yokadoh-shop-10000257/",
-        "../../../products/fashion/linoulu-10000506/"
+        "../../../products/fashion/tu-hacci-10004895/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -8139,7 +8139,7 @@
       "title": "山形県産あきたこまち無洗米10kg｜内容量と保存方法",
       "status": "published",
       "created_at": "2026-10-07T10:02:25+09:00",
-      "updated_at": "2026-11-25T10:00:11+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-25T10:00:11+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -8147,8 +8147,8 @@
       "related": [
         "../../../products/food/fuchigami-10000003/",
         "../../../products/food/irisplaza-r-10170526/",
-        "../../../products/food/kumamoto-food-10003339/",
-        "../../../products/food/kouragumi-10000004/"
+        "../../../products/food/fuchigami-10000074/",
+        "../../../products/food/kumamoto-food-10003339/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -9486,16 +9486,16 @@
       "title": "ダルバ ホワイトトリュフスプレーセラム｜容量・成分表示",
       "status": "published",
       "created_at": "2026-10-09T10:02:23+09:00",
-      "updated_at": "2026-11-22T10:04:23+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-02T10:00:15+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/beauty/sk-ii-10003011/",
         "../../../products/beauty/yunth-10000000/",
         "../../../products/beauty/aestura-japan-10000007/",
-        "../../../products/beauty/larocheposay-10000116/",
-        "../../../products/beauty/kiehls-10000083/"
+        "../../../products/beauty/larocheposay-10000116/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -9751,16 +9751,16 @@
       "title": "背ワタなし特大むきえび2kg前後｜内容量・解凍方法を確認",
       "status": "published",
       "created_at": "2026-10-09T10:07:36+09:00",
-      "updated_at": "2026-11-14T10:04:33+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-04T10:00:05+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 5,
       "related": [
         "../../../products/food/kouragumi-10000855/",
+        "../../../products/food/apro916-10000035/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/ringerhut-10000331/",
-        "../../../products/food/sanwa-junkei-10000571/"
+        "../../../products/food/ringerhut-10000331/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -9949,16 +9949,16 @@
       "title": "ディセンシア リンクルO／L コンセントレート｜特徴と使い方",
       "status": "published",
       "created_at": "2026-10-09T10:10:55+09:00",
-      "updated_at": "2026-11-26T10:04:19+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-04T10:00:10+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 6,
       "related": [
+        "../../../products/beauty/sk-ii-10003011/",
         "../../../products/beauty/aestura-japan-10000007/",
         "../../../products/beauty/larocheposay-10000116/",
-        "../../../products/beauty/cetaphil-official-gkk-10000127/",
-        "../../../products/beauty/cetaphil-official-gkk-10000124/"
+        "../../../products/beauty/cetaphil-official-gkk-10000127/"
       ],
       "review_changes": 5,
       "missing_count": 0,
@@ -10719,16 +10719,16 @@
       "title": "ドクターケイの角質ケア泡洗顔｜使い方と詰め替えを確認",
       "status": "published",
       "created_at": "2026-10-10T10:13:58+09:00",
-      "updated_at": "2026-11-25T10:05:31+09:00",
+      "updated_at": "2026-11-29T10:04:58+09:00",
       "last_checked_at": "2026-11-06T10:00:18+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 1,
       "related": [
+        "../../../products/beauty/sk-ii-10003011/",
         "../../../products/beauty/cetaphil-official-gkk-10000124/",
         "../../../products/beauty/rakuten24-11254138/",
-        "../../../products/beauty/larocheposay-10000039/",
-        "../../../products/beauty/anuajapan-10000361/"
+        "../../../products/beauty/larocheposay-10000039/"
       ],
       "review_changes": 5,
       "missing_count": 0,
@@ -12839,16 +12839,16 @@
       "title": "ブライダルインナー4点セット｜背中開きドレス向け・サイズとセット内容",
       "status": "published",
       "created_at": "2026-10-13T10:15:27+09:00",
-      "updated_at": "2026-11-25T10:05:31+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-13T10:00:07+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
       "related": [
         "../../../products/fashion/gunze-10027618/",
+        "../../../products/fashion/tu-hacci-10005040/",
         "../../../products/fashion/linoulu-10000507/",
-        "../../../products/fashion/bradelisny-10001848/",
-        "../../../products/fashion/evercloset-10000048/"
+        "../../../products/fashion/bradelisny-10001848/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -16572,16 +16572,16 @@
       "title": "ママふわ授乳ブラのサイズ・授乳方法・素材を確認",
       "status": "published",
       "created_at": "2026-10-19T10:07:55+09:00",
-      "updated_at": "2026-11-26T10:00:07+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-26T10:00:07+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 3,
       "related": [
+        "../../../products/fashion/tu-hacci-10004413/",
         "../../../products/baby/yokadoh-shop-10000257/",
         "../../../products/fashion/linoulu-10000506/",
-        "../../../products/fashion/bambi-water-10000063/",
-        "../../../products/baby/sanchya-10066321/"
+        "../../../products/fashion/bambi-water-10000063/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -16980,16 +16980,16 @@
       "title": "キールズ レチノール美容液｜容量・セット内容の確認ポイント",
       "status": "published",
       "created_at": "2026-10-20T10:02:58+09:00",
-      "updated_at": "2026-11-28T10:00:05+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-28T10:00:05+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/beauty/sk-ii-10003011/",
         "../../../products/beauty/yunth-10000000/",
         "../../../products/beauty/aestura-japan-10000007/",
-        "../../../products/beauty/larocheposay-10000116/",
-        "../../../products/beauty/cetaphil-official-gkk-10000127/"
+        "../../../products/beauty/larocheposay-10000116/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -17112,16 +17112,16 @@
       "title": "アスタリフト ホワイト ジェリー アクアリスタ｜成分・内容量を確認",
       "status": "published",
       "created_at": "2026-10-20T10:05:47+09:00",
-      "updated_at": "2026-11-28T10:00:07+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-28T10:00:07+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
       "related": [
         "../../../products/beauty/velus-10000119/",
+        "../../../products/beauty/fujifilm-h-10000000/",
         "../../../products/beauty/yunth-10000000/",
-        "../../../products/beauty/yayoi-cosme-10014729/",
-        "../../../products/beauty/aestura-japan-10000007/"
+        "../../../products/beauty/yayoi-cosme-10014729/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -17179,8 +17179,8 @@
       "title": "パンパース おしりふき 肌へのいちばん｜枚数・素材・使い方",
       "status": "published",
       "created_at": "2026-10-20T10:07:01+09:00",
-      "updated_at": "2026-11-18T10:04:24+09:00",
-      "last_checked_at": "2026-10-20T10:07:01+09:00",
+      "updated_at": "2026-11-29T10:00:03+09:00",
+      "last_checked_at": "2026-11-29T10:00:03+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
@@ -17190,7 +17190,8 @@
         "../../../products/baby/lecdirect-10001749/",
         "../../../products/baby/netbaby-10028506/"
       ],
-      "review_changes": 4
+      "review_changes": 4,
+      "missing_count": 1
     },
     "shopishizuka:10001737": {
       "item_code": "shopishizuka:10001737",
@@ -17243,8 +17244,8 @@
       "title": "セラベイク パウンドケーキ型M｜サイズ・対応機器・注意点",
       "status": "published",
       "created_at": "2026-10-20T10:08:24+09:00",
-      "updated_at": "2026-11-05T10:04:36+09:00",
-      "last_checked_at": "2026-10-20T10:08:24+09:00",
+      "updated_at": "2026-11-29T10:00:05+09:00",
+      "last_checked_at": "2026-11-29T10:00:05+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 0,
@@ -17254,7 +17255,8 @@
         "../../../products/kitchen/scope-10005932/",
         "../../../products/kitchen/plywood-10017400/"
       ],
-      "review_changes": 3
+      "review_changes": 3,
+      "missing_count": 1
     },
     "bijinlabo:10000710": {
       "item_code": "bijinlabo:10000710",
@@ -17307,8 +17309,8 @@
       "title": "ルプルプ ヘアカラートリートメント｜色選び・使い方・回数を確認",
       "status": "published",
       "created_at": "2026-10-20T10:10:15+09:00",
-      "updated_at": "2026-11-23T10:05:04+09:00",
-      "last_checked_at": "2026-10-20T10:10:15+09:00",
+      "updated_at": "2026-11-29T10:00:06+09:00",
+      "last_checked_at": "2026-11-29T10:00:06+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
@@ -17318,7 +17320,8 @@
         "../../../products/haircare/sakurap-10005223/",
         "../../../products/haircare/kerastase-varie-10000005/"
       ],
-      "review_changes": 4
+      "review_changes": 4,
+      "missing_count": 1
     },
     "keitai:10814347": {
       "item_code": "keitai:10814347",
@@ -17326,7 +17329,7 @@
       "item_name": "iFace 公式 iphone 18Pro ケース 18ProMax iPhone17 ケース 17e 17Pro 17ProMax Air iPhone16 16Pro 16e 16Plus 16ProMax iPhone15 14 13 Reflection 強化ガラス クリアケース 【 ストラップホール iphoneケース スマホケース 透明 クリア 耐衝撃 】",
       "display_name": "iFace Reflection 強化ガラスクリアケース",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pj8xo.dogkm3ac.g00pj8xo.dogkna7d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkeitai%2F41-979%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkeitai%2Fi%2F10814347%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pj8xo.dogkm3ac.g00pj8xo.dogkna7d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkeitai%2F41-979%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pj8xo.dogkm3ac.g00pj8xo.dogkna7d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkeitai%2F41-979%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkeitai%2Fi%2F10814347%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "pc-smartphone",
       "category_label": "PC・スマホ周辺機器",
       "keyword": "",
@@ -17372,8 +17375,8 @@
       "title": "iFace Reflection 強化ガラスクリアケース｜対応機種・カラー・仕様",
       "status": "published",
       "created_at": "2026-10-20T10:12:30+09:00",
-      "updated_at": "2026-11-13T10:05:33+09:00",
-      "last_checked_at": "2026-10-20T10:12:30+09:00",
+      "updated_at": "2026-11-29T10:00:08+09:00",
+      "last_checked_at": "2026-11-29T10:00:08+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
@@ -17383,7 +17386,9 @@
         "../../../products/pc-smartphone/anker-10001908/",
         "../../../products/pc-smartphone/gracevally-10000003/"
       ],
-      "review_changes": 4
+      "review_changes": 4,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "speed:10022288": {
       "item_code": "speed:10022288",
@@ -17391,7 +17396,7 @@
       "item_name": "オプティマム ニュートリション ゴールドスタンダード 100%ホエイ プロテイン 2.27kg (5LB) 選べる10フレーバー以上 Optimum Nutrition Gold Standard 100%Whey【グローバルver】",
       "display_name": "ゴールドスタンダード 100%ホエイ プロテイン 2.27kg",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00ppq7o.dogkm3d6.g00ppq7o.dogknc08/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fspeed%2F4000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fspeed%2Fi%2F10022288%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00ppq7o.dogkm3d6.g00ppq7o.dogknc08/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fspeed%2F4000%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00ppq7o.dogkm3d6.g00ppq7o.dogknc08/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fspeed%2F4000%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fspeed%2Fi%2F10022288%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "sports-outdoor",
       "category_label": "スポーツ・アウトドア",
       "keyword": "",
@@ -17436,8 +17441,8 @@
       "title": "ゴールドスタンダード 100%ホエイ プロテイン 2.27kg｜グローバルverの味と成分",
       "status": "published",
       "created_at": "2026-10-20T10:14:20+09:00",
-      "updated_at": "2026-11-24T10:07:20+09:00",
-      "last_checked_at": "2026-10-20T10:14:20+09:00",
+      "updated_at": "2026-11-29T10:00:10+09:00",
+      "last_checked_at": "2026-11-29T10:00:10+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 3,
@@ -17447,7 +17452,9 @@
         "../../../products/health/kyowashokken-10000081/",
         "../../../products/health/sp100-10000389/"
       ],
-      "review_changes": 3
+      "review_changes": 3,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "tansu:10043682": {
       "item_code": "tansu:10043682",
@@ -17455,7 +17462,7 @@
       "item_name": "超極厚20cm 「純」高反発(R) マットレス へたりにくい 高密度30D 硬め 230N 厚め 三つ折り or 一体型 エコテックス ベッドマット ベッドマットレス 分厚い 高反発マットレス 20cm 折りたたみ シングル セミダブル ダブル クイーン キング",
       "display_name": "高反発マットレス 20cm",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00ppglo.dogkm346.g00ppglo.dogkn969/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftansu%2F13810075%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftansu%2Fi%2F10043682%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00ppglo.dogkm346.g00ppglo.dogkn969/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftansu%2F13810075%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00ppglo.dogkm346.g00ppglo.dogkn969/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftansu%2F13810075%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftansu%2Fi%2F10043682%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "interior",
       "category_label": "収納・インテリア",
       "keyword": "",
@@ -17503,8 +17510,8 @@
       "title": "高反発マットレス20cmの仕様と選び方｜230N・三つ折りと一体型",
       "status": "published",
       "created_at": "2026-10-20T10:15:50+09:00",
-      "updated_at": "2026-11-10T10:05:14+09:00",
-      "last_checked_at": "2026-10-20T10:15:50+09:00",
+      "updated_at": "2026-11-29T10:00:11+09:00",
+      "last_checked_at": "2026-11-29T10:00:11+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 2,
@@ -17514,7 +17521,9 @@
         "../../../products/interior/dondon-10001821/",
         "../../../products/health/luckyspread-10000001/"
       ],
-      "review_changes": 4
+      "review_changes": 4,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "libetee:10000012": {
       "item_code": "libetee:10000012",
@@ -17522,7 +17531,7 @@
       "item_name": "【ヒルナンデス紹介★楽天1位】地上波テレビ出演 スーツケース キャリーケース 永久保証 機内持ち込み フロントオープン キャスターロック 軽量 静音 ドリンクホルダー USBポート 多機能 Libetee リベティ 出張 旅行 翌日配送",
       "display_name": "スーツケース キャリーケース フロントオープン",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00u60ao.dogkmd0f.g00u60ao.dogkn89a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flibetee%2Fsuitcase01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flibetee%2Fi%2F10000012%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00u60ao.dogkmd0f.g00u60ao.dogkn89a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flibetee%2Fsuitcase01%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00u60ao.dogkmd0f.g00u60ao.dogkn89a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flibetee%2Fsuitcase01%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flibetee%2Fi%2F10000012%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "fashion",
       "category_label": "ファッション小物",
       "keyword": "",
@@ -17567,8 +17576,8 @@
       "title": "フロントオープンスーツケースのサイズ・機能・保証条件",
       "status": "published",
       "created_at": "2026-10-20T10:18:07+09:00",
-      "updated_at": "2026-11-13T10:05:33+09:00",
-      "last_checked_at": "2026-10-20T10:18:07+09:00",
+      "updated_at": "2026-11-29T10:00:14+09:00",
+      "last_checked_at": "2026-11-29T10:00:14+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 2,
@@ -17578,7 +17587,9 @@
         "../../../products/fashion/excitech-10000320/",
         "../../../products/pc-smartphone/hitidear-10000115/"
       ],
-      "review_changes": 4
+      "review_changes": 4,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "bradelisny:10001848": {
       "item_code": "bradelisny:10001848",
@@ -17629,16 +17640,16 @@
       "title": "ブラデリスハグミーブラレットの仕様とサイズ選びのポイント",
       "status": "published",
       "created_at": "2026-10-31T10:01:25+09:00",
-      "updated_at": "2026-11-24T10:07:20+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-10-31T10:01:25+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 1,
       "related": [
+        "../../../products/fashion/tu-hacci-10004895/",
         "../../../products/fashion/bambi-water-10000063/",
         "../../../products/fashion/linoulu-10000507/",
-        "../../../products/fashion/linoulu-10000506/",
-        "../../../products/fashion/gunze-10039151/"
+        "../../../products/fashion/linoulu-10000506/"
       ],
       "review_changes": 1
     },
@@ -18783,14 +18794,15 @@
       "title": "VARON オールインワンセラムの仕様と使い方を解説",
       "status": "published",
       "created_at": "2026-11-01T10:04:26+09:00",
-      "updated_at": "2026-11-20T10:04:47+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-01T10:04:26+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 3,
       "related": [
         "../../../products/beauty/larocheposay-10000039/",
-        "../../../products/fashion/adidas-10204230/"
+        "../../../products/fashion/adidas-10204230/",
+        "../../../products/beauty/sk-ii-10003011/"
       ],
       "review_changes": 2
     },
@@ -19682,16 +19694,16 @@
       "title": "ロゼット洗顔パスタ 海泥スムース 5本大容量の仕様と特徴",
       "status": "published",
       "created_at": "2026-11-04T10:02:56+09:00",
-      "updated_at": "2026-11-21T10:04:45+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-04T10:02:56+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 1,
       "related": [
+        "../../../products/beauty/sk-ii-10003011/",
         "../../../products/beauty/attenir-10000250/",
         "../../../products/beauty/fancl-shop-10009046/",
-        "../../../products/beauty/attenir-10000252/",
-        "../../../products/beauty/ito-ito-10000150/"
+        "../../../products/beauty/attenir-10000252/"
       ],
       "review_changes": 1
     },
@@ -19809,16 +19821,16 @@
       "title": "無洗米・白米が選べる令和8年産のお米の特徴と選び方",
       "status": "published",
       "created_at": "2026-11-04T10:04:18+09:00",
-      "updated_at": "2026-11-04T10:04:18+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-04T10:04:18+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 5,
       "related": [
+        "../../../products/food/fuchigami-10000074/",
         "../../../products/food/irisplaza-r-10170526/",
         "../../../products/food/jcrops-10001511/",
-        "../../../products/food/hseason-10000260/",
-        "../../../products/food/komatirain-10000001/"
+        "../../../products/food/hseason-10000260/"
       ],
       "review_changes": 1
     },
@@ -20191,7 +20203,7 @@
       "title": "エリクシール レチノパワー リンクルクリームの特長と選び方",
       "status": "published",
       "created_at": "2026-11-05T10:01:22+09:00",
-      "updated_at": "2026-11-25T10:05:31+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-05T10:01:22+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -20199,8 +20211,8 @@
       "related": [
         "../../../products/beauty/rakuten24-11254138/",
         "../../../products/beauty/cetaphil-official-gkk-10000124/",
-        "../../../products/mens-beauty/suntorywellness-10000443/",
-        "../../../products/beauty/attenir-10000250/"
+        "../../../products/beauty/sk-ii-10003011/",
+        "../../../products/mens-beauty/suntorywellness-10000443/"
       ],
       "review_changes": 2
     },
@@ -20383,16 +20395,16 @@
       "title": "北海道ルスツ産の新じゃがいも「とうや」9kgの特徴",
       "status": "published",
       "created_at": "2026-11-05T10:02:27+09:00",
-      "updated_at": "2026-11-23T10:05:04+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-05T10:02:27+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
       "related": [
         "../../../products/food/cerestbread-10000185/",
+        "../../../products/food/fuchigami-10000074/",
         "../../../products/food/lindt-chocolate-10002111/",
-        "../../../products/food/kaisenshop-10015621/",
-        "../../../products/food/kumamoto-food-10003339/"
+        "../../../products/food/kaisenshop-10015621/"
       ],
       "review_changes": 3
     },
@@ -20446,16 +20458,16 @@
       "title": "昼夜兼用ナイトブラの特徴と仕様を確認する",
       "status": "published",
       "created_at": "2026-11-05T10:02:48+09:00",
-      "updated_at": "2026-11-06T10:06:48+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-05T10:02:48+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 1,
       "related": [
         "../../../products/fashion/sockkobe-10014431/",
+        "../../../products/fashion/tu-hacci-10004413/",
         "../../../products/fashion/bambi-water-10000063/",
-        "../../../products/food/ringerhut-10000331/",
-        "../../../products/fashion/sockkobe-10011322/"
+        "../../../products/food/ringerhut-10000331/"
       ],
       "review_changes": 1
     },
@@ -21020,16 +21032,16 @@
       "title": "無添加の塩昆布『3袋セット塩昆布』の特徴と販売情報",
       "status": "published",
       "created_at": "2026-11-06T10:03:33+09:00",
-      "updated_at": "2026-11-26T10:04:18+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-06T10:03:33+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/food/apro916-10000035/",
         "../../../products/food/kyunan-10020444/",
         "../../../products/food/ringerhut-10000331/",
-        "../../../products/food/yuwaeru-10004175/",
-        "../../../products/food/nuthyougo-10000672/"
+        "../../../products/food/yuwaeru-10004175/"
       ],
       "review_changes": 1
     },
@@ -23490,16 +23502,16 @@
       "title": "ボナベンチュラ キャンバストートバッグのサイズ・仕様を比較",
       "status": "published",
       "created_at": "2026-11-10T10:01:27+09:00",
-      "updated_at": "2026-11-21T10:04:45+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-10T10:01:27+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/fashion/tu-hacci-10005040/",
         "../../../products/fashion/linoulu-10000507/",
         "../../../products/fashion/bradelisny-10001848/",
-        "../../../products/fashion/evercloset-10000048/",
-        "../../../products/fashion/b4u-shop-10002773/"
+        "../../../products/fashion/evercloset-10000048/"
       ],
       "review_changes": 2
     },
@@ -25520,16 +25532,16 @@
       "title": "むむむだし 鶏ガラスープの素 無添加の特徴と使い方",
       "status": "published",
       "created_at": "2026-11-13T10:02:02+09:00",
-      "updated_at": "2026-11-26T10:04:18+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-13T10:02:02+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/food/apro916-10000035/",
         "../../../products/food/kyunan-10020444/",
         "../../../products/food/yuwaeru-10004175/",
-        "../../../products/food/nuthyougo-10000672/",
-        "../../../products/health/kyunan-10001288/"
+        "../../../products/food/nuthyougo-10000672/"
       ],
       "review_changes": 3
     },
@@ -25727,7 +25739,7 @@
       "title": "スワリス 3wayベビーチェアの特徴とサイズ、仕様の確認",
       "status": "published",
       "created_at": "2026-11-13T10:03:22+09:00",
-      "updated_at": "2026-11-13T10:03:22+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-13T10:03:22+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -25736,7 +25748,7 @@
         "../../../products/baby/yamabikoya-10000344/",
         "../../../products/baby/kyowashokken-10000097/",
         "../../../products/food/ringerhut-10000331/",
-        "../../../products/food/kyowashokken-10000095/"
+        "../../../products/food/apro916-10000035/"
       ],
       "review_changes": 1
     },
@@ -26502,7 +26514,7 @@
       "title": "キャサリンコテージの脇ファスナー袴ワンピースの特徴と仕様",
       "status": "published",
       "created_at": "2026-11-14T10:03:53+09:00",
-      "updated_at": "2026-11-21T10:04:45+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-14T10:03:53+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -26511,7 +26523,7 @@
         "../../../products/fashion/evercloset-10000048/",
         "../../../products/baby/evercloset-10000015/",
         "../../../products/baby/devirockstore-10025656/",
-        "../../../products/fashion/linoulu-10000507/"
+        "../../../products/fashion/tu-hacci-10005040/"
       ],
       "review_changes": 2
     },
@@ -26821,16 +26833,16 @@
       "title": "DUOザ クレンジングバーム赤の仕様と使い方まとめ",
       "status": "published",
       "created_at": "2026-11-15T10:01:56+09:00",
-      "updated_at": "2026-11-22T10:04:22+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-15T10:01:56+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/beauty/sk-ii-10003011/",
         "../../../products/beauty/yunth-10000000/",
         "../../../products/beauty/aestura-japan-10000007/",
-        "../../../products/beauty/larocheposay-10000116/",
-        "../../../products/beauty/kiehls-10000083/"
+        "../../../products/beauty/larocheposay-10000116/"
       ],
       "review_changes": 2
     },
@@ -29701,16 +29713,16 @@
       "title": "タカミスキンピール 30mLの特徴と自分に合うかの判断材料",
       "status": "published",
       "created_at": "2026-11-20T10:03:53+09:00",
-      "updated_at": "2026-11-26T10:04:18+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-20T10:03:53+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 7,
       "related": [
+        "../../../products/beauty/sk-ii-10003011/",
         "../../../products/beauty/aestura-japan-10000007/",
         "../../../products/beauty/larocheposay-10000116/",
-        "../../../products/beauty/cetaphil-official-gkk-10000127/",
-        "../../../products/beauty/byurjapan-10000041/"
+        "../../../products/beauty/cetaphil-official-gkk-10000127/"
       ],
       "review_changes": 1
     },
@@ -29831,16 +29843,16 @@
       "title": "神戸牛 すき焼き肉 肩・肩みすじの特徴と選び方",
       "status": "published",
       "created_at": "2026-11-20T10:04:47+09:00",
-      "updated_at": "2026-11-23T10:05:03+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-20T10:04:47+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
       "related": [
         "../../../products/food/1129saisonb-10000102/",
+        "../../../products/food/katumeshitei-10000059/",
         "../../../products/food/kado-select-10000106/",
-        "../../../products/food/maruirifood-10000029/",
-        "../../../products/food/kouragumi-10000441/"
+        "../../../products/food/maruirifood-10000029/"
       ],
       "review_changes": 2
     },
@@ -29957,16 +29969,16 @@
       "title": "ITO フェイシャルタオル EF 厚手 60枚入 3個の選び方と仕様",
       "status": "published",
       "created_at": "2026-11-21T10:01:44+09:00",
-      "updated_at": "2026-11-21T10:01:44+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-21T10:01:44+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 3,
       "related": [
         "../../../products/beauty/rosette-shop-10000018/",
+        "../../../products/beauty/sk-ii-10003011/",
         "../../../products/mens-beauty/suntorywellness-10000443/",
-        "../../../products/beauty/attenir-10000250/",
-        "../../../products/beauty/fancl-shop-10009046/"
+        "../../../products/beauty/attenir-10000250/"
       ],
       "review_changes": 2
     },
@@ -30214,7 +30226,7 @@
       "title": "ときめきスカッツのサイズ表と特徴・エバクロのキッズスカート付きレギンス",
       "status": "published",
       "created_at": "2026-11-21T10:03:01+09:00",
-      "updated_at": "2026-11-21T10:03:01+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-21T10:03:01+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -30222,8 +30234,8 @@
       "related": [
         "../../../products/baby/devirockstore-10025656/",
         "../../../products/baby/evercloset-10000015/",
-        "../../../products/fashion/linoulu-10000507/",
-        "../../../products/fashion/bradelisny-10001848/"
+        "../../../products/fashion/tu-hacci-10005040/",
+        "../../../products/fashion/linoulu-10000507/"
       ],
       "review_changes": 2
     },
@@ -30857,16 +30869,16 @@
       "title": "セタフィル モイスチャライジングローションの特長と成分",
       "status": "published",
       "created_at": "2026-11-22T10:03:00+09:00",
-      "updated_at": "2026-11-26T10:04:18+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-22T10:03:00+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 1,
       "related": [
         "../../../products/beauty/cetaphil-official-gkk-10000127/",
+        "../../../products/beauty/sk-ii-10003011/",
         "../../../products/baby/yamabikoya-10000344/",
-        "../../../products/mens-beauty/suntorywellness-10000443/",
-        "../../../products/baby/naturavie-10000289/"
+        "../../../products/mens-beauty/suntorywellness-10000443/"
       ],
       "review_changes": 2
     },
@@ -31369,16 +31381,16 @@
       "title": "最高級黒毛和牛A5等級クラシタローススライスの特徴と選び方",
       "status": "published",
       "created_at": "2026-11-23T10:02:17+09:00",
-      "updated_at": "2026-11-23T10:02:17+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-23T10:02:17+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 1,
       "related": [
+        "../../../products/food/katumeshitei-10000059/",
         "../../../products/food/kado-select-10000106/",
         "../../../products/food/maruirifood-10000029/",
-        "../../../products/food/kobebeef-10000005/",
-        "../../../products/food/kouragumi-10000004/"
+        "../../../products/food/kobebeef-10000005/"
       ],
       "review_changes": 2
     },
@@ -31948,7 +31960,7 @@
       "title": "グンゼ キレイラボ ノンワイヤーブラの仕様と特徴",
       "status": "published",
       "created_at": "2026-11-24T10:02:22+09:00",
-      "updated_at": "2026-11-25T10:05:30+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-24T10:02:22+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -31957,7 +31969,7 @@
         "../../../products/fashion/gunze-10027618/",
         "../../../products/baby/soyott-camp-10000031/",
         "../../../products/fashion/bradelisny-10001848/",
-        "../../../products/fashion/bambi-water-10000063/"
+        "../../../products/fashion/tu-hacci-10004895/"
       ],
       "review_changes": 4
     },
@@ -33125,7 +33137,7 @@
       "title": "結わえるの寝かせ玄米4種ミックスの仕様と種類",
       "status": "published",
       "created_at": "2026-11-26T10:01:42+09:00",
-      "updated_at": "2026-11-26T10:01:42+09:00",
+      "updated_at": "2026-11-29T10:04:57+09:00",
       "last_checked_at": "2026-11-26T10:01:42+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -33133,8 +33145,8 @@
       "related": [
         "../../../products/food/kyunan-10020444/",
         "../../../products/food/nuthyougo-10000672/",
-        "../../../products/food/kyowashokken-10000095/",
-        "../../../products/food/matsuya-10000095/"
+        "../../../products/food/apro916-10000035/",
+        "../../../products/food/kyowashokken-10000095/"
       ],
       "review_changes": 1
     },
@@ -33318,16 +33330,16 @@
       "title": "セタフィル モイスチャライジングクリーム 566g 2個組の仕様と特徴",
       "status": "published",
       "created_at": "2026-11-26T10:02:41+09:00",
-      "updated_at": "2026-11-26T10:02:41+09:00",
+      "updated_at": "2026-11-29T10:04:56+09:00",
       "last_checked_at": "2026-11-26T10:02:41+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 1,
       "related": [
         "../../../products/beauty/cetaphil-official-gkk-10000124/",
+        "../../../products/beauty/sk-ii-10003011/",
         "../../../products/baby/yamabikoya-10000344/",
-        "../../../products/mens-beauty/suntorywellness-10000443/",
-        "../../../products/baby/naturavie-10000289/"
+        "../../../products/mens-beauty/suntorywellness-10000443/"
       ],
       "review_changes": 3
     },
@@ -33964,16 +33976,16 @@
       "title": "Ulike Air 10 Max 光美容器の特徴と仕様を解説",
       "status": "published",
       "created_at": "2026-11-27T10:03:00+09:00",
-      "updated_at": "2026-11-27T10:03:00+09:00",
+      "updated_at": "2026-11-29T10:04:56+09:00",
       "last_checked_at": "2026-11-27T10:03:00+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
       "related": [
         "../../../products/beauty/larocheposay-10000039/",
+        "../../../products/beauty/sk-ii-10003011/",
         "../../../products/beauty/attenir-10000250/",
-        "../../../products/beauty/fancl-shop-10009046/",
-        "../../../products/beauty/attenir-10000252/"
+        "../../../products/beauty/fancl-shop-10009046/"
       ],
       "review_changes": 1
     },
@@ -34299,19 +34311,664 @@
         "../../../products/food/sanju-10000031/"
       ],
       "review_changes": 2
+    },
+    "tu-hacci:10005040": {
+      "item_code": "tu-hacci:10005040",
+      "slug": "tu-hacci-10005040",
+      "item_name": "【50%OFFクーポン】11/30(月)23:59迄 新サイズ登場！ブラトップ デザイン4種《BRAmone Basic Natural》 ブラトップ キャミソール 綿 締め付けない ブラキャミ ノンワイヤー カップ付きインナー カップ付きキャミ 3way レディース 下着 イチオシ商品【tu-hacci】",
+      "display_name": "BRAmone Basic Natural ブラトップ",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qztso.dogkmcd0.g00qztso.dogkn404/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftu-hacci%2F90389r%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftu-hacci%2Fi%2F10005040%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qztso.dogkmcd0.g00qztso.dogkn404/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftu-hacci%2F90389r%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "fashion",
+      "category_label": "ファッション小物",
+      "keyword": "",
+      "product_type": "ブラトップ",
+      "keywords": [
+        "tu-hacci",
+        "ブラトップ",
+        "カップ付きインナー",
+        "ノンワイヤー",
+        "ブラモネ"
+      ],
+      "related_needs": [
+        "ナイトブラ",
+        "ショートパンツ",
+        "補正下着",
+        "ペチコート"
+      ],
+      "primary_score": 67.1,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 14.9,
+        "rating": 7.2,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 7.0,
+        "rank": 24
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 94.1,
+      "lp_path": "products/fashion/tu-hacci-10005040/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/fashion/tu-hacci-10005040/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/tu-hacci/cabinet/bero/90389r_dtrc_clr.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/tu-hacci/cabinet/2/33/90389r_f01_2608.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "tu-hacciのBRAmone Basic Natural ブラトップの特徴とサイズ",
+      "status": "published",
+      "created_at": "2026-11-29T10:01:24+09:00",
+      "updated_at": "2026-11-29T10:04:56+09:00",
+      "last_checked_at": "2026-11-29T10:01:24+09:00",
+      "fail_count": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/fashion/linoulu-10000506/",
+        "../../../products/fashion/bambi-water-10000063/",
+        "../../../products/fashion/tu-hacci-10004413/",
+        "../../../products/baby/netbaby-10053126/"
+      ],
+      "review_changes": 2
+    },
+    "tu-hacci:10004895": {
+      "item_code": "tu-hacci:10004895",
+      "slug": "tu-hacci-10004895",
+      "item_name": "【50%OFFクーポン】11/30(月)23:59迄 リニューアル《モーニングルーティンブラ》ダスティフルールブラ＆ショーツ ノンワイヤー ブラ ショーツセット 盛れる 谷間脇高 盛りブラ ノンワイヤーブラジャー ショーツセット レース 下着 イチオシ商品【tu-hacci】",
+      "display_name": "ダスティフルールブラ＆ショーツ ノンワイヤー ブラ ショーツセット",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qztso.dogkmcd0.g00qztso.dogkn404/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftu-hacci%2Fu328a%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftu-hacci%2Fi%2F10004895%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qztso.dogkmcd0.g00qztso.dogkn404/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftu-hacci%2Fu328a%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "fashion",
+      "category_label": "ファッション小物",
+      "keyword": "",
+      "product_type": "ブラ＆ショーツセット",
+      "keywords": [
+        "tu-hacci",
+        "ノンワイヤーブラ",
+        "ブラショーツセット",
+        "モーニングルーティンブラ",
+        "脇高ブラ"
+      ],
+      "related_needs": [
+        "ナイトブラ",
+        "キャミソール",
+        "ルームウェア",
+        "インナーウェア"
+      ],
+      "primary_score": 65.6,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 13.6,
+        "rating": 8.6,
+        "price": 10,
+        "images": 10,
+        "specificity": 8.4,
+        "trend_bonus": 7.0,
+        "rank": 20
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 91.6,
+      "lp_path": "products/fashion/tu-hacci-10004895/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/fashion/tu-hacci-10004895/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/tu-hacci/cabinet/bero/u328_pm_renew.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/tu-hacci/cabinet/2/33/u328a_f01_a_2610.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/tu-hacci/cabinet/2/33/u328a_f04_a_2610.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "ダスティフルールブラ＆ショーツの構造と特徴を整理",
+      "status": "published",
+      "created_at": "2026-11-29T10:01:43+09:00",
+      "updated_at": "2026-11-29T10:01:43+09:00",
+      "last_checked_at": "2026-11-29T10:01:43+09:00",
+      "fail_count": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/fashion/bambi-water-10000063/",
+        "../../../products/fashion/linoulu-10000506/",
+        "../../../products/fashion/sockkobe-10014431/",
+        "../../../products/fashion/gunze-10027618/"
+      ],
+      "review_changes": 1
+    },
+    "katumeshitei:10000059": {
+      "item_code": "katumeshitei:10000059",
+      "slug": "katumeshitei-10000059",
+      "item_name": "お歳暮 ギフト【霜降り特上ローススライス】A5限定 黒毛和牛 すき焼き肉 最高ランク サーロイン リブロース500g 1kg 1.5kg お歳暮 御歳暮 お肉ギフト 牛肉 すきやき 御中元 お中元 お年賀 贈り物 しゃぶしゃぶ 肉 誕生日 プレゼント お祝い 内祝い",
+      "display_name": "A5限定 黒毛和牛 すき焼き肉 サーロイン リブロース",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tjpco.dogkm760.g00tjpco.dogkne92/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkatumeshitei%2F10000059%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkatumeshitei%2Fi%2F10000059%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tjpco.dogkm760.g00tjpco.dogkne92/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkatumeshitei%2F10000059%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "黒毛和牛スライス",
+      "keywords": [
+        "黒毛和牛",
+        "すき焼き肉",
+        "A5ランク",
+        "サーロイン",
+        "リブロース",
+        "お歳暮ギフト"
+      ],
+      "related_needs": [
+        "すき焼き用割下",
+        "高級な卵",
+        "しゃぶしゃぶ用タレ"
+      ],
+      "primary_score": 67.1,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 12.1,
+        "rating": 10.0,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 5.0,
+        "rank": 32
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 92.1,
+      "lp_path": "products/food/katumeshitei-10000059/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/katumeshitei-10000059/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/katumeshitei/cabinet/gyu/10000059tum.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "A5限定黒毛和牛のすき焼き肉！サーロインとリブロースの特徴",
+      "status": "published",
+      "created_at": "2026-11-29T10:02:03+09:00",
+      "updated_at": "2026-11-29T10:02:03+09:00",
+      "last_checked_at": "2026-11-29T10:02:03+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 1,
+      "related": [
+        "../../../products/food/1129saisonb-10000102/",
+        "../../../products/food/kobebeef-10000005/",
+        "../../../products/food/kouragumi-10000004/",
+        "../../../products/food/sktadv-10001169/"
+      ],
+      "review_changes": 1
+    },
+    "fujifilm-h:10000000": {
+      "item_code": "fujifilm-h:10000000",
+      "slug": "fujifilm-h-10000000",
+      "item_name": "【2日間限定◎エントリーで最大P15対象品】限定キットはなくなり次第終了◎アスタリフト ジェリー アクアリスタ 60g （全3種）【FUJIFILM 公式】| 美容液 導入美容液 セラミド 毛穴 ハリ 保湿 アスタキサンチン エイジングケア スキンケア 先行美容液 ASTALIFT",
+      "display_name": "アスタリフト ジェリー アクアリスタ 60g",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00trl5o.dogkme3a.g00trl5o.dogkn6d2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffujifilm-h%2F16610534%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffujifilm-h%2Fi%2F10000000%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00trl5o.dogkme3a.g00trl5o.dogkn6d2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffujifilm-h%2F16610534%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "beauty",
+      "category_label": "美容・スキンケア",
+      "keyword": "",
+      "product_type": "先行美容液",
+      "keywords": [
+        "アスタリフト",
+        "ジェリー アクアリスタ",
+        "先行美容液",
+        "富士フイルム",
+        "セラミド"
+      ],
+      "related_needs": [
+        "化粧水",
+        "美容液",
+        "クリーム",
+        "洗顔料"
+      ],
+      "primary_score": 63.5,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 9.0,
+        "rating": 9.5,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 7.0,
+        "rank": 17
+      },
+      "ai_scores": {
+        "problem_solving": 11,
+        "target_clarity": 8,
+        "lp_fit": 4
+      },
+      "final_score": 86.5,
+      "lp_path": "products/beauty/fujifilm-h-10000000/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/beauty/fujifilm-h-10000000/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/fujifilm-h/cabinet/top/2611sbd/17003685_sbd_th00.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "アスタリフト ジェリー アクアリスタ 60gの仕様と特徴を確かめる",
+      "status": "published",
+      "created_at": "2026-11-29T10:02:23+09:00",
+      "updated_at": "2026-11-29T10:02:23+09:00",
+      "last_checked_at": "2026-11-29T10:02:23+09:00",
+      "fail_count": 0,
+      "voice": "暮らしの場面から入る描写調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/beauty/fujifilm-h-10000279/",
+        "../../../products/beauty/yunth-10000000/",
+        "../../../products/beauty/yayoi-cosme-10014729/",
+        "../../../products/beauty/aestura-japan-10000007/"
+      ],
+      "review_changes": 3
+    },
+    "fuchigami:10000074": {
+      "item_code": "fuchigami:10000074",
+      "slug": "fuchigami-10000074",
+      "item_name": "【在庫限り！Wクーポンで3,200円OFF！10,280円～！】 新米 米 27kg 令和8年 熊本県産 ヒノヒカリ ひのひかり 米 27kg 送料無料 白米 27kg 送料無料 米 27kg 送料無料 無洗米 お米27キロ こめたつ 備蓄用 非常用 精米後 27kg",
+      "display_name": "熊本県産 ヒノヒカリ 白米 27kg 無洗米",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rxaro.dogkm3aa.g00rxaro.dogknc4e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffuchigami%2F10000074%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffuchigami%2Fi%2F10000074%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00rxaro.dogkm3aa.g00rxaro.dogknc4e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffuchigami%2F10000074%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "お米",
+      "keywords": [
+        "ヒノヒカリ",
+        "熊本県産",
+        "白米",
+        "無洗米",
+        "27kg",
+        "お米"
+      ],
+      "related_needs": [
+        "米びつ",
+        "密閉保存容器",
+        "お米の保存袋",
+        "しゃもじ"
+      ],
+      "primary_score": 64.7,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 10.9,
+        "rating": 8.8,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 5.0,
+        "rank": 36
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 8,
+        "lp_fit": 4
+      },
+      "final_score": 88.7,
+      "lp_path": "products/food/fuchigami-10000074/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/fuchigami-10000074/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/fuchigami/cabinet/rakurip/kome/1127-hino27.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/fuchigami/cabinet/bana2/kome_keppin_1127.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/fuchigami/cabinet/johino/hino_setumei_fl-1.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "熊本県産ヒノヒカリ白米27kgの特徴と保存方法",
+      "status": "published",
+      "created_at": "2026-11-29T10:02:42+09:00",
+      "updated_at": "2026-11-29T10:02:42+09:00",
+      "last_checked_at": "2026-11-29T10:02:42+09:00",
+      "fail_count": 0,
+      "voice": "暮らしの場面から入る描写調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/food/kumamoto-food-10003339/",
+        "../../../products/food/jcrops-10001511/",
+        "../../../products/food/hseason-10000260/",
+        "../../../products/food/komatirain-10000001/"
+      ],
+      "review_changes": 1
+    },
+    "tu-hacci:10004413": {
+      "item_code": "tu-hacci:10004413",
+      "slug": "tu-hacci-10004413",
+      "item_name": "【50%OFFクーポン】11/30(月)23:59迄 ブラトップ デザイン3種《BRAmone Basic Volume+》ブラトップ ワイヤー入り キャミ タンクトップ 盛れる 綿 カップ付きインナー ブラキャミ 補正 下着 レディース イチオシ商品【tu-hacci】",
+      "display_name": "ブラトップ ワイヤー入り キャミ タンクトップ 盛れる 綿",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qztso.dogkmcd0.g00qztso.dogkn404/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftu-hacci%2F90368r%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftu-hacci%2Fi%2F10004413%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qztso.dogkmcd0.g00qztso.dogkn404/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftu-hacci%2F90368r%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "fashion",
+      "category_label": "ファッション小物",
+      "keyword": "",
+      "product_type": "ブラトップ",
+      "keywords": [
+        "ブラトップ",
+        "ワイヤー入り",
+        "キャミソール",
+        "タンクトップ",
+        "カップ付きインナー",
+        "ツーハッチ"
+      ],
+      "related_needs": [
+        "お揃いショーツ",
+        "ナイトブラ",
+        "ルームウェア",
+        "補正下着"
+      ],
+      "primary_score": 62.1,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 15,
+        "rating": 7.6,
+        "price": 10,
+        "images": 10,
+        "specificity": 4.5,
+        "trend_bonus": 7.0,
+        "rank": 25
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 89.1,
+      "lp_path": "products/fashion/tu-hacci-10004413/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/fashion/tu-hacci-10004413/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/tu-hacci/cabinet/bero/imgrc0104830683.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/tu-hacci/cabinet/2/32/90368r_f01_2606.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "ブラトップ ワイヤー入り キャミ タンクトップ 盛れる 綿",
+      "status": "published",
+      "created_at": "2026-11-29T10:03:01+09:00",
+      "updated_at": "2026-11-29T10:03:01+09:00",
+      "last_checked_at": "2026-11-29T10:03:01+09:00",
+      "fail_count": 0,
+      "voice": "要点先出しの簡潔調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/fashion/sockkobe-10014431/",
+        "../../../products/fashion/linoulu-10000506/",
+        "../../../products/fashion/bambi-water-10000063/",
+        "../../../products/fashion/devirockstore-10031259/"
+      ],
+      "review_changes": 2
+    },
+    "apro916:10000035": {
+      "item_code": "apro916:10000035",
+      "slug": "apro916-10000035",
+      "item_name": "【熊本復興支援中】【抽選P最大100％バック】★正規取扱店★【だし＆栄養スープ 500g 】千年前の食品舎 無添加 ペプチド 出汁粉末 鰹 いわし 昆布 だし 高吸収 たんぱく質 離乳食OK 健康食品 調味料 スープ出汁 栄養 減塩 和食 洋食 中華 お中元 ギフト",
+      "display_name": "無添加 ペプチド 出汁粉末 鰹 いわし 昆布",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00twgxo.dogkm97e.g00twgxo.dogkn7d2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fapro916%2Fdashi-001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fapro916%2Fi%2F10000035%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00twgxo.dogkm97e.g00twgxo.dogkn7d2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fapro916%2Fdashi-001%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "だし粉末",
+      "keywords": [
+        "無添加",
+        "ペプチド",
+        "出汁粉末",
+        "高吸収",
+        "離乳食",
+        "調味料"
+      ],
+      "related_needs": [
+        "天然塩",
+        "無添加の味噌",
+        "保存容器",
+        "料理本"
+      ],
+      "primary_score": 64.2,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 11.1,
+        "rating": 10.0,
+        "price": 10,
+        "images": 10,
+        "specificity": 8.1,
+        "trend_bonus": 4.0,
+        "rank": 82
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 8,
+        "lp_fit": 4
+      },
+      "final_score": 89.2,
+      "lp_path": "products/food/apro916-10000035/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/apro916-10000035/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/apro916/cabinet/12821882/dashi-001-award.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "無添加ペプチド出汁粉末の特徴と使い方を解説",
+      "status": "published",
+      "created_at": "2026-11-29T10:03:21+09:00",
+      "updated_at": "2026-11-29T10:03:21+09:00",
+      "last_checked_at": "2026-11-29T10:03:21+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 1,
+      "related": [
+        "../../../products/food/kyowashokken-10000095/",
+        "../../../products/food/kyunan-10020444/",
+        "../../../products/food/yuwaeru-10004175/",
+        "../../../products/food/nuthyougo-10000672/"
+      ],
+      "review_changes": 1
+    },
+    "sk-ii:10003011": {
+      "item_code": "sk-ii:10003011",
+      "slug": "sk-ii-10003011",
+      "item_name": "【公式】SK-II フェイシャルトリートメントエッセンス75mL、160mL、230mL | SK-2 / SK-II（エスケーツー）正規品 送料無料 潤い 保湿 | ピテラ エッセンス 20代 30代 40代 50代 スキンケア 化粧品 コスメ 女性 彼女 デパコス 高級 化粧水",
+      "display_name": "SK-II フェイシャルトリートメントエッセンス",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00siy3o.dogkm05b.g00siy3o.dogknb29/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsk-ii%2Ffte_230-sgl%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsk-ii%2Fi%2F10003011%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00siy3o.dogkm05b.g00siy3o.dogknb29/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsk-ii%2Ffte_230-sgl%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "beauty",
+      "category_label": "美容・スキンケア",
+      "keyword": "",
+      "product_type": "化粧水",
+      "keywords": [
+        "SK-II",
+        "フェイシャルトリートメントエッセンス",
+        "化粧水",
+        "ピテラ",
+        "デパコス",
+        "保湿"
+      ],
+      "related_needs": [
+        "洗顔料",
+        "美容液",
+        "乳液",
+        "クリーム"
+      ],
+      "primary_score": 61.9,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 9.7,
+        "rating": 7.6,
+        "price": 10,
+        "images": 10,
+        "specificity": 9.6,
+        "trend_bonus": 5.0,
+        "rank": 98
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 8,
+        "lp_fit": 4
+      },
+      "final_score": 85.9,
+      "lp_path": "products/beauty/sk-ii-10003011/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/beauty/sk-ii-10003011/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/sk-ii/cabinet/item/thumb/fte230sgl/2611_fte_230-sgl.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/sk-ii/cabinet/item/thumb/fte/2506_fte_04.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/sk-ii/cabinet/item/thumb/fte/2506_fte_05.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "SK-II フェイシャルトリートメントエッセンスの容量と製品仕様",
+      "status": "published",
+      "created_at": "2026-11-29T10:03:47+09:00",
+      "updated_at": "2026-11-29T10:03:47+09:00",
+      "last_checked_at": "2026-11-29T10:03:47+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 6,
+      "related": [
+        "../../../products/beauty/yunth-10000000/",
+        "../../../products/beauty/yayoi-cosme-10014729/",
+        "../../../products/beauty/aestura-japan-10000007/",
+        "../../../products/beauty/larocheposay-10000116/"
+      ],
+      "review_changes": 2
+    },
+    "plaud:10000013": {
+      "item_code": "plaud:10000013",
+      "slug": "plaud-10000013",
+      "item_name": "【20%OFF！12月10日まで！】【長友佑都選手のTV-CMでお馴染みのPLAUD】【54冠達成】公式店 Plaud Note Pro Flow Ediiton AIボイスレコーダー 録音 文字起こし AI 議事録 会議 音声記録",
+      "display_name": "公式店 Plaud Note Pro Flow Ediiton",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00uqtbo.dogkm809.g00uqtbo.dogkn618/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fplaud%2F0199284926073%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fplaud%2Fi%2F10000013%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00uqtbo.dogkm809.g00uqtbo.dogkn618/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fplaud%2F0199284926073%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "pc-smartphone",
+      "category_label": "PC・スマホ周辺機器",
+      "keyword": "",
+      "product_type": "AIボイスレコーダー",
+      "keywords": [
+        "Plaud Note Pro",
+        "AIボイスレコーダー",
+        "文字起こし",
+        "議事録作成",
+        "通話録音"
+      ],
+      "related_needs": [
+        "ワイヤレスイヤホン",
+        "ノートPCスタンド",
+        "モバイルバッテリー",
+        "ビジネス手帳"
+      ],
+      "primary_score": 60.7,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 9.5,
+        "rating": 9.2,
+        "price": 7,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 48
+      },
+      "ai_scores": {
+        "problem_solving": 14,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 88.7,
+      "lp_path": "products/pc-smartphone/plaud-10000013/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/pc-smartphone/plaud-10000013/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/plaud/cabinet/12930484/imgrc0157516304.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/plaud/cabinet/12930484/imgrc0139216143.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "Plaud Note Pro Flow Editionの仕様と機能解説",
+      "status": "published",
+      "created_at": "2026-11-29T10:04:37+09:00",
+      "updated_at": "2026-11-29T10:04:37+09:00",
+      "last_checked_at": "2026-11-29T10:04:37+09:00",
+      "fail_count": 0,
+      "voice": "落ち着いた解説調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/pc-smartphone/hitidear-10000115/",
+        "../../../products/pc-smartphone/anker-10001908/",
+        "../../../products/pc-smartphone/gracevally-10000003/",
+        "../../../products/pc-smartphone/furumiyashop-10000146/"
+      ],
+      "review_changes": 1
+    },
+    "angelingg:10001044": {
+      "item_code": "angelingg:10001044",
+      "slug": "angelingg-10001044",
+      "item_name": "【最大40%オフクーポン★ブラックフライデー】キッチンたわし ステンレスたわし ステンレスブラシ キッチンブラシ ワイヤーブラシ チェーンたわし チェーンメール スクラバー 鍋 フライパン 焦げ落とし こびりつき 汚れ落とし 油汚れ 鍋底 水筒 タンブラー ボトル",
+      "display_name": "キッチンたわし ステンレスたわし ステンレスブラシ キッチンブラシ",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00ugxho.dogkm812.g00ugxho.dogkn4c2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fangelingg%2Fag-r-00190%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fangelingg%2Fi%2F10001044%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00ugxho.dogkm812.g00ugxho.dogkn4c2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fangelingg%2Fag-r-00190%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "kitchen",
+      "category_label": "キッチン",
+      "keyword": "",
+      "product_type": "キッチンたわし",
+      "keywords": [
+        "ステンレスたわし",
+        "チェーンたわし",
+        "焦げ落とし",
+        "水筒洗い",
+        "キッチンブラシ"
+      ],
+      "related_needs": [
+        "食器用洗剤",
+        "キッチン用スポンジ",
+        "ボトルブラシ",
+        "フック・収納ホルダー"
+      ],
+      "primary_score": 60.6,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 8.1,
+        "rating": 7.5,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 100
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 87.6,
+      "lp_path": "products/kitchen/angelingg-10001044/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/kitchen/angelingg-10001044/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/angelingg/cabinet/ag-r-00190/ag-r-00190.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/angelingg/cabinet/ag-r-00190/ag-r-00190_1.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/angelingg/cabinet/ag-r-00190/ag-r-00190_2.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "ステンレスチェーンたわしの特徴と水筒・鍋の洗い方",
+      "status": "published",
+      "created_at": "2026-11-29T10:04:56+09:00",
+      "updated_at": "2026-11-29T10:04:56+09:00",
+      "last_checked_at": "2026-11-29T10:04:56+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/interior/eunicedress-10001812/",
+        "../../../products/kitchen/roomy-10015766/",
+        "../../../products/kitchen/scope-10005932/",
+        "../../../products/kitchen/plywood-10017400/"
+      ],
+      "review_changes": 1
     }
   },
   "state": {
     "next_category": 0,
     "next_ranking_source": 0,
     "gemini_calls": {
-      "2026-11-22": 30,
       "2026-11-23": 33,
       "2026-11-24": 31,
       "2026-11-25": 33,
       "2026-11-26": 30,
       "2026-11-27": 31,
-      "2026-11-28": 0
+      "2026-11-28": 0,
+      "2026-11-29": 35
     }
   }
 }
