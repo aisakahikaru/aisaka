@@ -784,7 +784,7 @@
       "title": "富士山の天然水500ml・48本｜ラベルレスの内容と確認点",
       "status": "published",
       "created_at": "2026-09-26T10:03:28+09:00",
-      "updated_at": "2026-11-23T10:00:10+09:00",
+      "updated_at": "2026-12-04T10:06:02+09:00",
       "last_checked_at": "2026-11-23T10:00:10+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -793,7 +793,7 @@
         "../../../products/food/sktadv-10001169/",
         "../../../products/food/lifedrinkcompany-10000013/",
         "../../../products/food/soukaidrink-10007430/",
-        "../../../products/food/lifedrinkcompany-10000014/"
+        "../../../products/food/kurashikenkou-10201844/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -851,7 +851,7 @@
       "title": "アイリスのお茶 緑・ほうじ茶｜500ml・24本と48本の選び方",
       "status": "published",
       "created_at": "2026-09-26T10:04:24+09:00",
-      "updated_at": "2026-11-23T10:00:11+09:00",
+      "updated_at": "2026-12-04T10:06:02+09:00",
       "last_checked_at": "2026-11-23T10:00:11+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -859,8 +859,8 @@
       "related": [
         "../../../products/food/sktadv-10001169/",
         "../../../products/food/soukaidrink-10007430/",
-        "../../../products/food/irisplaza-r-10136708/",
-        "../../../products/food/irisplaza-r-10158174/"
+        "../../../products/food/kurashikenkou-10201844/",
+        "../../../products/food/irisplaza-r-10136708/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -1670,43 +1670,45 @@
       "item_code": "netbaby:10018748",
       "slug": "netbaby-10018748",
       "item_name": "【1種類を選べる】パンパース オムツ はじめての肌へのいちばん テープ(3個)【パンパース 肌へのいちばん】[肌へのいちばん]",
-      "display_name": "パンパース オムツ はじめての肌へのいちばん テープ",
+      "display_name": "パンパース オムツ はじめての肌へのいちばん テープ(3個)",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pzd4o.dogkm463.g00pzd4o.dogkn34c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2Fa62067xxx%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnetbaby%2Fi%2F10018748%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pzd4o.dogkm463.g00pzd4o.dogkn34c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnetbaby%2Fa62067xxx%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "baby",
       "category_label": "育児・ベビー用品",
       "keyword": "",
-      "product_type": "テープタイプ紙おむつ",
+      "product_type": "テープ式紙おむつ",
       "keywords": [
-        "パンパース テープタイプ",
+        "パンパース",
         "はじめての肌へのいちばん",
-        "新生児用おむつ",
-        "紙おむつ サイズ",
-        "おしっこお知らせライン"
+        "テープおむつ",
+        "新生児",
+        "Sサイズ",
+        "Mサイズ",
+        "Lサイズ"
       ],
       "related_needs": [
         "おしりふき",
-        "おむつ用ごみ袋",
-        "おむつ替えシート",
-        "おむつ用ごみ箱"
+        "おむつ用ゴミ箱",
+        "ベビーローション",
+        "おむつ替えシート"
       ],
-      "primary_score": 68.4,
+      "primary_score": 68.5,
       "score_detail": {
         "info": 15.0,
-        "reviews": 13.4,
+        "reviews": 13.5,
         "rating": 10.0,
         "price": 10,
         "images": 10,
         "specificity": 10,
-        "trend_bonus": 5.0,
-        "rank": 69
+        "trend_bonus": 4.0,
+        "rank": 53
       },
       "ai_scores": {
         "problem_solving": 13,
         "target_clarity": 9,
         "lp_fit": 5
       },
-      "final_score": 95.4,
+      "final_score": 95.5,
       "lp_path": "products/baby/netbaby-10018748/index.html",
       "lp_url": "https://aisakahikaru.github.io/aisaka/products/baby/netbaby-10018748/",
       "images": [
@@ -1715,23 +1717,21 @@
         "https://thumbnail.image.rakuten.co.jp/@0_mall/netbaby/cabinet/049/402049-3.jpg?_ex=128x128"
       ],
       "image_count": 3,
-      "title": "パンパース 肌へのいちばん テープ｜サイズ・枚数と選び方",
-      "status": "excluded",
-      "created_at": "2026-09-27T10:06:46+09:00",
-      "updated_at": "2026-10-05T10:00:09+09:00",
-      "last_checked_at": "2026-09-30T10:00:08+09:00",
+      "title": "パンパースはじめての肌へのいちばんテープのサイズ選びと特徴",
+      "status": "published",
+      "created_at": "2026-12-04T10:01:45+09:00",
+      "updated_at": "2026-12-04T10:01:45+09:00",
+      "last_checked_at": "2026-12-04T10:01:45+09:00",
       "fail_count": 0,
-      "voice": "要点先出しの簡潔調",
-      "auto_fixes": 5,
+      "voice": "落ち着いた解説調",
+      "auto_fixes": 2,
       "related": [
-        "../../../products/baby/netbaby-10027996/",
-        "../../../products/baby/netbaby-10018171/",
-        "../../../products/baby/netbaby-10028658/",
-        "../../../products/baby/netbaby-10028506/"
+        "../../../products/baby/netbaby-10023674/",
+        "../../../products/baby/netbaby-10041996/",
+        "../../../products/baby/yamabikoya-10000344/",
+        "../../../products/baby/babycareshop-10000000/"
       ],
-      "review_changes": 3,
-      "missing_count": 2,
-      "reason": "取り下げ: 楽天市場で商品が見つからない（販売終了の可能性）"
+      "review_changes": 3
     },
     "nippon-shinyaku-shop:10000215": {
       "item_code": "nippon-shinyaku-shop:10000215",
@@ -1945,67 +1945,66 @@
     "kurashikenkou:10201844": {
       "item_code": "kurashikenkou:10201844",
       "slug": "kurashikenkou-10201844",
-      "item_name": "＼定期購入で1本当たり47.5円！〜／水 天然水 500ml 48本 ラベルレス 備蓄水 お茶 緑茶 ミネラルウォーター 富士山の天然水 富士山 ケース バナジウム バナジウム天然水 バナジウム含有 アイリスオーヤマ 飲料水 送料無料 【代引き不可】",
-      "display_name": "富士山の天然水 500ml 48本",
+      "item_name": "＼1本当たり49.2円〜！／水 天然水 500ml 48本 ラベルレス 備蓄水 お茶 緑茶 ミネラルウォーター 富士山の天然水 富士山 ケース バナジウム バナジウム天然水 バナジウム含有 アイリスオーヤマ 飲料水 送料無料 【代引き不可】",
+      "display_name": "水 天然水 500ml 48本 ラベルレス 富士山の天然水 ケース",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qhoao.dogkmfdf.g00qhoao.dogkn664/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F310999%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkurashikenkou%2Fi%2F10201844%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qhoao.dogkmfdf.g00qhoao.dogkn664/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkurashikenkou%2F310999%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "food",
       "category_label": "食品・飲料",
       "keyword": "",
-      "product_type": "ミネラルウォーター",
+      "product_type": "天然水・緑茶セット",
       "keywords": [
-        "富士山の天然水",
-        "ナチュラルミネラルウォーター",
-        "500mlペットボトル",
-        "ローリングストック",
-        "ラベルレス"
+        "天然水",
+        "ラベルレス",
+        "500ml",
+        "48本",
+        "備蓄水",
+        "富士山の天然水"
       ],
       "related_needs": [
-        "飲料ケースの収納用品",
-        "2L入りのミネラルウォーター",
-        "ペットボトルの緑茶",
-        "非常食"
+        "ウォーターサーバー",
+        "保存水 2L",
+        "炭酸水 ラベルレス",
+        "パックご飯 まとめ買い"
       ],
-      "primary_score": 67.0,
+      "primary_score": 67.2,
       "score_detail": {
         "info": 15.0,
-        "reviews": 13.8,
-        "rating": 8.2,
+        "reviews": 13.9,
+        "rating": 8.3,
         "price": 10,
         "images": 10,
         "specificity": 10,
-        "trend_bonus": 5.0,
-        "rank": 85
+        "trend_bonus": 4.0,
+        "rank": 58
       },
       "ai_scores": {
-        "problem_solving": 12,
-        "target_clarity": 8,
-        "lp_fit": 4
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
       },
-      "final_score": 91.0,
+      "final_score": 94.2,
       "lp_path": "products/food/kurashikenkou-10201844/index.html",
       "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/kurashikenkou-10201844/",
       "images": [
         "https://thumbnail.image.rakuten.co.jp/@0_mall/kurashikenkou/cabinet/11663202/13368735/imgrc0106162446.jpg?_ex=128x128"
       ],
       "image_count": 1,
-      "title": "富士山の天然水 500ml×48本｜内容量・ラベル表示を確認",
-      "status": "excluded",
-      "created_at": "2026-09-27T10:11:48+09:00",
-      "updated_at": "2026-10-05T10:00:14+09:00",
-      "last_checked_at": "2026-09-30T10:00:14+09:00",
+      "title": "富士山の天然水 500ml 48本 ラベルレスの特徴と詳細を確認",
+      "status": "published",
+      "created_at": "2026-12-04T10:02:35+09:00",
+      "updated_at": "2026-12-04T10:02:35+09:00",
+      "last_checked_at": "2026-12-04T10:02:35+09:00",
       "fail_count": 0,
-      "voice": "比較検討を手伝う整理調",
+      "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
       "related": [
-        "../../../products/food/irisplaza-r-10136708/",
-        "../../../products/food/lifedrinkcompany-10000014/",
         "../../../products/food/lifedrinkcompany-10000012/",
-        "../../../products/food/irisplaza-r-10163799/"
+        "../../../products/food/good-luckbin-10000355/",
+        "../../../products/food/sktadv-10001169/",
+        "../../../products/food/irisplaza-r-10136708/"
       ],
-      "review_changes": 3,
-      "missing_count": 2,
-      "reason": "取り下げ: 楽天市場で商品が見つからない（販売終了の可能性）"
+      "review_changes": 1
     },
     "b4u-shop:10002773": {
       "item_code": "b4u-shop:10002773",
@@ -2320,8 +2319,8 @@
       "title": "ジョージ ジェンセン ダマスク エジプト ティータオル｜使い方とサイズ",
       "status": "published",
       "created_at": "2026-09-28T10:05:43+09:00",
-      "updated_at": "2026-11-05T10:04:36+09:00",
-      "last_checked_at": "2026-11-02T10:00:03+09:00",
+      "updated_at": "2026-12-04T10:00:03+09:00",
+      "last_checked_at": "2026-12-04T10:00:03+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
@@ -2387,8 +2386,8 @@
       "title": "ジオピロー ベビー枕｜サイズ・洗い方・使用前の確認点",
       "status": "published",
       "created_at": "2026-09-28T10:06:52+09:00",
-      "updated_at": "2026-11-16T10:06:32+09:00",
-      "last_checked_at": "2026-11-02T10:00:05+09:00",
+      "updated_at": "2026-12-04T10:00:05+09:00",
+      "last_checked_at": "2026-12-04T10:00:05+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 2,
@@ -2454,8 +2453,8 @@
       "title": "彩水 あやみず 500ml 48本｜軟水の硬度・採水地・備蓄",
       "status": "published",
       "created_at": "2026-09-28T10:07:56+09:00",
-      "updated_at": "2026-11-13T10:05:34+09:00",
-      "last_checked_at": "2026-11-02T10:00:07+09:00",
+      "updated_at": "2026-12-04T10:00:06+09:00",
+      "last_checked_at": "2026-12-04T10:00:06+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 1,
@@ -2520,8 +2519,8 @@
       "title": "ビーレジェンドWPCプロテイン900g｜フレーバーと商品情報",
       "status": "published",
       "created_at": "2026-09-28T10:09:06+09:00",
-      "updated_at": "2026-12-03T10:05:13+09:00",
-      "last_checked_at": "2026-11-02T10:00:10+09:00",
+      "updated_at": "2026-12-04T10:00:08+09:00",
+      "last_checked_at": "2026-12-04T10:00:08+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
@@ -2585,8 +2584,8 @@
       "title": "BAMBI WATER スタイルナイトブラ｜サイズ・素材・着用方法",
       "status": "published",
       "created_at": "2026-09-28T10:10:01+09:00",
-      "updated_at": "2026-12-01T10:04:54+09:00",
-      "last_checked_at": "2026-11-02T10:00:11+09:00",
+      "updated_at": "2026-12-04T10:00:09+09:00",
+      "last_checked_at": "2026-12-04T10:00:09+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
@@ -2652,8 +2651,8 @@
       "title": "薄型ペットシーツ｜サイズ・内容量・仕様の確認",
       "status": "published",
       "created_at": "2026-09-28T10:11:07+09:00",
-      "updated_at": "2026-11-19T10:05:19+09:00",
-      "last_checked_at": "2026-11-02T10:00:12+09:00",
+      "updated_at": "2026-12-04T10:00:10+09:00",
+      "last_checked_at": "2026-12-04T10:00:10+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 9,
@@ -2719,8 +2718,8 @@
       "title": "突っ張り式ベビーゲート｜設置幅と階段上の確認点",
       "status": "published",
       "created_at": "2026-09-28T10:12:42+09:00",
-      "updated_at": "2026-11-02T10:00:14+09:00",
-      "last_checked_at": "2026-11-02T10:00:14+09:00",
+      "updated_at": "2026-12-04T10:00:12+09:00",
+      "last_checked_at": "2026-12-04T10:00:12+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
@@ -3980,7 +3979,7 @@
       "title": "ロイヤルカナン 猫用 ユリナリーS/O オルファクトリー ドライ 4kg｜商品情報と購入手続き",
       "status": "published",
       "created_at": "2026-09-30T10:12:21+09:00",
-      "updated_at": "2026-11-20T10:00:16+09:00",
+      "updated_at": "2026-12-04T10:06:02+09:00",
       "last_checked_at": "2026-11-20T10:00:16+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -3989,7 +3988,7 @@
         "../../../products/pet/wwpc-10064883/",
         "../../../products/pet/wwpc-10006754/",
         "../../../products/pet/petdr-x-10000326/",
-        "../../../products/pet/sweet-pet-10000177/"
+        "../../../products/pet/dog-kan-10000208/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -5123,16 +5122,16 @@
       "title": "ピジョン 電動鼻吸い器 シュポット｜使い方・お手入れ・対象月齢",
       "status": "published",
       "created_at": "2026-10-02T10:08:47+09:00",
-      "updated_at": "2026-11-24T10:07:21+09:00",
+      "updated_at": "2026-12-04T10:06:02+09:00",
       "last_checked_at": "2026-11-05T10:00:10+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
       "related": [
         "../../../products/baby/soyott-camp-10000468/",
+        "../../../products/baby/netbaby-10018748/",
         "../../../products/baby/netbaby-10019343/",
-        "../../../products/baby/netbaby-10028658/",
-        "../../../products/baby/dwinguler2023-10000000/"
+        "../../../products/baby/netbaby-10028658/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -5456,16 +5455,16 @@
       "title": "輝きの青汁プラセンタ入り｜原材料・飲み方・内容量を確認",
       "status": "published",
       "created_at": "2026-10-03T10:02:37+09:00",
-      "updated_at": "2026-12-03T10:05:13+09:00",
+      "updated_at": "2026-12-04T10:06:02+09:00",
       "last_checked_at": "2026-11-09T10:00:05+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 3,
       "related": [
         "../../../products/living/kurashi-zakka-10002489/",
+        "../../../products/gift/bellevie-harima-10084670/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/marukichi-kayano-10000017/",
-        "../../../products/food/sktadv-10001169/"
+        "../../../products/food/marukichi-kayano-10000017/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -7662,7 +7661,7 @@
       "title": "ケラッタ イブル ベビーガーゼタオル｜サイズ・セット内容・洗濯方法",
       "status": "published",
       "created_at": "2026-10-06T10:07:12+09:00",
-      "updated_at": "2026-11-22T10:00:12+09:00",
+      "updated_at": "2026-12-04T10:06:02+09:00",
       "last_checked_at": "2026-11-22T10:00:12+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -7671,7 +7670,7 @@
         "../../../products/baby/yamabikoya-10000344/",
         "../../../products/baby/auc-risecreation-10005198/",
         "../../../products/baby/netbaby-10028658/",
-        "../../../products/baby/dwinguler2023-10000000/"
+        "../../../products/baby/netbaby-10018748/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -9491,8 +9490,8 @@
       "title": "ダルバ ホワイトトリュフスプレーセラム｜容量・成分表示",
       "status": "published",
       "created_at": "2026-10-09T10:02:23+09:00",
-      "updated_at": "2026-11-29T10:04:58+09:00",
-      "last_checked_at": "2026-11-02T10:00:15+09:00",
+      "updated_at": "2026-12-04T10:00:13+09:00",
+      "last_checked_at": "2026-12-04T10:00:13+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 0,
@@ -9559,8 +9558,8 @@
       "title": "ゴルフレーザー距離計 SILLAID VM1・VM2の機能と選び方",
       "status": "published",
       "created_at": "2026-10-09T10:03:46+09:00",
-      "updated_at": "2026-11-21T10:04:46+09:00",
-      "last_checked_at": "2026-11-02T10:00:18+09:00",
+      "updated_at": "2026-12-04T10:00:15+09:00",
+      "last_checked_at": "2026-12-04T10:00:15+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 3,
@@ -11977,7 +11976,7 @@
       "title": "ムーニーおしりふき詰替用40個入｜商品内容と確認点",
       "status": "published",
       "created_at": "2026-10-12T10:10:29+09:00",
-      "updated_at": "2026-11-24T10:07:21+09:00",
+      "updated_at": "2026-12-04T10:06:02+09:00",
       "last_checked_at": "2026-11-11T10:00:03+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -11986,7 +11985,7 @@
         "../../../products/baby/netbaby-10023674/",
         "../../../products/baby/babycareshop-10000000/",
         "../../../products/baby/pigeon-shop-10001747/",
-        "../../../products/baby/netbaby-10028506/"
+        "../../../products/baby/netbaby-10018748/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -14508,7 +14507,7 @@
       "title": "子ども用リブパンツ｜前後を気にせず着替えやすい仕様",
       "status": "published",
       "created_at": "2026-10-16T10:07:53+09:00",
-      "updated_at": "2026-11-24T10:07:21+09:00",
+      "updated_at": "2026-12-04T10:06:02+09:00",
       "last_checked_at": "2026-11-19T10:00:14+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -14517,7 +14516,7 @@
         "../../../products/fashion/renfrojapan-10000086/",
         "../../../products/fashion/renfrojapan-10000244/",
         "../../../products/baby/netbaby-10028658/",
-        "../../../products/baby/dwinguler2023-10000000/"
+        "../../../products/baby/netbaby-10018748/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -14837,7 +14836,7 @@
       "title": "カタログギフトSCENE｜コース内容・有効期限を確認",
       "status": "published",
       "created_at": "2026-10-16T10:13:59+09:00",
-      "updated_at": "2026-11-30T10:05:46+09:00",
+      "updated_at": "2026-12-04T10:06:02+09:00",
       "last_checked_at": "2026-11-20T10:00:07+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -14845,8 +14844,8 @@
       "related": [
         "../../../products/gift/kihachi-10000007/",
         "../../../products/gift/giftland-showa-10000007/",
-        "../../../products/gift/henri-charpentier-10002080/",
-        "../../../products/gift/royce-10000483/"
+        "../../../products/gift/henri-charpentier-10001037/",
+        "../../../products/gift/henri-charpentier-10002080/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -15034,7 +15033,7 @@
       "title": "子供向けキャラクター歯ブラシ30本セット｜対象年齢・サイズ・絵柄",
       "status": "published",
       "created_at": "2026-10-17T10:04:59+09:00",
-      "updated_at": "2026-11-27T10:04:45+09:00",
+      "updated_at": "2026-12-04T10:06:02+09:00",
       "last_checked_at": "2026-11-21T10:00:11+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -15042,8 +15041,8 @@
       "related": [
         "../../../products/health/d-fit-10006249/",
         "../../../products/baby/netbaby-10028658/",
-        "../../../products/baby/dwinguler2023-10000000/",
-        "../../../products/baby/soyott-camp-10000031/"
+        "../../../products/baby/netbaby-10018748/",
+        "../../../products/baby/dwinguler2023-10000000/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -15164,7 +15163,7 @@
       "title": "おしりふき水99.9｜1,600枚の内容と使用前の確認点",
       "status": "published",
       "created_at": "2026-10-17T10:07:23+09:00",
-      "updated_at": "2026-11-21T10:00:13+09:00",
+      "updated_at": "2026-12-04T10:06:02+09:00",
       "last_checked_at": "2026-11-21T10:00:13+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -15172,8 +15171,8 @@
       "related": [
         "../../../products/baby/netbaby-10023674/",
         "../../../products/baby/netbaby-10041996/",
-        "../../../products/baby/netbaby-10028506/",
-        "../../../products/baby/netbaby-10019348/"
+        "../../../products/baby/netbaby-10018748/",
+        "../../../products/baby/netbaby-10028506/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -15914,7 +15913,7 @@
       "title": "和三盆クッキーを選ぶ｜6箱セットの内容・賞味期限",
       "status": "published",
       "created_at": "2026-10-18T10:07:25+09:00",
-      "updated_at": "2026-12-03T10:05:12+09:00",
+      "updated_at": "2026-12-04T10:06:02+09:00",
       "last_checked_at": "2026-11-24T10:00:05+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -15922,8 +15921,8 @@
       "related": [
         "../../../products/food/henri-charpentier-10001755/",
         "../../../products/food/henri-charpentier-10001741/",
-        "../../../products/gift/kihachi-10000007/",
-        "../../../products/food/1129saisonb-10000102/"
+        "../../../products/gift/henri-charpentier-10001037/",
+        "../../../products/gift/kihachi-10000007/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -17184,7 +17183,7 @@
       "title": "パンパース おしりふき 肌へのいちばん｜枚数・素材・使い方",
       "status": "published",
       "created_at": "2026-10-20T10:07:01+09:00",
-      "updated_at": "2026-11-29T10:00:03+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-29T10:00:03+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -17193,7 +17192,7 @@
         "../../../products/baby/netbaby-10023674/",
         "../../../products/baby/netbaby-10041996/",
         "../../../products/baby/lecdirect-10001749/",
-        "../../../products/baby/netbaby-10028506/"
+        "../../../products/baby/netbaby-10018748/"
       ],
       "review_changes": 4,
       "missing_count": 1
@@ -18375,16 +18374,16 @@
       "title": "毛布シングル・ブランケットのサイズや仕様を解説",
       "status": "published",
       "created_at": "2026-11-01T10:01:45+09:00",
-      "updated_at": "2026-12-03T10:00:03+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-12-03T10:00:03+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 4,
       "related": [
+        "../../../products/interior/support-3shop-10000340/",
         "../../../products/interior/kaiminya-10000039/",
         "../../../products/interior/tansu-10055629/",
-        "../../../products/interior/ease-space-10009401/",
-        "../../../products/interior/rack-kan-10029626/"
+        "../../../products/interior/ease-space-10009401/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -19031,16 +19030,16 @@
       "title": "布団セット 洗える 増量 抗菌 防臭 防カビの仕様と選び方",
       "status": "published",
       "created_at": "2026-11-02T10:02:09+09:00",
-      "updated_at": "2026-11-12T10:04:49+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-02T10:02:09+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 1,
       "related": [
+        "../../../products/interior/support-3shop-10000340/",
         "../../../products/interior/kaiminya-10000039/",
         "../../../products/interior/futon-colors-10000021/",
-        "../../../products/interior/tansu-10055629/",
-        "../../../products/health/33taiyo-10000020/"
+        "../../../products/interior/tansu-10055629/"
       ],
       "review_changes": 3
     },
@@ -19416,7 +19415,7 @@
       "title": "NISHIZARC ふわとろ毛布の特徴と選べる2タイプ",
       "status": "published",
       "created_at": "2026-11-02T10:04:16+09:00",
-      "updated_at": "2026-11-12T10:04:49+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-02T10:04:16+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -19425,7 +19424,7 @@
         "../../../products/interior/ease-space-10009401/",
         "../../../products/interior/rack-kan-10029626/",
         "../../../products/interior/aooka-10000433/",
-        "../../../products/interior/kaiminya-10000039/"
+        "../../../products/interior/support-3shop-10000340/"
       ],
       "review_changes": 2
     },
@@ -19930,7 +19929,7 @@
       "title": "明治ほほえみらくらくキューブ(27g×120袋)の製品情報と調乳方法",
       "status": "published",
       "created_at": "2026-11-04T10:05:58+09:00",
-      "updated_at": "2026-11-22T10:04:23+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-04T10:05:58+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -19938,8 +19937,8 @@
       "related": [
         "../../../products/baby/pigeon-shop-10002003/",
         "../../../products/baby/netbaby-10028658/",
-        "../../../products/baby/dwinguler2023-10000000/",
-        "../../../products/baby/soyott-camp-10000031/"
+        "../../../products/baby/netbaby-10018748/",
+        "../../../products/baby/dwinguler2023-10000000/"
       ],
       "review_changes": 3
     },
@@ -21467,16 +21466,16 @@
       "title": "ボールド ジェルボール4in1詰替の仕様と特徴",
       "status": "published",
       "created_at": "2026-11-06T10:06:48+09:00",
-      "updated_at": "2026-12-01T10:04:53+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-06T10:06:48+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
       "related": [
         "../../../products/living/rakuten24-11228829/",
+        "../../../products/living/rakutensokuhaimart-10040673/",
         "../../../products/interior/eunicedress-10001812/",
-        "../../../products/living/rakuten24-11163653/",
-        "../../../products/living/kurashi-zakka-10002489/"
+        "../../../products/living/rakuten24-11163653/"
       ],
       "review_changes": 1
     },
@@ -23354,16 +23353,16 @@
       "title": "ロイズのアドベントカレンダーでクリスマスを待つ日々",
       "status": "published",
       "created_at": "2026-11-09T10:04:32+09:00",
-      "updated_at": "2026-12-03T10:05:12+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-09T10:04:32+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 2,
       "related": [
+        "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/kihachi-10000007/",
         "../../../products/gift/henri-charpentier-10002080/",
-        "../../../products/gift/giftland-showa-10000007/",
-        "../../../products/food/henri-charpentier-10001755/"
+        "../../../products/gift/giftland-showa-10000007/"
       ],
       "review_changes": 3
     },
@@ -25240,7 +25239,7 @@
       "title": "ピジョン おしりナップ やわらか厚手仕上げ 限定デザインの特徴と確認点",
       "status": "published",
       "created_at": "2026-11-12T10:04:02+09:00",
-      "updated_at": "2026-11-24T10:07:20+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-12T10:04:02+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -25249,7 +25248,7 @@
         "../../../products/baby/netbaby-10041996/",
         "../../../products/baby/netbaby-10023674/",
         "../../../products/baby/babycareshop-10000000/",
-        "../../../products/baby/yamabikoya-10000344/"
+        "../../../products/baby/netbaby-10018748/"
       ],
       "review_changes": 1
     },
@@ -25446,7 +25445,7 @@
       "title": "ピュアの森 500ml 48本 ラベルレス天然水の仕様と特徴",
       "status": "published",
       "created_at": "2026-11-13T10:01:22+09:00",
-      "updated_at": "2026-11-15T10:04:29+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-13T10:01:22+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -25454,8 +25453,8 @@
       "related": [
         "../../../products/food/irisplaza-r-10158174/",
         "../../../products/food/kenkocom-12079545/",
-        "../../../products/food/irisplaza-r-10136708/",
-        "../../../products/food/lifedrinkcompany-10000012/"
+        "../../../products/food/kurashikenkou-10201844/",
+        "../../../products/food/irisplaza-r-10136708/"
       ],
       "review_changes": 2
     },
@@ -26363,7 +26362,7 @@
       "title": "西京漬けのセット選びで迷う方へ。低塩設計と内容を解説",
       "status": "published",
       "created_at": "2026-11-14T10:02:52+09:00",
-      "updated_at": "2026-12-02T10:08:29+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-14T10:02:52+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -26371,8 +26370,8 @@
       "related": [
         "../../../products/food/henri-charpentier-10001741/",
         "../../../products/food/kado-select-10000106/",
-        "../../../products/gift/kihachi-10000007/",
-        "../../../products/gift/giftland-showa-10000007/"
+        "../../../products/gift/henri-charpentier-10001037/",
+        "../../../products/gift/kihachi-10000007/"
       ],
       "review_changes": 2
     },
@@ -27269,7 +27268,7 @@
       "title": "サイベックス メリオ カーボン 2026 最新モデルの特徴と違い",
       "status": "published",
       "created_at": "2026-11-15T10:04:10+09:00",
-      "updated_at": "2026-11-25T10:05:30+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-15T10:04:10+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -27278,7 +27277,7 @@
         "../../../products/baby/yamabikoya-10000344/",
         "../../../products/baby/natural-living-10024085/",
         "../../../products/baby/netbaby-10028658/",
-        "../../../products/baby/dwinguler2023-10000000/"
+        "../../../products/baby/netbaby-10018748/"
       ],
       "review_changes": 1
     },
@@ -27659,7 +27658,7 @@
       "title": "洗える撥水ラグマットの選び方。お部屋に合うサイズと特徴",
       "status": "published",
       "created_at": "2026-11-16T10:03:03+09:00",
-      "updated_at": "2026-11-18T10:04:24+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-16T10:03:03+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -27667,8 +27666,8 @@
       "related": [
         "../../../products/interior/auc-kaei-trading-10000243/",
         "../../../products/appliances/enetroom-10129383/",
-        "../../../products/interior/dondon-10001586/",
-        "../../../products/interior/roomy-10014577/"
+        "../../../products/interior/support-3shop-10000340/",
+        "../../../products/interior/dondon-10001586/"
       ],
       "review_changes": 1
     },
@@ -27941,7 +27940,7 @@
       "title": "ロイヤルカナン 犬用 消化器サポート 低脂肪 200g×12の仕様と特徴",
       "status": "published",
       "created_at": "2026-11-16T10:05:41+09:00",
-      "updated_at": "2026-11-19T10:05:18+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-16T10:05:41+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -27950,7 +27949,7 @@
         "../../../products/pet/petdr-x-10000169/",
         "../../../products/pet/wwpc-10006754/",
         "../../../products/pet/petdr-x-10000338/",
-        "../../../products/pet/petdr-x-10000007/"
+        "../../../products/pet/dog-kan-10000208/"
       ],
       "review_changes": 2
     },
@@ -28146,7 +28145,7 @@
       "title": "仕切りが動くおむつストッカーの特徴",
       "status": "published",
       "created_at": "2026-11-18T10:01:42+09:00",
-      "updated_at": "2026-11-18T10:01:42+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-18T10:01:42+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -28154,8 +28153,8 @@
       "related": [
         "../../../products/baby/netbaby-10041996/",
         "../../../products/baby/netbaby-10028658/",
-        "../../../products/baby/netbaby-10028506/",
-        "../../../products/baby/yamabikoya-10000344/"
+        "../../../products/baby/netbaby-10018748/",
+        "../../../products/baby/netbaby-10028506/"
       ],
       "review_changes": 3
     },
@@ -28722,7 +28721,7 @@
       "title": "お食い初め料理セット│食器付きで自宅のお祝いをスムーズに",
       "status": "published",
       "created_at": "2026-11-19T10:01:57+09:00",
-      "updated_at": "2026-11-21T10:04:45+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-19T10:01:57+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -28730,8 +28729,8 @@
       "related": [
         "../../../products/baby/yamabikoya-10000344/",
         "../../../products/baby/netbaby-10028658/",
-        "../../../products/baby/dwinguler2023-10000000/",
-        "../../../products/baby/soyott-camp-10000031/"
+        "../../../products/baby/netbaby-10018748/",
+        "../../../products/baby/dwinguler2023-10000000/"
       ],
       "review_changes": 1
     },
@@ -29564,7 +29563,7 @@
       "title": "メリーズ エアスルー テープ 新生児 S M 梱販売用の特徴と選び方",
       "status": "published",
       "created_at": "2026-11-20T10:02:48+09:00",
-      "updated_at": "2026-11-24T10:07:20+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-20T10:02:48+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -29573,7 +29572,7 @@
         "../../../products/baby/yamabikoya-10000344/",
         "../../../products/baby/babycareshop-10000000/",
         "../../../products/baby/pigeon-shop-10001747/",
-        "../../../products/baby/netbaby-10023241/"
+        "../../../products/baby/netbaby-10018748/"
       ],
       "review_changes": 1
     },
@@ -29950,16 +29949,16 @@
       "title": "パティスリーキハチの焼菓子ギフト20個入のセット内容と特徴",
       "status": "published",
       "created_at": "2026-11-21T10:01:25+09:00",
-      "updated_at": "2026-12-03T10:05:11+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-21T10:01:25+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 3,
       "related": [
+        "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/giftland-showa-10000007/",
-        "../../../products/food/henri-charpentier-10001741/",
-        "../../../products/gift/henri-charpentier-10002080/",
-        "../../../products/food/henri-charpentier-10001755/"
+        "../../../products/gift/bellevie-harima-10084670/",
+        "../../../products/food/henri-charpentier-10001741/"
       ],
       "review_changes": 2
     },
@@ -31233,16 +31232,16 @@
       "title": "アンリ・シャルパンティエのガトー・キュイ・ラビテュール 18個入り",
       "status": "published",
       "created_at": "2026-11-23T10:01:18+09:00",
-      "updated_at": "2026-12-03T10:05:11+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-23T10:01:18+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 2,
       "related": [
+        "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/kihachi-10000007/",
         "../../../products/food/henri-charpentier-10001755/",
-        "../../../products/food/henri-charpentier-10001741/",
-        "../../../products/gift/royce-10000483/"
+        "../../../products/food/henri-charpentier-10001741/"
       ],
       "review_changes": 1
     },
@@ -31489,16 +31488,16 @@
       "title": "アリエール 洗濯洗剤 ジェルボール プロ 詰め替えの仕様と特徴を整理",
       "status": "published",
       "created_at": "2026-11-23T10:02:36+09:00",
-      "updated_at": "2026-11-23T10:02:36+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-23T10:02:36+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 2,
       "related": [
         "../../../products/living/rakuten24-11279568/",
+        "../../../products/living/rakutensokuhaimart-10040673/",
         "../../../products/living/rakuten24-11163653/",
-        "../../../products/living/rakuten24-11128650/",
-        "../../../products/living/rakuten24-11348602/"
+        "../../../products/living/rakuten24-11128650/"
       ],
       "review_changes": 3
     },
@@ -32389,7 +32388,7 @@
       "title": "新生児向け厚手おしりふき80枚×12パックの特徴と無添加設計",
       "status": "published",
       "created_at": "2026-11-24T10:06:30+09:00",
-      "updated_at": "2026-11-24T10:06:30+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-24T10:06:30+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -32397,8 +32396,8 @@
       "related": [
         "../../../products/baby/netbaby-10023674/",
         "../../../products/baby/netbaby-10041996/",
-        "../../../products/baby/yamabikoya-10000344/",
-        "../../../products/baby/netbaby-10019343/"
+        "../../../products/baby/netbaby-10018748/",
+        "../../../products/baby/yamabikoya-10000344/"
       ],
       "review_changes": 3
     },
@@ -32728,7 +32727,7 @@
       "title": "サイベックス パラス G3の仕様と対象年齢を整理",
       "status": "published",
       "created_at": "2026-11-25T10:03:14+09:00",
-      "updated_at": "2026-11-25T10:03:14+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-25T10:03:14+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -32737,7 +32736,7 @@
         "../../../products/interior/eunicedress-10001812/",
         "../../../products/baby/natural-living-10022354/",
         "../../../products/baby/netbaby-10028658/",
-        "../../../products/baby/dwinguler2023-10000000/"
+        "../../../products/baby/netbaby-10018748/"
       ],
       "review_changes": 1
     },
@@ -33827,16 +33826,16 @@
       "title": "ヨックモック サンク デリス 5種40個入りの特長と内容を確認",
       "status": "published",
       "created_at": "2026-11-27T10:02:00+09:00",
-      "updated_at": "2026-12-03T10:05:11+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-27T10:02:00+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 6,
       "related": [
+        "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/kihachi-10000007/",
-        "../../../products/gift/royce-10000483/",
-        "../../../products/food/henri-charpentier-10001755/",
-        "../../../products/food/henri-charpentier-10001741/"
+        "../../../products/gift/bellevie-harima-10084670/",
+        "../../../products/gift/royce-10000483/"
       ],
       "review_changes": 1
     },
@@ -35182,16 +35181,16 @@
       "title": "博多華味鳥 博多のご馳走 12点 ギフトの中身と常温保存の仕様",
       "status": "published",
       "created_at": "2026-11-30T10:01:37+09:00",
-      "updated_at": "2026-12-02T10:08:29+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-11-30T10:01:37+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
       "related": [
         "../../../products/gift/kihachi-10000007/",
-        "../../../products/gift/henri-charpentier-10002080/",
-        "../../../products/gift/royce-10000483/",
-        "../../../products/food/henri-charpentier-10001741/"
+        "../../../products/gift/henri-charpentier-10001037/",
+        "../../../products/gift/bellevie-harima-10084670/",
+        "../../../products/gift/henri-charpentier-10002080/"
       ],
       "review_changes": 1
     },
@@ -36162,7 +36161,7 @@
       "title": "sakuraku 深層HERBAL WHITE 洗濯洗剤の特徴と仕様",
       "status": "published",
       "created_at": "2026-12-01T10:04:06+09:00",
-      "updated_at": "2026-12-01T10:04:06+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-12-01T10:04:06+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -36170,8 +36169,8 @@
       "related": [
         "../../../products/living/rakuten24-11279568/",
         "../../../products/living/rakuten24-11200559/",
-        "../../../products/interior/eunicedress-10001812/",
-        "../../../products/fashion/adidas-10204230/"
+        "../../../products/living/rakutensokuhaimart-10040673/",
+        "../../../products/interior/eunicedress-10001812/"
       ],
       "review_changes": 2
     },
@@ -36484,16 +36483,16 @@
       "title": "アンリ・シャルパンティエ モンブラン・スペシャリテ・アソートの詰め合わせ内容と仕様",
       "status": "published",
       "created_at": "2026-12-02T10:05:36+09:00",
-      "updated_at": "2026-12-03T10:05:11+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-12-02T10:05:36+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 3,
       "related": [
         "../../../products/food/henri-charpentier-10001755/",
+        "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/kihachi-10000007/",
-        "../../../products/gift/henri-charpentier-10002080/",
-        "../../../products/food/kado-select-10000106/"
+        "../../../products/gift/henri-charpentier-10002080/"
       ],
       "review_changes": 2
     },
@@ -36894,16 +36893,16 @@
       "title": "ヨックモック ホリデー シーズン アソート 50個入のセット内容",
       "status": "published",
       "created_at": "2026-12-02T10:08:09+09:00",
-      "updated_at": "2026-12-03T10:05:11+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-12-02T10:08:09+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 7,
       "related": [
+        "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/kihachi-10000007/",
-        "../../../products/gift/royce-10000483/",
-        "../../../products/food/henri-charpentier-10001755/",
-        "../../../products/food/henri-charpentier-10001741/"
+        "../../../products/gift/bellevie-harima-10084670/",
+        "../../../products/gift/royce-10000483/"
       ],
       "review_changes": 3
     },
@@ -37154,16 +37153,16 @@
       "title": "アンリ・シャルパンティエのタルト・フリュイ・アソートS秋冬の内容と特徴",
       "status": "published",
       "created_at": "2026-12-03T10:02:00+09:00",
-      "updated_at": "2026-12-03T10:02:00+09:00",
+      "updated_at": "2026-12-04T10:06:01+09:00",
       "last_checked_at": "2026-12-03T10:02:00+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 3,
       "related": [
+        "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/food/henri-charpentier-10001741/",
         "../../../products/food/lindt-chocolate-10002111/",
-        "../../../products/food/kaisenshop-10015621/",
-        "../../../products/gift/kihachi-10000007/"
+        "../../../products/food/kaisenshop-10015621/"
       ],
       "review_changes": 2
     },
@@ -37626,7 +37625,7 @@
       "title": "ヨックモック カドー ドゥ ノエル 3種44個入の内容と特徴",
       "status": "published",
       "created_at": "2026-12-03T10:05:11+09:00",
-      "updated_at": "2026-12-03T10:05:11+09:00",
+      "updated_at": "2026-12-04T10:06:00+09:00",
       "last_checked_at": "2026-12-03T10:05:11+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -37634,8 +37633,515 @@
       "related": [
         "../../../products/gift/royce-10000483/",
         "../../../products/food/henri-charpentier-10001755/",
+        "../../../products/gift/henri-charpentier-10001037/",
+        "../../../products/gift/kihachi-10000007/"
+      ],
+      "review_changes": 2
+    },
+    "henri-charpentier:10001037": {
+      "item_code": "henri-charpentier:10001037",
+      "slug": "henri-charpentier-10001037",
+      "item_name": "お歳暮 クリスマス スイーツ お菓子 洋菓子 焼き菓子 ギフト 個包装 詰め合わせ 手土産 お祝い お返し 内祝い 退職 高級 おしゃれ 贈り物 プレゼント 手土産送料無料 HFM-30N2 フィナンシェ・マドレーヌ詰合せ 2種19個入",
+      "display_name": "お歳暮 スイーツ お菓子 洋菓子 焼き菓子 ギフト 個包装 詰め合わせ 手土産",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxo.dogkm6b2.g00qsfxo.dogkn27d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F771330%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhenri-charpentier%2Fi%2F10001037%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxo.dogkm6b2.g00qsfxo.dogkn27d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F771330%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "gift",
+      "category_label": "ギフト",
+      "keyword": "",
+      "product_type": "フィナンシェ・マドレーヌ詰合せ",
+      "keywords": [
+        "アンリ・シャルパンティエ",
+        "フィナンシェ",
+        "マドレーヌ",
+        "詰め合わせ",
+        "お歳暮",
+        "ギフト"
+      ],
+      "related_needs": [
+        "紅茶",
+        "コーヒー",
+        "包装紙・手提げ袋付きギフト"
+      ],
+      "primary_score": 67.3,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 12.3,
+        "rating": 10.0,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 55
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 93.3,
+      "lp_path": "products/gift/henri-charpentier-10001037/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/gift/henri-charpentier-10001037/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/henri-charpentier/cabinet/2026/specialfeature/gines/hfm-30_i_261029.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/henri-charpentier/cabinet/2026/specialfeature/oseibo2026/info_oseibo_sp.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "アンリ・シャルパンティエのフィナンシェ・マドレーヌ詰合せ",
+      "status": "published",
+      "created_at": "2026-12-04T10:02:12+09:00",
+      "updated_at": "2026-12-04T10:06:00+09:00",
+      "last_checked_at": "2026-12-04T10:02:12+09:00",
+      "fail_count": 0,
+      "voice": "要点先出しの簡潔調",
+      "auto_fixes": 2,
+      "related": [
+        "../../../products/gift/henri-charpentier-10002080/",
         "../../../products/gift/kihachi-10000007/",
-        "../../../products/gift/giftland-showa-10000007/"
+        "../../../products/gift/bellevie-harima-10084670/",
+        "../../../products/food/henri-charpentier-10001741/"
+      ],
+      "review_changes": 3
+    },
+    "sagatofu:10000000": {
+      "item_code": "sagatofu:10000000",
+      "slug": "sagatofu-10000000",
+      "item_name": "【日本三大美肌の湯 嬉野温泉名物 温泉湯豆腐AG3（3〜5名様分） 佐賀県産大豆使用】豆腐ギフト 食べ物 観光地応援 鍋 鍋セット 母の日 遅れてごめんね 父の日 お中元 敬老の日 ローカロリー 敬老の日 1400セット以上販売(令和8年1月1日～4月26日まで換算)",
+      "display_name": "豆腐ギフト 食べ物 観光地応援 鍋 鍋セット",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00q2jco.dogkm759.g00q2jco.dogkn2a9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsagatofu%2F699632%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsagatofu%2Fi%2F10000000%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00q2jco.dogkm759.g00q2jco.dogkn2a9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsagatofu%2F699632%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "温泉湯豆腐セット",
+      "keywords": [
+        "温泉湯豆腐",
+        "豆腐ギフト",
+        "佐嘉平川屋",
+        "鍋セット",
+        "お中元"
+      ],
+      "related_needs": [
+        "ご当地グルメ お取り寄せ",
+        "高級 豆腐 詰め合わせ",
+        "鍋用 調味料 胡麻だれ"
+      ],
+      "primary_score": 65.2,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 10.2,
+        "rating": 10.0,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 52
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 8,
+        "lp_fit": 4
+      },
+      "final_score": 89.2,
+      "lp_path": "products/food/sagatofu-10000000/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/sagatofu-10000000/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/sagatofu/cabinet/item_img/imgrc0077924767.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "佐嘉平川屋の温泉湯豆腐セットの特徴と仕様を確認",
+      "status": "published",
+      "created_at": "2026-12-04T10:03:12+09:00",
+      "updated_at": "2026-12-04T10:03:12+09:00",
+      "last_checked_at": "2026-12-04T10:03:12+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/food/cerestbread-10000185/",
+        "../../../products/food/henri-charpentier-10001755/",
+        "../../../products/food/ringerhut-10000331/",
+        "../../../products/food/henri-charpentier-10001741/"
+      ],
+      "review_changes": 3
+    },
+    "dog-kan:10000208": {
+      "item_code": "dog-kan:10000208",
+      "slug": "dog-kan-10000208",
+      "item_name": "【セットはさらにお得！】ロイヤルカナン 猫 キトン 2kg 成長後期の子猫専用キャットフード FHN まとめ買い 生後12ヶ月齢までの子猫用 プレミアムフード ドライ ドライフード 仔猫 3182550702423 ≪正規品≫ 【rccf11】",
+      "display_name": "ロイヤルカナン 猫 キトン 2kg 生後12ヶ月齢までの子猫用",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pr3zo.dogkmea5.g00pr3zo.dogkn7a7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdog-kan%2F9214398%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdog-kan%2Fi%2F10000208%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pr3zo.dogkmea5.g00pr3zo.dogkn7a7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdog-kan%2F9214398%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "pet",
+      "category_label": "ペット用品",
+      "keyword": "",
+      "product_type": "キャットフード",
+      "keywords": [
+        "ロイヤルカナン",
+        "キトン",
+        "子猫",
+        "キャットフード",
+        "ドライフード"
+      ],
+      "related_needs": [
+        "キャットフード用食器",
+        "猫用自動給餌器",
+        "子猫用ウェットフード",
+        "キャットタワー"
+      ],
+      "primary_score": 64.4,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 9.4,
+        "rating": 10.0,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 99
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 90.4,
+      "lp_path": "products/pet/dog-kan-10000208/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/pet/dog-kan-10000208/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/dog-kan/cabinet/royalcanin/9214398main.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "ロイヤルカナン 猫 キトン 2kg 生後12ヶ月齢までの子猫用",
+      "status": "published",
+      "created_at": "2026-12-04T10:03:41+09:00",
+      "updated_at": "2026-12-04T10:03:41+09:00",
+      "last_checked_at": "2026-12-04T10:03:41+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 18,
+      "related": [
+        "../../../products/pet/wwpc-10064883/",
+        "../../../products/pet/wwpc-10006754/",
+        "../../../products/pet/petdr-x-10000326/",
+        "../../../products/pet/wwpc-10064889/"
+      ],
+      "review_changes": 4
+    },
+    "imobuta:10000242": {
+      "item_code": "imobuta:10000242",
+      "slug": "imobuta-10000242",
+      "item_name": "【お歳暮 ハム ギフト 早割】千葉県産 ブランド豚 いも豚五宝セット \"お世話になった方への感謝の気持ちを込めた贈り物\" グルメ 詰め合わせ 国産 ソーセージ ウインナー ベーコン スネハム おつまみ セット 食べ物 プレゼント 御歳暮 冬ギフト[gf]",
+      "display_name": "千葉県産 いも豚五宝セット グルメ詰め合わせ",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tczko.dogkm762.g00tczko.dogkndfb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimobuta%2F0111%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fimobuta%2Fi%2F10000242%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tczko.dogkm762.g00tczko.dogkndfb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fimobuta%2F0111%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "ハム・ソーセージセット",
+      "keywords": [
+        "いも豚",
+        "ハムギフト",
+        "ソーセージ",
+        "詰め合わせ",
+        "千葉県産",
+        "お歳暮"
+      ],
+      "related_needs": [
+        "お歳暮・ギフト用のし対応商品",
+        "国産ブランド豚肉",
+        "ビール・ワインのおつまみセット"
+      ],
+      "primary_score": 62.5,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 8.9,
+        "rating": 8.6,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 5.0,
+        "rank": 98
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 87.5,
+      "lp_path": "products/food/imobuta-10000242/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/imobuta-10000242/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/imobuta/cabinet/sgf/2026/sgf_0111_t1.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "千葉県産いも豚五宝セットの仕様と特徴を解説",
+      "status": "published",
+      "created_at": "2026-12-04T10:04:06+09:00",
+      "updated_at": "2026-12-04T10:04:06+09:00",
+      "last_checked_at": "2026-12-04T10:04:06+09:00",
+      "fail_count": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 5,
+      "related": [
+        "../../../products/food/henri-charpentier-10001741/",
+        "../../../products/food/henri-charpentier-10001755/",
+        "../../../products/food/kado-select-10000106/",
+        "../../../products/food/maruirifood-10000029/"
+      ],
+      "review_changes": 1
+    },
+    "tential:10000330": {
+      "item_code": "tential:10000330",
+      "slug": "tential-10000330",
+      "item_name": "＼12/16 9:59まで20%ポイントバック／【TENTIAL 公式】リカバリーウェア BAKUNE スウェット パジャマ メンズ レディース 疲労回復パジャマ バクネ トップス ボトムス 上下セット 長袖 男性 女性 テンシャル バクネ ルームウェア冬 部屋着 健康 ギフト ばくね クリスマス",
+      "display_name": "リカバリーウェア BAKUNE スウェット パジャマ メンズ レディース",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00thbmo.dogkm256.g00thbmo.dogkn89e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftential%2Fbakune-sweat-m_25fw%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftential%2Fi%2F10000330%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00thbmo.dogkm256.g00thbmo.dogkn89e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftential%2Fbakune-sweat-m_25fw%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "health",
+      "category_label": "健康・リラックス",
+      "keyword": "",
+      "product_type": "リカバリーウェア",
+      "keywords": [
+        "TENTIAL",
+        "BAKUNE",
+        "リカバリーウェア",
+        "疲労回復パジャマ",
+        "一般医療機器"
+      ],
+      "related_needs": [
+        "アイマスク",
+        "まくら",
+        "マットレス",
+        "ルームシューズ"
+      ],
+      "primary_score": 60.4,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 12.1,
+        "rating": 8.8,
+        "price": 10,
+        "images": 10,
+        "specificity": 4.5,
+        "trend_bonus": 7.0,
+        "rank": 30
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 87.4,
+      "lp_path": "products/health/tential-10000330/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/health/tential-10000330/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/tential/cabinet/13757035/imgrc0142353720.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "リカバリーウェア BAKUNE スウェットの機能と特徴を確認",
+      "status": "published",
+      "created_at": "2026-12-04T10:04:31+09:00",
+      "updated_at": "2026-12-04T10:04:31+09:00",
+      "last_checked_at": "2026-12-04T10:04:31+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 6,
+      "related": [
+        "../../../products/interior/dondon-10001821/",
+        "../../../products/interior/tansu-10043927/",
+        "../../../products/interior/weiwei-10022083/",
+        "../../../products/interior/bedandmat-10013442/"
+      ],
+      "review_changes": 2
+    },
+    "rakutensokuhaimart:10040673": {
+      "item_code": "rakutensokuhaimart:10040673",
+      "slug": "rakutensokuhaimart-10040673",
+      "item_name": "アリエール ジェルボール テラジャンボ 洗濯洗剤 詰替 【アリエール ジェルボール】 プロパワー クリーンフレッシュ 77個入 / 微香 83個入 / レギュラー 洗浄消臭 89個入 / 部屋干し用 89個入",
+      "display_name": "アリエール ジェルボール 洗濯洗剤 詰替",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00ugyno.dogkm164.g00ugyno.dogkn504/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F700047%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakutensokuhaimart%2Fi%2F10040673%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00ugyno.dogkm164.g00ugyno.dogkn504/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutensokuhaimart%2F700047%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "living",
+      "category_label": "生活雑貨・日用品",
+      "keyword": "",
+      "product_type": "洗濯洗剤",
+      "keywords": [
+        "アリエール",
+        "ジェルボール",
+        "洗濯洗剤",
+        "詰め替え",
+        "部屋干し"
+      ],
+      "related_needs": [
+        "柔軟剤",
+        "洗濯槽クリーナー",
+        "ハンガー・物干しグッズ"
+      ],
+      "primary_score": 60.9,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 7.8,
+        "rating": 8.1,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 6.0,
+        "rank": 19
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 8,
+        "lp_fit": 4
+      },
+      "final_score": 85.9,
+      "lp_path": "products/living/rakutensokuhaimart-10040673/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/living/rakutensokuhaimart-10040673/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/sku/700047-sku.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/wbsku/wb700047-sku.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/rakutensokuhaimart/cabinet/rakuten24/wb754/4987176284754.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "アリエール ジェルボール 洗濯洗剤詰替の特徴と違い",
+      "status": "published",
+      "created_at": "2026-12-04T10:05:00+09:00",
+      "updated_at": "2026-12-04T10:05:00+09:00",
+      "last_checked_at": "2026-12-04T10:05:00+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 1,
+      "related": [
+        "../../../products/living/rakuten24-11279568/",
+        "../../../products/living/rakuten24-11228829/",
+        "../../../products/living/rakuten24-11163653/",
+        "../../../products/living/kurashi-zakka-10002489/"
+      ],
+      "review_changes": 2
+    },
+    "bellevie-harima:10084670": {
+      "item_code": "bellevie-harima:10084670",
+      "slug": "bellevie-harima-10084670",
+      "item_name": "お歳暮 冬ギフト ジュース 【楽天1位】”たっぷり22本入りウェルチギフト ” 19%OFF ドリンク詰め合わせ ウェルチ 100％ 果汁ギフトセット Welch's WS30T / 飲み物 子供 ファミリー フルーツジュース gws 送料無料 七五三内祝い",
+      "display_name": "ウェルチ 100％ 果汁ギフトセット ドリンク詰め合わせ",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.dogkmb6a.g00q1q9o.dogkn077/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fcalpis_011%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbellevie-harima%2Fi%2F10084670%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00q1q9o.dogkmb6a.g00q1q9o.dogkn077/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbellevie-harima%2Fcalpis_011%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "gift",
+      "category_label": "ギフト",
+      "keyword": "",
+      "product_type": "ジュース詰め合わせギフト",
+      "keywords": [
+        "ウェルチ",
+        "ギフト",
+        "ジュース",
+        "詰め合わせ",
+        "100%果汁",
+        "お歳暮"
+      ],
+      "related_needs": [
+        "コーヒーギフト",
+        "お菓子詰め合わせ",
+        "カタログギフト",
+        "調味料ギフト"
+      ],
+      "primary_score": 62.4,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 11.3,
+        "rating": 9.5,
+        "price": 10,
+        "images": 10,
+        "specificity": 6.6,
+        "trend_bonus": 4.0,
+        "rank": 85
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 88.4,
+      "lp_path": "products/gift/bellevie-harima-10084670/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/gift/bellevie-harima-10084670/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/bellevie-harima/cabinet/food/calpis/ws30s_01.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "ウェルチ果汁ギフトセットの詰め合わせ内容と仕様",
+      "status": "published",
+      "created_at": "2026-12-04T10:05:34+09:00",
+      "updated_at": "2026-12-04T10:05:34+09:00",
+      "last_checked_at": "2026-12-04T10:05:34+09:00",
+      "fail_count": 0,
+      "voice": "落ち着いた解説調",
+      "auto_fixes": 5,
+      "related": [
+        "../../../products/gift/henri-charpentier-10001037/",
+        "../../../products/gift/kihachi-10000007/",
+        "../../../products/food/henri-charpentier-10001741/",
+        "../../../products/gift/royce-10000483/"
+      ],
+      "review_changes": 1
+    },
+    "support-3shop:10000340": {
+      "item_code": "support-3shop:10000340",
+      "slug": "support-3shop-10000340",
+      "item_name": "掛け布団カバー シングル セミダブル ダブル 綿100 白 無地 綿 綿100％ 布団カバー 掛けカバー スナップボタン シングルロング 子供 柔らかい おしゃれ かわいい オールシーズン 毛玉にならない 単品 業務用 まとめ買い 介護施設 旅館 ホテル",
+      "display_name": "綿100％ 掛け布団カバー シングル セミダブル ダブル",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tqb5o.dogkm4bd.g00tqb5o.dogkn646/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupport-3shop%2Fka-coverwh-sl%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsupport-3shop%2Fi%2F10000340%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tqb5o.dogkm4bd.g00tqb5o.dogkn646/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsupport-3shop%2Fka-coverwh-sl%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "interior",
+      "category_label": "収納・インテリア",
+      "keyword": "",
+      "product_type": "掛け布団カバー",
+      "keywords": [
+        "掛け布団カバー",
+        "綿100",
+        "スナップボタン",
+        "オールシーズン",
+        "ウォッシャブル"
+      ],
+      "related_needs": [
+        "枕カバー",
+        "ボックスシーツ",
+        "ワンタッチシーツ",
+        "敷布団カバー"
+      ],
+      "primary_score": 62.4,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 9.9,
+        "rating": 7.5,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 80
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 88.4,
+      "lp_path": "products/interior/support-3shop-10000340/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/interior/support-3shop-10000340/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/support-3shop/cabinet/cover/c100-cover/sup124_main_260912.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/support-3shop/cabinet/cover/c100-cover/sup124_03_260806.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "綿100％掛け布団カバーの仕様とスナップボタン留めを確認",
+      "status": "published",
+      "created_at": "2026-12-04T10:06:00+09:00",
+      "updated_at": "2026-12-04T10:06:00+09:00",
+      "last_checked_at": "2026-12-04T10:06:00+09:00",
+      "fail_count": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/interior/coyoli-10000347/",
+        "../../../products/health/33taiyo-10000020/",
+        "../../../products/interior/kaiminya-10000039/",
+        "../../../products/interior/carpetsingu-kaiteki-10114204/"
       ],
       "review_changes": 2
     }
@@ -37644,13 +38150,13 @@
     "next_category": 4,
     "next_ranking_source": 0,
     "gemini_calls": {
-      "2026-11-27": 31,
       "2026-11-28": 0,
       "2026-11-29": 35,
       "2026-11-30": 41,
       "2026-12-01": 35,
       "2026-12-02": 36,
-      "2026-12-03": 38
+      "2026-12-03": 38,
+      "2026-12-04": 30
     }
   }
 }
