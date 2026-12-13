@@ -582,8 +582,8 @@
       "title": "ハグモッチ抱き枕のサイズ・高さ調整・手入れを確認",
       "status": "published",
       "created_at": "2026-09-25T00:42:38+09:00",
-      "updated_at": "2026-11-30T10:05:47+09:00",
-      "last_checked_at": "2026-11-07T10:00:17+09:00",
+      "updated_at": "2026-12-13T10:00:03+09:00",
+      "last_checked_at": "2026-12-13T10:00:03+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 4,
@@ -8938,14 +8938,65 @@
     },
     "dasimon:10000055": {
       "item_code": "dasimon:10000055",
+      "slug": "dasimon-10000055",
       "item_name": "★楽天1位★＼86%OFF！30%OFFクーポン+P2で2,045円！／Ennice【ANC対応・液晶付きイヤホン】骨伝導イヤホン bluetooth ワイヤレスイヤホン IPX7 耳掛け ENCノイズキャンセリング 多機能タッチスクリーン OWSイヤホン 耳を塞がない 小型/軽量 会議/運動/ゲーム",
+      "display_name": "Ennice 骨伝導イヤホン bluetooth ワイヤレスイヤホン IPX7 耳掛け ENCノイズキャンセリング",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00um25o.dogkmd37.g00um25o.dogkn209/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdasimon%2Fennice-s10%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdasimon%2Fi%2F10000055%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00um25o.dogkmd37.g00um25o.dogkn209/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdasimon%2Fennice-s10%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "category": "other",
-      "status": "excluded",
-      "reason": "AI判定でLP化に不向き: 商品名では「骨伝導イヤホン」とされていますが、説明では「イヤーカフ型」「耳をふさがないオープンイヤースタイル」と記載され、骨伝導方式かどうかを確認できません。また、商品名のANC・IPX7についても、説明から機能の内容や防水性能の等級を確認できず、購入判断に重要な商品特性に不明点があります。",
-      "primary_score": 67.0,
-      "created_at": "2026-10-08T10:02:36+09:00",
-      "updated_at": "2026-10-08T10:02:36+09:00"
+      "category": "pc-smartphone",
+      "category_label": "PC・スマホ周辺機器",
+      "keyword": "",
+      "product_type": "ワイヤレスイヤホン",
+      "keywords": [
+        "ワイヤレスイヤホン",
+        "骨伝導イヤホン",
+        "オープンイヤー",
+        "耳掛け",
+        "Bluetooth6.0"
+      ],
+      "related_needs": [
+        "ワイヤレス充電器",
+        "スマホスタンド",
+        "イヤホンケース"
+      ],
+      "primary_score": 67.2,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 14.3,
+        "rating": 7.9,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 98
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 8,
+        "lp_fit": 4
+      },
+      "final_score": 91.2,
+      "lp_path": "products/pc-smartphone/dasimon-10000055/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/pc-smartphone/dasimon-10000055/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/dasimon/cabinet/13831376/13878647/s10-2045.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "Ennice ワイヤレスイヤホン S10の仕様と特徴を整理",
+      "status": "published",
+      "created_at": "2026-12-13T10:01:21+09:00",
+      "updated_at": "2026-12-13T10:01:21+09:00",
+      "last_checked_at": "2026-12-13T10:01:21+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/pc-smartphone/hitidear-10000115/",
+        "../../../products/pc-smartphone/starfocus-10002278/",
+        "../../../products/pc-smartphone/anker-10001959/",
+        "../../../products/pc-smartphone/anker-10001561/"
+      ],
+      "review_changes": 1
     },
     "nanobig:10000898": {
       "item_code": "nanobig:10000898",
@@ -11876,16 +11927,16 @@
       "title": "板前魂の花籠 和洋風3段重3人前おせちの仕様と特徴",
       "status": "published",
       "created_at": "2026-12-12T10:01:49+09:00",
-      "updated_at": "2026-12-12T10:01:49+09:00",
+      "updated_at": "2026-12-13T10:04:38+09:00",
       "last_checked_at": "2026-12-12T10:01:49+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/food/kanidokoro-10001911/",
         "../../../products/food/kouragumi-10001537/",
         "../../../products/food/2-itamae-10000942/",
-        "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/marukichi-kayano-10000017/"
+        "../../../products/food/kouragumi-10000004/"
       ],
       "review_changes": 3
     },
@@ -14407,16 +14458,16 @@
       "title": "冷蔵庫マットのサイズ・素材選び｜透明ポリカーボネート製",
       "status": "published",
       "created_at": "2026-10-16T10:02:30+09:00",
-      "updated_at": "2026-11-19T10:00:07+09:00",
+      "updated_at": "2026-12-13T10:04:40+09:00",
       "last_checked_at": "2026-11-19T10:00:07+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
       "related": [
         "../../../products/kitchen/kurashi-zakka-10002344/",
+        "../../../products/food/kanidokoro-10001911/",
         "../../../products/living/tfi-shop-10000005/",
-        "../../../products/living/toucher-home-10000396/",
-        "../../../products/living/hiromifashionhouse-10005004/"
+        "../../../products/living/toucher-home-10000396/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -17414,16 +17465,16 @@
       "title": "セラベイク パウンドケーキ型M｜サイズ・対応機器・注意点",
       "status": "published",
       "created_at": "2026-10-20T10:08:24+09:00",
-      "updated_at": "2026-11-29T10:00:05+09:00",
+      "updated_at": "2026-12-13T10:04:40+09:00",
       "last_checked_at": "2026-11-29T10:00:05+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 0,
       "related": [
         "../../../products/kitchen/auc-risecreation-10005445/",
+        "../../../products/kitchen/asktrading-10062410/",
         "../../../products/kitchen/roomy-10015766/",
-        "../../../products/kitchen/scope-10005932/",
-        "../../../products/kitchen/plywood-10017400/"
+        "../../../products/kitchen/scope-10005932/"
       ],
       "review_changes": 3,
       "missing_count": 1
@@ -19399,7 +19450,7 @@
       "title": "カニ ポーション ずわい蟹のむき身特徴と調理法",
       "status": "published",
       "created_at": "2026-11-02T10:03:09+09:00",
-      "updated_at": "2026-12-05T10:06:28+09:00",
+      "updated_at": "2026-12-13T10:04:40+09:00",
       "last_checked_at": "2026-12-05T10:00:10+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -19408,7 +19459,7 @@
         "../../../products/food/henri-charpentier-10001755/",
         "../../../products/food/1129saisonb-10000102/",
         "../../../products/food/rl-waffle-10000033/",
-        "../../../products/food/henri-charpentier-10001741/"
+        "../../../products/food/matsuyoshi-10002535/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -21726,7 +21777,7 @@
       "item_name": "【最安値に挑戦 2800円】【12月より価格改定】 日本製 ホテルスタイルタオル ビッグフェイスタオル 4枚セット 【圧縮】 楽天1位受賞 / 約40×100cm タオル フェイスタオル 小さめ バスタオル 厚手 セット メディア掲載 #バスタオルやめました lt",
       "display_name": "日本製 ホテルスタイルタオル ビッグフェイスタオル 4枚セット",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qcmko.dogkm3ba.g00qcmko.dogkne70/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftoucher-home%2F925619%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftoucher-home%2Fi%2F10000396%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qcmko.dogkm3ba.g00qcmko.dogkne70/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftoucher-home%2F925619%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qcmko.dogkm3ba.g00qcmko.dogkne70/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftoucher-home%2F925619%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftoucher-home%2Fi%2F10000396%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "living",
       "category_label": "生活雑貨・日用品",
       "keyword": "",
@@ -21771,8 +21822,8 @@
       "title": "泉州タオル ビッグフェイスタオル4枚セットの仕様と確認点",
       "status": "published",
       "created_at": "2026-11-07T10:01:43+09:00",
-      "updated_at": "2026-11-07T10:01:43+09:00",
-      "last_checked_at": "2026-11-07T10:01:43+09:00",
+      "updated_at": "2026-12-13T10:00:05+09:00",
+      "last_checked_at": "2026-12-13T10:00:05+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
@@ -21782,7 +21833,9 @@
         "../../../products/baby/auc-risecreation-10005198/",
         "../../../products/interior/eunicedress-10001812/"
       ],
-      "review_changes": 2
+      "review_changes": 2,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "renfrojapan:10000086": {
       "item_code": "renfrojapan:10000086",
@@ -21901,8 +21954,8 @@
       "title": "はすやの粉なっとうあらびき84gの特徴と食べ方を整理",
       "status": "published",
       "created_at": "2026-11-07T10:03:03+09:00",
-      "updated_at": "2026-12-03T10:05:12+09:00",
-      "last_checked_at": "2026-11-07T10:03:03+09:00",
+      "updated_at": "2026-12-13T10:00:06+09:00",
+      "last_checked_at": "2026-12-13T10:00:06+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 1,
@@ -21912,7 +21965,8 @@
         "../../../products/food/has-10000485/",
         "../../../products/health/kyowashokken-10000081/"
       ],
-      "review_changes": 1
+      "review_changes": 1,
+      "missing_count": 1
     },
     "cerestbread:10000185": {
       "item_code": "cerestbread:10000185",
@@ -21920,7 +21974,7 @@
       "item_name": "セレストブレッドオリジナル もちもち ベーグル 選べる12個セット 4種類×3個 ローファット［冷凍のみ］【送料無料】【3～4営業日以内に出荷】",
       "display_name": "セレストブレッド もちもち ベーグル 12個セット",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00u1k9o.dogkm004.g00u1k9o.dogkn93d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcerestbread%2F49008-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcerestbread%2Fi%2F10000185%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00u1k9o.dogkm004.g00u1k9o.dogkn93d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcerestbread%2F49008-1%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00u1k9o.dogkm004.g00u1k9o.dogkn93d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcerestbread%2F49008-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcerestbread%2Fi%2F10000185%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "food",
       "category_label": "食品・飲料",
       "keyword": "",
@@ -21965,8 +22019,8 @@
       "title": "セレストブレッド もちもちベーグル12個セットの特徴と選び方",
       "status": "published",
       "created_at": "2026-11-07T10:03:29+09:00",
-      "updated_at": "2026-12-07T10:04:57+09:00",
-      "last_checked_at": "2026-11-07T10:03:29+09:00",
+      "updated_at": "2026-12-13T10:00:08+09:00",
+      "last_checked_at": "2026-12-13T10:00:08+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
@@ -21976,7 +22030,9 @@
         "../../../products/food/kouragumi-10000004/",
         "../../../products/food/sanwa-junkei-10000571/"
       ],
-      "review_changes": 1
+      "review_changes": 1,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "nuthyougo:10000672": {
       "item_code": "nuthyougo:10000672",
@@ -22030,8 +22086,8 @@
       "title": "素焼きミックスナッツ 1kg の特徴と原材料の整理",
       "status": "published",
       "created_at": "2026-11-07T10:04:01+09:00",
-      "updated_at": "2026-12-11T10:06:52+09:00",
-      "last_checked_at": "2026-11-07T10:04:01+09:00",
+      "updated_at": "2026-12-13T10:00:10+09:00",
+      "last_checked_at": "2026-12-13T10:00:10+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
@@ -22041,7 +22097,8 @@
         "../../../products/food/ringerhut-10000331/",
         "../../../products/food/dripcoffee-10000044/"
       ],
-      "review_changes": 4
+      "review_changes": 4,
+      "missing_count": 1
     },
     "rakuten24:11163653": {
       "item_code": "rakuten24:11163653",
@@ -22049,7 +22106,7 @@
       "item_name": "【1種類を選べる】アリエール 洗濯洗剤 液体 詰め替え(1950g×6セット)【アリエール 液体】[洗剤 洗濯 アリエール ジェル ウルトラジャンボ]",
       "display_name": "アリエール 洗濯洗剤 液体 詰め替え(1950g×6セット)",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.dogkmce2.g00r136o.dogknf66/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405025%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11163653%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.dogkmce2.g00r136o.dogknf66/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405025%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r136o.dogkmce2.g00r136o.dogknf66/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frakuten24%2F405025%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frakuten24%2Fi%2F11163653%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "living",
       "category_label": "生活雑貨・日用品",
       "keyword": "",
@@ -22094,8 +22151,8 @@
       "title": "アリエール液体洗剤の詰め替え6セット！種類と仕様を整理",
       "status": "published",
       "created_at": "2026-11-07T10:04:35+09:00",
-      "updated_at": "2026-12-02T10:08:30+09:00",
-      "last_checked_at": "2026-11-07T10:04:35+09:00",
+      "updated_at": "2026-12-13T10:00:12+09:00",
+      "last_checked_at": "2026-12-13T10:00:12+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 4,
@@ -22105,7 +22162,9 @@
         "../../../products/living/rakuten24-11343419/",
         "../../../products/living/rakuten24-11348602/"
       ],
-      "review_changes": 2
+      "review_changes": 2,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "anker:10001908": {
       "item_code": "anker:10001908",
@@ -22113,7 +22172,7 @@
       "item_name": "Anker Power Bank (10000mAh, 22.5W) (モバイルバッテリー 10000mAh 最大22.5W出力 USB-C & USB-C ケーブル付属 ディスプレイ搭載) 【USB PD/PowerIQ搭載/PSE技術基準適合】iPhone 15 Android iPad その他各種機器対応",
       "display_name": "Anker Power Bank 10000mAh 22.5W",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rr09o.dogkmb2c.g00rr09o.dogkn6f7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fa1257%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fanker%2Fi%2F10001908%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00rr09o.dogkmb2c.g00rr09o.dogkn6f7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fa1257%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00rr09o.dogkmb2c.g00rr09o.dogkn6f7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fanker%2Fa1257%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fanker%2Fi%2F10001908%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "pc-smartphone",
       "category_label": "PC・スマホ周辺機器",
       "keyword": "",
@@ -22158,8 +22217,8 @@
       "title": "Anker Power Bank 10000mAh 22.5Wの仕様と特長",
       "status": "published",
       "created_at": "2026-11-07T10:05:07+09:00",
-      "updated_at": "2026-12-07T10:04:57+09:00",
-      "last_checked_at": "2026-11-07T10:05:07+09:00",
+      "updated_at": "2026-12-13T10:00:14+09:00",
+      "last_checked_at": "2026-12-13T10:00:14+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 1,
@@ -22169,7 +22228,9 @@
         "../../../products/pc-smartphone/hitidear-10000115/",
         "../../../products/pc-smartphone/anker-10001561/"
       ],
-      "review_changes": 3
+      "review_changes": 3,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "kyunan:10001288": {
       "item_code": "kyunan:10001288",
@@ -22177,7 +22238,7 @@
       "item_name": "＼神トク20%OFFクーポン／1000円→800円！ 美粉屋 こなゆきコラーゲン 100000mg 一番搾りの高純度コラーゲン(低糖質・低脂質) 1000円ポッキリ 送料無料 コラーゲンパウダー 粉末 サプリ 国産100％ 粉末 高純度低分子 コラーゲンペプチド 国内製造 タマチャンショップ",
       "display_name": "美粉屋 こなゆきコラーゲン 100000mg 一番搾りの高純度コラーゲン",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pwf8o.dogkm681.g00pwf8o.dogkn83e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyunan%2F1418025%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkyunan%2Fi%2F10001288%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pwf8o.dogkm681.g00pwf8o.dogkn83e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyunan%2F1418025%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pwf8o.dogkm681.g00pwf8o.dogkn83e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkyunan%2F1418025%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkyunan%2Fi%2F10001288%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "health",
       "category_label": "健康・リラックス",
       "keyword": "",
@@ -22221,8 +22282,8 @@
       "title": "美粉屋 こなゆきコラーゲン 一番搾り低分子コラーゲンパウダーの仕様整理",
       "status": "published",
       "created_at": "2026-11-07T10:05:35+09:00",
-      "updated_at": "2026-11-30T10:05:46+09:00",
-      "last_checked_at": "2026-11-07T10:05:35+09:00",
+      "updated_at": "2026-12-13T10:00:15+09:00",
+      "last_checked_at": "2026-12-13T10:00:15+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 1,
@@ -22232,7 +22293,9 @@
         "../../../products/health/realstyle4u-10002388/",
         "../../../products/health/x-plosion-10000017/"
       ],
-      "review_changes": 1
+      "review_changes": 1,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "wtw-cctv-camera:10000924": {
       "item_code": "wtw-cctv-camera:10000924",
@@ -22240,7 +22303,7 @@
       "item_name": "現在4年連続1位 創業48年日本自社工場開発生産 みてるちゃん 500万 5GHz ベビーモニター 防犯カメラ Amazon国内サーバー自社契約 ペットカメラ 自動追跡 見守りカメラ ワイヤレス 屋内 監視カメラ 小型",
       "display_name": "みてるちゃん 500万 5GHz ベビーモニター 防犯カメラ",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qo77o.dogkmaad.g00qo77o.dogkn4b9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwtw-cctv-camera%2Fwtw-ipw108%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwtw-cctv-camera%2Fi%2F10000924%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qo77o.dogkmaad.g00qo77o.dogkn4b9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwtw-cctv-camera%2Fwtw-ipw108%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qo77o.dogkmaad.g00qo77o.dogkn4b9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwtw-cctv-camera%2Fwtw-ipw108%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwtw-cctv-camera%2Fi%2F10000924%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "appliances",
       "category_label": "家電",
       "keyword": "",
@@ -22285,8 +22348,8 @@
       "title": "みてるちゃん見守りカメラの仕様と特徴を解説",
       "status": "published",
       "created_at": "2026-11-07T10:06:04+09:00",
-      "updated_at": "2026-12-06T10:08:31+09:00",
-      "last_checked_at": "2026-11-07T10:06:04+09:00",
+      "updated_at": "2026-12-13T10:00:16+09:00",
+      "last_checked_at": "2026-12-13T10:00:16+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
@@ -22296,7 +22359,9 @@
         "../../../products/appliances/hotch-potch-10017531/",
         "../../../products/appliances/auc-risecreation-10004620/"
       ],
-      "review_changes": 1
+      "review_changes": 1,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "auc-ningyohonpo:10001953": {
       "item_code": "auc-ningyohonpo:10001953",
@@ -26603,16 +26668,16 @@
       "title": "西京漬けのセット選びで迷う方へ。低塩設計と内容を解説",
       "status": "published",
       "created_at": "2026-11-14T10:02:52+09:00",
-      "updated_at": "2026-12-12T10:04:45+09:00",
+      "updated_at": "2026-12-13T10:04:39+09:00",
       "last_checked_at": "2026-11-14T10:02:52+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
       "related": [
         "../../../products/food/rl-waffle-10000033/",
+        "../../../products/food/matsuyoshi-10002535/",
         "../../../products/food/henri-charpentier-10001741/",
-        "../../../products/food/kiraku-senzaki-10000217/",
-        "../../../products/food/kado-select-10000106/"
+        "../../../products/food/kiraku-senzaki-10000217/"
       ],
       "review_changes": 2
     },
@@ -27639,7 +27704,7 @@
       "title": "天然魚の西京漬＆粕漬ギフトセットの内容と特徴",
       "status": "published",
       "created_at": "2026-11-16T10:01:39+09:00",
-      "updated_at": "2026-12-05T10:06:27+09:00",
+      "updated_at": "2026-12-13T10:04:39+09:00",
       "last_checked_at": "2026-11-16T10:01:39+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -27648,7 +27713,7 @@
         "../../../products/food/ringerhut-10000331/",
         "../../../products/food/tarunoaji-10000405/",
         "../../../products/food/rl-waffle-10000033/",
-        "../../../products/food/henri-charpentier-10001741/"
+        "../../../products/food/matsuyoshi-10002535/"
       ],
       "review_changes": 2
     },
@@ -30190,7 +30255,7 @@
       "title": "パティスリーキハチの焼菓子ギフト20個入のセット内容と特徴",
       "status": "published",
       "created_at": "2026-11-21T10:01:25+09:00",
-      "updated_at": "2026-12-04T10:06:01+09:00",
+      "updated_at": "2026-12-13T10:04:39+09:00",
       "last_checked_at": "2026-11-21T10:01:25+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -30199,7 +30264,7 @@
         "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/giftland-showa-10000007/",
         "../../../products/gift/bellevie-harima-10084670/",
-        "../../../products/food/henri-charpentier-10001741/"
+        "../../../products/gift/proudia-10000040/"
       ],
       "review_changes": 2
     },
@@ -34131,7 +34196,7 @@
       "title": "磁性鍋 電子レンジ専用調理鍋の仕様と特徴を整理",
       "status": "published",
       "created_at": "2026-11-27T10:02:21+09:00",
-      "updated_at": "2026-12-01T10:04:53+09:00",
+      "updated_at": "2026-12-13T10:04:39+09:00",
       "last_checked_at": "2026-11-27T10:02:21+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -34139,8 +34204,8 @@
       "related": [
         "../../../products/kitchen/kurashi-zakka-10001500/",
         "../../../products/kitchen/latuna-10000000/",
-        "../../../products/kitchen/roomy-10015766/",
-        "../../../products/kitchen/scope-10005932/"
+        "../../../products/kitchen/asktrading-10062410/",
+        "../../../products/kitchen/roomy-10015766/"
       ],
       "review_changes": 2
     },
@@ -35356,7 +35421,7 @@
       "title": "黄金屋 極とろ メガ盛り博多もつ鍋セットの内容と特徴",
       "status": "published",
       "created_at": "2026-11-30T10:01:17+09:00",
-      "updated_at": "2026-12-07T10:04:57+09:00",
+      "updated_at": "2026-12-13T10:04:39+09:00",
       "last_checked_at": "2026-11-30T10:01:17+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -35365,7 +35430,7 @@
         "../../../products/food/once-in-10000163/",
         "../../../products/food/ringerhut-10000331/",
         "../../../products/food/motunabe-10000006/",
-        "../../../products/food/sanju-10000031/"
+        "../../../products/food/matsuyoshi-10002535/"
       ],
       "review_changes": 2
     },
@@ -36337,7 +36402,7 @@
       "title": "神戸牛肩ロースすき焼き・しゃぶしゃぶ500gの特徴と仕様",
       "status": "published",
       "created_at": "2026-12-01T10:03:40+09:00",
-      "updated_at": "2026-12-03T10:05:11+09:00",
+      "updated_at": "2026-12-13T10:04:39+09:00",
       "last_checked_at": "2026-12-01T10:03:40+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -36345,8 +36410,8 @@
       "related": [
         "../../../products/food/1129saisonb-10000102/",
         "../../../products/food/kobebeef-10000005/",
-        "../../../products/food/motunabe-10000007/",
-        "../../../products/food/henri-charpentier-10001755/"
+        "../../../products/food/matsuyoshi-10002535/",
+        "../../../products/food/motunabe-10000007/"
       ],
       "review_changes": 1
     },
@@ -37660,7 +37725,7 @@
       "title": "アラジン グラファイトトースターの仕様と特徴を整理",
       "status": "published",
       "created_at": "2026-12-03T10:03:53+09:00",
-      "updated_at": "2026-12-03T10:03:53+09:00",
+      "updated_at": "2026-12-13T10:04:39+09:00",
       "last_checked_at": "2026-12-03T10:03:53+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -37668,8 +37733,8 @@
       "related": [
         "../../../products/kitchen/kurashi-zakka-10001500/",
         "../../../products/kitchen/kurashi-zakka-10002344/",
-        "../../../products/kitchen/roomy-10015766/",
-        "../../../products/kitchen/scope-10005932/"
+        "../../../products/kitchen/asktrading-10062410/",
+        "../../../products/kitchen/roomy-10015766/"
       ],
       "review_changes": 1
     },
@@ -37930,7 +37995,7 @@
       "title": "アンリ・シャルパンティエのフィナンシェ・マドレーヌ詰合せ",
       "status": "published",
       "created_at": "2026-12-04T10:02:12+09:00",
-      "updated_at": "2026-12-04T10:06:00+09:00",
+      "updated_at": "2026-12-13T10:04:39+09:00",
       "last_checked_at": "2026-12-04T10:02:12+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -37939,7 +38004,7 @@
         "../../../products/gift/henri-charpentier-10002080/",
         "../../../products/gift/kihachi-10000007/",
         "../../../products/gift/bellevie-harima-10084670/",
-        "../../../products/food/henri-charpentier-10001741/"
+        "../../../products/gift/proudia-10000040/"
       ],
       "review_changes": 3
     },
@@ -38118,7 +38183,7 @@
       "title": "千葉県産いも豚五宝セットの仕様と特徴を解説",
       "status": "published",
       "created_at": "2026-12-04T10:04:06+09:00",
-      "updated_at": "2026-12-12T10:04:44+09:00",
+      "updated_at": "2026-12-13T10:04:39+09:00",
       "last_checked_at": "2026-12-04T10:04:06+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -38127,7 +38192,7 @@
         "../../../products/food/rl-waffle-10000033/",
         "../../../products/food/henri-charpentier-10001741/",
         "../../../products/food/henri-charpentier-10001755/",
-        "../../../products/food/kiraku-senzaki-10000217/"
+        "../../../products/food/matsuyoshi-10002535/"
       ],
       "review_changes": 1
     },
@@ -38309,7 +38374,7 @@
       "title": "ウェルチ果汁ギフトセットの詰め合わせ内容と仕様",
       "status": "published",
       "created_at": "2026-12-04T10:05:34+09:00",
-      "updated_at": "2026-12-10T10:06:33+09:00",
+      "updated_at": "2026-12-13T10:04:39+09:00",
       "last_checked_at": "2026-12-04T10:05:34+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -38317,8 +38382,8 @@
       "related": [
         "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/kihachi-10000007/",
-        "../../../products/gift/shiseido-parlour-10000382/",
-        "../../../products/food/rl-waffle-10000033/"
+        "../../../products/gift/proudia-10000040/",
+        "../../../products/gift/shiseido-parlour-10000382/"
       ],
       "review_changes": 1
     },
@@ -38953,7 +39018,7 @@
       "title": "Nextorage ベッドルームNX1 ホームプロジェクター小型の特徴と仕様",
       "status": "published",
       "created_at": "2026-12-05T10:06:27+09:00",
-      "updated_at": "2026-12-05T10:06:27+09:00",
+      "updated_at": "2026-12-13T10:04:39+09:00",
       "last_checked_at": "2026-12-05T10:06:27+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -38961,8 +39026,8 @@
       "related": [
         "../../../products/appliances/anker-10002482/",
         "../../../products/pc-smartphone/gracevally-10000003/",
-        "../../../products/pc-smartphone/anker-10002334/",
-        "../../../products/appliances/hotch-potch-10017531/"
+        "../../../products/pc-smartphone/dasimon-10000055/",
+        "../../../products/pc-smartphone/anker-10002334/"
       ],
       "review_changes": 1
     },
@@ -42811,16 +42876,16 @@
       "title": "得々ふぐ鍋・刺身セット4-5人前の内容と特徴",
       "status": "published",
       "created_at": "2026-12-12T10:02:10+09:00",
-      "updated_at": "2026-12-12T10:02:10+09:00",
+      "updated_at": "2026-12-13T10:04:38+09:00",
       "last_checked_at": "2026-12-12T10:02:10+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 2,
       "related": [
         "../../../products/food/rl-waffle-10000033/",
+        "../../../products/food/matsuyoshi-10002535/",
         "../../../products/food/henri-charpentier-10001741/",
-        "../../../products/food/kado-select-10000106/",
-        "../../../products/food/maruirifood-10000029/"
+        "../../../products/food/kado-select-10000106/"
       ],
       "review_changes": 3
     },
@@ -43266,19 +43331,612 @@
         "../../../products/health/beautyplus-10000055/"
       ],
       "review_changes": 1
+    },
+    "nissoplus:10000058": {
+      "item_code": "nissoplus:10000058",
+      "slug": "nissoplus-10000058",
+      "item_name": "【楽天総合1位★15%OFFクーポン】【グッドデザイン賞受賞】EMS×温熱で首 肩 ケア NIPLUX NECK RELAX 1S ネックリラックス ワンエス 首こり 肩甲骨 低周波 コードレス 首掛け 女性 男性 ギフト クリスマス プレゼント",
+      "display_name": "NIPLUX NECK RELAX 1S ネックリラックス ワンエス",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tmc7o.dogkma79.g00tmc7o.dogkn0ee/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnissoplus%2Fnp-nr21wt-1s%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnissoplus%2Fi%2F10000058%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tmc7o.dogkma79.g00tmc7o.dogkn0ee/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnissoplus%2Fnp-nr21wt-1s%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "health",
+      "category_label": "健康・リラックス",
+      "keyword": "",
+      "product_type": "ネックケア器",
+      "keywords": [
+        "NIPLUX",
+        "NECK RELAX 1S",
+        "ネックリラックス",
+        "EMS",
+        "温熱",
+        "首ケア"
+      ],
+      "related_needs": [
+        "アイマスク",
+        "マッサージクッション",
+        "リラックスグッズ"
+      ],
+      "primary_score": 64.6,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 12.8,
+        "rating": 6.8,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 89
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 90.6,
+      "lp_path": "products/health/nissoplus-10000058/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/health/nissoplus-10000058/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/nissoplus/cabinet/item/neck_1s2/main/1s_01_250707.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/nissoplus/cabinet/item/neck_1s2/1s_s01.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "NIPLUX NECK RELAX 1Sの特徴と仕様を整理",
+      "status": "published",
+      "created_at": "2026-12-13T10:01:42+09:00",
+      "updated_at": "2026-12-13T10:01:42+09:00",
+      "last_checked_at": "2026-12-13T10:01:42+09:00",
+      "fail_count": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 2,
+      "related": [
+        "../../../products/health/luckyspread-10000001/",
+        "../../../products/health/kyunan-10001653/",
+        "../../../products/health/has-10001083/",
+        "../../../products/health/kyowashokken-10000081/"
+      ],
+      "review_changes": 2
+    },
+    "matsuyoshi:10002535": {
+      "item_code": "matsuyoshi:10002535",
+      "slug": "matsuyoshi-10002535",
+      "item_name": "ハンバーグ ギフト 松阪牛 グルメ ハンバーグ【楽天グルメ大賞】お歳暮 2026 御歳暮 松坂牛 牛肉 肉 お取り寄せグルメ 松良 肉ギフト プレゼント 食べ物 食品 お肉 お祝い 内祝い 人気 誕生日 お惣菜",
+      "display_name": "松阪牛グルメハンバーグ",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rho7o.dogkm162.g00rho7o.dogkn1f1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsuyoshi%2Fgourme-hamburg6%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmatsuyoshi%2Fi%2F10002535%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00rho7o.dogkm162.g00rho7o.dogkn1f1/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmatsuyoshi%2Fgourme-hamburg6%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "ハンバーグ",
+      "keywords": [
+        "松阪牛",
+        "ハンバーグ",
+        "ギフト",
+        "お歳暮",
+        "お取り寄せグルメ",
+        "松良"
+      ],
+      "related_needs": [
+        "ステーキ肉",
+        "すき焼き肉",
+        "ローストビーフ",
+        "牛肉ギフト"
+      ],
+      "primary_score": 64.1,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 10.6,
+        "rating": 8.5,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 98
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 91.1,
+      "lp_path": "products/food/matsuyoshi-10002535/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/matsuyoshi-10002535/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/matsuyoshi/cabinet/09470185/imgrc0123680861.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "松阪牛グルメハンバーグの特徴と冷凍保存方法を解説",
+      "status": "published",
+      "created_at": "2026-12-13T10:02:01+09:00",
+      "updated_at": "2026-12-13T10:02:01+09:00",
+      "last_checked_at": "2026-12-13T10:02:01+09:00",
+      "fail_count": 0,
+      "voice": "要点先出しの簡潔調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/food/auc-oniku-hirai-10000080/",
+        "../../../products/food/1129saisonb-10000102/",
+        "../../../products/food/kobebeef-10000005/",
+        "../../../products/food/rl-waffle-10000033/"
+      ],
+      "review_changes": 1
+    },
+    "aobax:10000602": {
+      "item_code": "aobax:10000602",
+      "slug": "aobax-10000602",
+      "item_name": "【anan掲載モデル】 楽天1位 双眼鏡 コンサート ライブ フリーフォーカス コンサート のために作られた 双眼鏡 コンサート双眼鏡 10倍 双眼鏡 フォーカス 10倍 野外ライブ アウトドア スポーツ観戦 スポーツ 競馬 競馬場 手動 調節 不要 ストラップ",
+      "display_name": "双眼鏡 コンサート ライブ フリーフォーカス 10倍",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tmqyo.dogkm5be.g00tmqyo.dogkn3dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faobax%2Faobasougan%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Faobax%2Fi%2F10000602%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tmqyo.dogkm5be.g00tmqyo.dogkn3dc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Faobax%2Faobasougan%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "sports-outdoor",
+      "category_label": "スポーツ・アウトドア",
+      "keyword": "",
+      "product_type": "双眼鏡",
+      "keywords": [
+        "双眼鏡",
+        "コンサート",
+        "ライブ",
+        "フリーフォーカス",
+        "10倍",
+        "眼鏡対応"
+      ],
+      "related_needs": [
+        "双眼鏡用ストラップ",
+        "防振双眼鏡",
+        "オペラグラス",
+        "ライブグッズ収納ポーチ"
+      ],
+      "primary_score": 64.0,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 10.8,
+        "rating": 8.2,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 68
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 91.0,
+      "lp_path": "products/sports-outdoor/aobax-10000602/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/sports-outdoor/aobax-10000602/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/aobax/cabinet/top01/aobasougan.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/aobax/cabinet/item/aobasougan/aobasougan-anan.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "双眼鏡 10倍 フリーフォーカス ライブ・コンサート用の特徴と仕様",
+      "status": "published",
+      "created_at": "2026-12-13T10:02:20+09:00",
+      "updated_at": "2026-12-13T10:02:20+09:00",
+      "last_checked_at": "2026-12-13T10:02:20+09:00",
+      "fail_count": 0,
+      "voice": "落ち着いた解説調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/interior/auc-kaei-trading-10000243/",
+        "../../../products/interior/rugly-10008402/",
+        "../../../products/interior/eunicedress-10001812/",
+        "../../../products/interior/carpetsingu-kaiteki-10114204/"
+      ],
+      "review_changes": 1
+    },
+    "goodlifeshop:10054846": {
+      "item_code": "goodlifeshop:10054846",
+      "slug": "goodlifeshop-10054846",
+      "item_name": "＼レビューで1000円クーポン!／ 【入荷予約受付】蒸し器 ステンレス ステンレス鍋 蒸し器付き ステンレス卓上鍋 燕三条 日本製 22cm 26cm 30cm ステンレス 卓上鍋 しゃぶしゃぶ鍋 よせしゃぶ鍋 蒸し鍋 蒸し器セット 蒸し皿 蒸しプレート せいろ ステンレス IH対応",
+      "display_name": "ステンレス卓上鍋 蒸し器付き 燕三条 日本製",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pyb7o.dogkm30b.g00pyb7o.dogkn77d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgoodlifeshop%2Fwf81804%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgoodlifeshop%2Fi%2F10054846%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pyb7o.dogkm30b.g00pyb7o.dogkn77d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgoodlifeshop%2Fwf81804%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "kitchen",
+      "category_label": "キッチン",
+      "keyword": "",
+      "product_type": "蒸し器付きステンレス卓上鍋",
+      "keywords": [
+        "ステンレス卓上鍋",
+        "蒸し器付き",
+        "燕三条",
+        "日本製",
+        "IH対応",
+        "よせしゃぶ鍋"
+      ],
+      "related_needs": [
+        "キッチン用タイマー",
+        "おたま・菜箸などの調理ツール",
+        "耐熱ミトン"
+      ],
+      "primary_score": 61.7,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 8.1,
+        "rating": 8.6,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 5.0,
+        "rank": 77
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 88.7,
+      "lp_path": "products/kitchen/goodlifeshop-10054846/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/kitchen/goodlifeshop-10054846/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/goodlifeshop/cabinet/kitchen11/4903779138287-000.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/goodlifeshop/cabinet/kitchen11/4903779138287-301.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/goodlifeshop/cabinet/kitchen11/4903779138287-302.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "燕三条の日本製ステンレス卓上鍋と蒸し器付きセットの選び方",
+      "status": "published",
+      "created_at": "2026-12-13T10:02:40+09:00",
+      "updated_at": "2026-12-13T10:02:40+09:00",
+      "last_checked_at": "2026-12-13T10:02:40+09:00",
+      "fail_count": 0,
+      "voice": "落ち着いた解説調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/kitchen/kurashi-zakka-10001500/",
+        "../../../products/kitchen/roomy-10015766/",
+        "../../../products/kitchen/scope-10005932/",
+        "../../../products/kitchen/plywood-10017400/"
+      ],
+      "review_changes": 1
+    },
+    "kanidokoro:10001911": {
+      "item_code": "kanidokoro:10001911",
+      "slug": "kanidokoro-10001911",
+      "item_name": "週末限定★必ずP2倍ッ★お正月 2027年 お節料理 盛付済み 冷蔵 | 6寸三段 和風おせち 35品目 約3人前 東京「銀座 田中屋」監修おせち 彩幸 【冷蔵おせち お節 御節】※年内に必ず到着【12/14 9:59まで】",
+      "display_name": "お正月 2027年 お節料理 盛付済み 冷蔵 6寸三段 和風おせち",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rf0to.dogkme1b.g00rf0to.dogkn9aa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanidokoro%2F702%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkanidokoro%2Fi%2F10001911%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00rf0to.dogkme1b.g00rf0to.dogkn9aa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanidokoro%2F702%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "おせち料理",
+      "keywords": [
+        "おせち",
+        "冷蔵",
+        "銀座 田中屋",
+        "3人前",
+        "三段"
+      ],
+      "related_needs": [
+        "カニ",
+        "年越しそば",
+        "お餅",
+        "お正月用食材"
+      ],
+      "primary_score": 59.0,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 11.0,
+        "rating": 8.5,
+        "price": 10,
+        "images": 10,
+        "specificity": 4.5,
+        "trend_bonus": 7.0,
+        "rank": 23
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 8,
+        "lp_fit": 4
+      },
+      "final_score": 83.0,
+      "lp_path": "products/food/kanidokoro-10001911/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/kanidokoro-10001911/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/kanidokoro/cabinet/702/702_r-26thum_8888.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/kanidokoro/cabinet/702_sp/702_26thum02.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/kanidokoro/cabinet/702_sp/702_26thum03.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "銀座田中屋監修の冷蔵おせち彩幸の特徴と判断ポイント",
+      "status": "published",
+      "created_at": "2026-12-13T10:03:00+09:00",
+      "updated_at": "2026-12-13T10:03:00+09:00",
+      "last_checked_at": "2026-12-13T10:03:00+09:00",
+      "fail_count": 0,
+      "voice": "要点先出しの簡潔調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/food/morigen-10000010/",
+        "../../../products/food/kouragumi-10000367/",
+        "../../../products/food/dining-shioso-10000191/",
+        "../../../products/food/kouragumi-10000441/"
+      ],
+      "review_changes": 1
+    },
+    "mtgec-beauty:10002278": {
+      "item_code": "mtgec-beauty:10002278",
+      "item_name": "【天然豚毛使用】リファエールブラシレイ クリスマス プレゼント まとまり ツヤ リファ ブラシ ギフト 女性 ヘアブラシ 艶髪 ヘアケア くし 女性 獣毛 置台 高級感 ブラッシング 妻 ご褒美 娘 祝い 誕生日 結婚 クリスマスプレゼント",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r20go.dogkm8a6.g00r20go.dogkn471/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmtgec-beauty%2F1228920101%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "other",
+      "status": "excluded",
+      "reason": "品質チェック不合格: FAQが2つ未満",
+      "primary_score": 61.9,
+      "created_at": "2026-12-13T10:03:00+09:00",
+      "updated_at": "2026-12-13T10:03:00+09:00"
+    },
+    "proudia:10000040": {
+      "item_code": "proudia:10000040",
+      "slug": "proudia-10000040",
+      "item_name": "ガトーフェスタハラダ　ラスク　PS1 プレミアム・セレクション/化粧箱1段　スイーツ お菓子 ギフト プレゼント 秋 冬 挨拶 残暑御見舞贈答品 パーティー 七五三　お歳暮",
+      "display_name": "ガトーフェスタハラダ ラスク プレミアム・セレクション",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00typdo.dogkm8fe.g00typdo.dogkne6a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproudia%2F10000040%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fproudia%2Fi%2F10000040%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00typdo.dogkm8fe.g00typdo.dogkne6a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproudia%2F10000040%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "gift",
+      "category_label": "ギフト",
+      "keyword": "",
+      "product_type": "ラスク・詰め合わせ",
+      "keywords": [
+        "ガトーフェスタハラダ",
+        "ラスク",
+        "プレミアムセレクション",
+        "ギフト",
+        "お歳暮",
+        "詰め合わせ"
+      ],
+      "related_needs": [
+        "クッキー詰め合わせ",
+        "洋菓子ギフト",
+        "チョコレート菓子",
+        "手土産 スイーツ"
+      ],
+      "primary_score": 61.0,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 7.8,
+        "rating": 8.2,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 89
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 87.0,
+      "lp_path": "products/gift/proudia-10000040/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/gift/proudia-10000040/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/proudia/cabinet/compass1759218345.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/proudia/cabinet/compass1759218353.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/proudia/cabinet/compass1747050604.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "ガトーフェスタハラダのラスクプレミアムセレクション内容と詳細",
+      "status": "published",
+      "created_at": "2026-12-13T10:03:38+09:00",
+      "updated_at": "2026-12-13T10:03:38+09:00",
+      "last_checked_at": "2026-12-13T10:03:38+09:00",
+      "fail_count": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 1,
+      "related": [
+        "../../../products/gift/shiseido-parlour-10000382/",
+        "../../../products/gift/henri-charpentier-10001037/",
+        "../../../products/gift/kihachi-10000007/",
+        "../../../products/gift/bellevie-harima-10084670/"
+      ],
+      "review_changes": 1
+    },
+    "katoseika:10000077": {
+      "item_code": "katoseika:10000077",
+      "slug": "katoseika-10000077",
+      "item_name": "お歳暮 冬ギフト お菓子 お礼 お菓子 内祝い 御供え ギフト 和菓子 自慢の国産 新潟米 あられおかき マヨネーズおかき 他 贈答用 詰め合わせ T20 ギフト おせんべい 御歳暮 御中元 御年賀 【新潟 加藤製菓】【贈答用】",
+      "display_name": "新潟米 あられおかき 贈答用詰め合わせ",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00q2epo.dogkm4fc.g00q2epo.dogkn47f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkatoseika%2F643571%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkatoseika%2Fi%2F10000077%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00q2epo.dogkm4fc.g00q2epo.dogkn47f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkatoseika%2F643571%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "あられおかき詰め合わせ",
+      "keywords": [
+        "あられおかき",
+        "新潟米",
+        "加藤製菓",
+        "贈答用ギフト",
+        "詰め合わせ"
+      ],
+      "related_needs": [
+        "お歳暮ギフト",
+        "内祝い お菓子",
+        "和菓子詰め合わせ",
+        "米菓 贈答"
+      ],
+      "primary_score": 60.9,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 7.2,
+        "rating": 8.7,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 67
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 85.9,
+      "lp_path": "products/food/katoseika-10000077/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/katoseika-10000077/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/katoseika/cabinet/00414219/06735732/imgrc0138914804.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/katoseika/cabinet/00408752/12488505/imgrc0137547381.gif?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "新潟米のあられおかき贈答用詰め合わせをチェック",
+      "status": "published",
+      "created_at": "2026-12-13T10:03:59+09:00",
+      "updated_at": "2026-12-13T10:03:59+09:00",
+      "last_checked_at": "2026-12-13T10:03:59+09:00",
+      "fail_count": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 9,
+      "related": [
+        "../../../products/gift/kihachi-10000007/",
+        "../../../products/food/henri-charpentier-10001755/",
+        "../../../products/food/rl-waffle-10000033/",
+        "../../../products/food/henri-charpentier-10001741/"
+      ],
+      "review_changes": 2
+    },
+    "asktrading:10062410": {
+      "item_code": "asktrading:10062410",
+      "slug": "asktrading-10062410",
+      "item_name": "セラベイク 各種 CeraBake 耐熱ガラス 食洗機対応 オーブン 電子レンジ オーブントースター 耐熱皿 耐熱容器 お皿 グラタン皿 パウンドケーキ ネコベイク タルト パイ スクエアロースター 焦げない こびりつかない アデリア 石塚硝子 おしゃれ ギフト プレゼント KT953",
+      "display_name": "セラベイク 各種 CeraBake 耐熱ガラス 食洗機対応 オーブン",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pxe3o.dogkm2ed.g00pxe3o.dogkn062/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fasktrading%2Fkt953%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fasktrading%2Fi%2F10062410%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pxe3o.dogkm2ed.g00pxe3o.dogkn062/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fasktrading%2Fkt953%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "kitchen",
+      "category_label": "キッチン",
+      "keyword": "",
+      "product_type": "耐熱ガラス容器",
+      "keywords": [
+        "セラベイク",
+        "CeraBake",
+        "耐熱ガラス",
+        "耐熱容器",
+        "グラタン皿",
+        "アデリア"
+      ],
+      "related_needs": [
+        "オーブンミトン",
+        "鍋敷き",
+        "調理用スプーン",
+        "キッチンタイマー"
+      ],
+      "primary_score": 60.4,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 6.9,
+        "rating": 8.5,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 83
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 86.4,
+      "lp_path": "products/kitchen/asktrading-10062410/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/kitchen/asktrading-10062410/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/asktrading/cabinet/lp/kitchen/kt953_thum.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/asktrading/cabinet/lp/kitchen/kt953_05f.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/asktrading/cabinet/lp/kitchen/kt953_02.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "セラベイク 耐熱ガラス各種の特徴と使い方・サイズ",
+      "status": "published",
+      "created_at": "2026-12-13T10:04:18+09:00",
+      "updated_at": "2026-12-13T10:04:18+09:00",
+      "last_checked_at": "2026-12-13T10:04:18+09:00",
+      "fail_count": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/kitchen/shopishizuka-10001737/",
+        "../../../products/kitchen/roomy-10015766/",
+        "../../../products/kitchen/scope-10005932/",
+        "../../../products/kitchen/plywood-10017400/"
+      ],
+      "review_changes": 3
+    },
+    "origotou:10000454": {
+      "item_code": "origotou:10000454",
+      "slug": "origotou-10000454",
+      "item_name": "「1本でパウダーまで終わるファンデーション」HACKTICK 5.6g スティック ファンデーション 3色（ライト ナチュラル オークル）専用スポンジ（435円）付き",
+      "display_name": "HACKTICK スティック ファンデーション",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qchbo.dogkm31e.g00qchbo.dogkn49a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Forigotou%2Fhack-tick2%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Forigotou%2Fi%2F10000454%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qchbo.dogkm31e.g00qchbo.dogkn49a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Forigotou%2Fhack-tick2%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "beauty",
+      "category_label": "美容・スキンケア",
+      "keyword": "",
+      "product_type": "スティックファンデーション",
+      "keywords": [
+        "HACKTICK",
+        "スティックファンデーション",
+        "オールインワンファンデーション",
+        "北の快適工房"
+      ],
+      "related_needs": [
+        "洗顔料",
+        "クレンジング",
+        "化粧水",
+        "フェイスパウダー"
+      ],
+      "primary_score": 60.4,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 11.1,
+        "rating": 6.5,
+        "price": 10,
+        "images": 10,
+        "specificity": 7.8,
+        "trend_bonus": 4.0,
+        "rank": 75
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 87.4,
+      "lp_path": "products/beauty/origotou-10000454/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/beauty/origotou-10000454/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/origotou/cabinet/12990382/12990390/imgrc0134712026.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/origotou/cabinet/11874041/imgrc0146135648.gif?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "HACKTICKスティックファンデーションの特徴と選び方",
+      "status": "published",
+      "created_at": "2026-12-13T10:04:38+09:00",
+      "updated_at": "2026-12-13T10:04:38+09:00",
+      "last_checked_at": "2026-12-13T10:04:38+09:00",
+      "fail_count": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/beauty/attenir-10000250/",
+        "../../../products/beauty/fancl-shop-10009421/",
+        "../../../products/beauty/fancl-shop-10009046/",
+        "../../../products/beauty/attenir-10000252/"
+      ],
+      "review_changes": 2
     }
   },
   "state": {
     "next_category": 4,
     "next_ranking_source": 0,
     "gemini_calls": {
-      "2026-12-06": 34,
       "2026-12-07": 31,
       "2026-12-08": 34,
       "2026-12-09": 35,
       "2026-12-10": 30,
       "2026-12-11": 34,
-      "2026-12-12": 32
+      "2026-12-12": 32,
+      "2026-12-13": 33
     }
   }
 }
