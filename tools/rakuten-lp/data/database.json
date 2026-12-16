@@ -582,7 +582,7 @@
       "title": "ハグモッチ抱き枕のサイズ・高さ調整・手入れを確認",
       "status": "published",
       "created_at": "2026-09-25T00:42:38+09:00",
-      "updated_at": "2026-12-15T10:09:22+09:00",
+      "updated_at": "2026-12-16T10:08:04+09:00",
       "last_checked_at": "2026-12-13T10:00:03+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -590,8 +590,8 @@
       "related": [
         "../../../products/health/33taiyo-10000020/",
         "../../../products/interior/tansu-10043682/",
-        "../../../products/health/nippon-shinyaku-shop-10000215/",
-        "../../../products/health/kyunan-10001653/"
+        "../../../products/interior/novilla-japan-10000105/",
+        "../../../products/health/nippon-shinyaku-shop-10000215/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -3305,16 +3305,16 @@
       "title": "21cmポケットコイルマットレス｜サイズ・硬めの寝心地・復元時間",
       "status": "published",
       "created_at": "2026-09-29T10:11:59+09:00",
-      "updated_at": "2026-11-13T10:05:34+09:00",
+      "updated_at": "2026-12-16T10:08:04+09:00",
       "last_checked_at": "2026-11-11T10:00:15+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 2,
       "related": [
+        "../../../products/interior/novilla-japan-10000105/",
         "../../../products/interior/coyoli-10000347/",
         "../../../products/interior/dondon-10003667/",
-        "../../../products/interior/tansu-10043682/",
-        "../../../products/interior/tansu-10050605/"
+        "../../../products/interior/tansu-10043682/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -3371,7 +3371,7 @@
       "title": "EN101Pポケットコイルマットレス｜サイズ・厚み・開封時の確認点",
       "status": "published",
       "created_at": "2026-09-29T10:13:08+09:00",
-      "updated_at": "2026-11-12T10:00:03+09:00",
+      "updated_at": "2026-12-16T10:08:04+09:00",
       "last_checked_at": "2026-11-12T10:00:03+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -3379,8 +3379,8 @@
       "related": [
         "../../../products/interior/dondon-10003667/",
         "../../../products/interior/tansu-10043682/",
-        "../../../products/interior/tansu-10050605/",
-        "../../../products/baby/sanho-store-10000068/"
+        "../../../products/interior/novilla-japan-10000105/",
+        "../../../products/interior/tansu-10050605/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -3639,7 +3639,7 @@
       "title": "高反発マットレス「純」10cm｜三つ折り・サイズと洗い方",
       "status": "published",
       "created_at": "2026-09-30T10:06:04+09:00",
-      "updated_at": "2026-11-20T10:00:08+09:00",
+      "updated_at": "2026-12-16T10:08:04+09:00",
       "last_checked_at": "2026-11-20T10:00:08+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -3648,7 +3648,7 @@
         "../../../products/interior/tansu-10043682/",
         "../../../products/interior/eunicedress-10001812/",
         "../../../products/interior/dondon-10003667/",
-        "../../../products/interior/tansu-10050605/"
+        "../../../products/interior/novilla-japan-10000105/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -4837,7 +4837,7 @@
       "title": "高反発三つ折りマットレス｜厚さ・サイズ・仕様の確認",
       "status": "published",
       "created_at": "2026-10-02T10:03:18+09:00",
-      "updated_at": "2026-12-08T10:00:07+09:00",
+      "updated_at": "2026-12-16T10:08:04+09:00",
       "last_checked_at": "2026-12-08T10:00:07+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -4846,7 +4846,7 @@
         "../../../products/interior/tansu-10043682/",
         "../../../products/interior/coyoli-10000347/",
         "../../../products/interior/dondon-10003667/",
-        "../../../products/interior/tansu-10050605/"
+        "../../../products/interior/novilla-japan-10000105/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -5448,8 +5448,8 @@
       "title": "輝きの青汁プラセンタ入り｜原材料・飲み方・内容量を確認",
       "status": "published",
       "created_at": "2026-10-03T10:02:37+09:00",
-      "updated_at": "2026-12-04T10:06:02+09:00",
-      "last_checked_at": "2026-11-09T10:00:05+09:00",
+      "updated_at": "2026-12-16T10:00:16+09:00",
+      "last_checked_at": "2026-12-16T10:00:16+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 3,
@@ -5513,9 +5513,9 @@
       ],
       "image_count": 3,
       "title": "みらいのこうその飲み方・内容量・保存方法を確認",
-      "status": "published",
+      "status": "excluded",
       "created_at": "2026-10-03T10:04:06+09:00",
-      "updated_at": "2026-11-09T10:00:06+09:00",
+      "updated_at": "2026-12-16T10:00:18+09:00",
       "last_checked_at": "2026-11-09T10:00:06+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -5527,8 +5527,9 @@
         "../../../products/food/irisplaza-r-10158174/"
       ],
       "review_changes": 4,
-      "missing_count": 1,
-      "unavailable_count": 0
+      "missing_count": 2,
+      "unavailable_count": 0,
+      "reason": "取り下げ: 楽天市場で商品が見つからない（販売終了の可能性）"
     },
     "hokkkaido:10000639": {
       "item_code": "hokkkaido:10000639",
@@ -5581,8 +5582,8 @@
       "title": "コカ・コーラ選べる飲料48本｜種類・容量と賞味期限を確認",
       "status": "published",
       "created_at": "2026-10-03T10:05:24+09:00",
-      "updated_at": "2026-12-11T10:06:53+09:00",
-      "last_checked_at": "2026-11-09T10:00:09+09:00",
+      "updated_at": "2026-12-16T10:00:18+09:00",
+      "last_checked_at": "2026-12-16T10:00:18+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 4,
@@ -5647,8 +5648,8 @@
       "title": "令和8年産 北海道産ゆめぴりか10kg｜特徴・真空パック・保存方法",
       "status": "published",
       "created_at": "2026-10-03T10:06:50+09:00",
-      "updated_at": "2026-12-08T10:06:49+09:00",
-      "last_checked_at": "2026-11-09T10:00:10+09:00",
+      "updated_at": "2026-12-16T10:00:21+09:00",
+      "last_checked_at": "2026-12-16T10:00:21+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 4,
@@ -11590,9 +11591,9 @@
       ],
       "image_count": 1,
       "title": "リポ カプセル ビタミンC+D｜成分・液状タイプを確認",
-      "status": "published",
+      "status": "excluded",
       "created_at": "2026-10-11T10:17:54+09:00",
-      "updated_at": "2026-11-24T10:07:21+09:00",
+      "updated_at": "2026-12-16T10:00:15+09:00",
       "last_checked_at": "2026-11-09T10:00:03+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -11604,7 +11605,8 @@
         "../../../products/health/beautyplus-10000055/"
       ],
       "review_changes": 4,
-      "missing_count": 1
+      "missing_count": 2,
+      "reason": "取り下げ: 楽天市場で商品が見つからない（販売終了の可能性）"
     },
     "chillers:10000033": {
       "item_code": "chillers:10000033",
@@ -11656,9 +11658,9 @@
       ],
       "image_count": 2,
       "title": "NMNサプリメントP3｜個包装・粒数・原材料",
-      "status": "published",
+      "status": "excluded",
       "created_at": "2026-10-11T10:19:20+09:00",
-      "updated_at": "2026-11-24T10:07:21+09:00",
+      "updated_at": "2026-12-16T10:00:16+09:00",
       "last_checked_at": "2026-11-09T10:00:04+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -11670,7 +11672,8 @@
         "../../../products/health/suntorywellness-10000018/"
       ],
       "review_changes": 4,
-      "missing_count": 1
+      "missing_count": 2,
+      "reason": "取り下げ: 楽天市場で商品が見つからない（販売終了の可能性）"
     },
     "calinuts:10000020": {
       "item_code": "calinuts:10000020",
@@ -11990,7 +11993,7 @@
       "title": "MiNiPiCキッズカメラの特徴とスマホ転送・付属品を確認",
       "status": "published",
       "created_at": "2026-10-12T10:07:10+09:00",
-      "updated_at": "2026-12-15T10:09:21+09:00",
+      "updated_at": "2026-12-16T10:08:04+09:00",
       "last_checked_at": "2026-11-10T10:00:12+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -11998,8 +12001,8 @@
       "related": [
         "../../../products/toys-hobby/iloiloislandimport-10268362/",
         "../../../products/toys-hobby/growder-10000378/",
-        "../../../products/toys-hobby/raraya-10000160/",
-        "../../../products/toys-hobby/holystonejapan-10000084/"
+        "../../../products/toys-hobby/goodgoodsshop-10000354/",
+        "../../../products/toys-hobby/raraya-10000160/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -12925,7 +12928,7 @@
       "title": "ポケットコイルマットレス22cm｜サイズ・仕様と確認点",
       "status": "published",
       "created_at": "2026-10-13T10:12:41+09:00",
-      "updated_at": "2026-11-13T10:05:33+09:00",
+      "updated_at": "2026-12-16T10:08:04+09:00",
       "last_checked_at": "2026-11-12T10:00:26+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -12934,7 +12937,7 @@
         "../../../products/interior/coyoli-10000347/",
         "../../../products/interior/dondon-10003667/",
         "../../../products/interior/tansu-10043682/",
-        "../../../products/interior/tansu-10050605/"
+        "../../../products/interior/novilla-japan-10000105/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -15445,16 +15448,16 @@
       "title": "Anker Soundcore P31i｜ノイズキャンセリング・再生時間・基本仕様",
       "status": "published",
       "created_at": "2026-10-17T10:08:36+09:00",
-      "updated_at": "2026-11-22T10:00:03+09:00",
+      "updated_at": "2026-12-16T10:08:04+09:00",
       "last_checked_at": "2026-11-22T10:00:03+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
       "related": [
         "../../../products/sports-outdoor/e-techpowershop-10000079/",
+        "../../../products/pc-smartphone/moltishop-10000004/",
         "../../../products/appliances/hotch-potch-10017531/",
-        "../../../products/appliances/auc-risecreation-10004620/",
-        "../../../products/appliances/mpowjapan-10000823/"
+        "../../../products/appliances/auc-risecreation-10004620/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -16724,16 +16727,16 @@
       "title": "GOKUMIN ポケットコイルマットレス｜厚さ20cm・サイズを確認",
       "status": "published",
       "created_at": "2026-10-19T10:06:24+09:00",
-      "updated_at": "2026-11-26T10:00:06+09:00",
+      "updated_at": "2026-12-16T10:08:04+09:00",
       "last_checked_at": "2026-11-26T10:00:06+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 1,
       "related": [
         "../../../products/interior/tansu-10043682/",
+        "../../../products/interior/novilla-japan-10000105/",
         "../../../products/interior/coyoli-10000347/",
-        "../../../products/interior/dondon-10003667/",
-        "../../../products/interior/tansu-10050605/"
+        "../../../products/interior/dondon-10003667/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -17728,16 +17731,16 @@
       "title": "高反発マットレス20cmの仕様と選び方｜230N・三つ折りと一体型",
       "status": "published",
       "created_at": "2026-10-20T10:15:50+09:00",
-      "updated_at": "2026-11-29T10:00:11+09:00",
+      "updated_at": "2026-12-16T10:08:04+09:00",
       "last_checked_at": "2026-11-29T10:00:11+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 2,
       "related": [
+        "../../../products/interior/novilla-japan-10000105/",
         "../../../products/interior/dondon-10003667/",
         "../../../products/interior/tansu-10050605/",
-        "../../../products/interior/dondon-10001821/",
-        "../../../products/health/luckyspread-10000001/"
+        "../../../products/interior/dondon-10001821/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -17989,16 +17992,16 @@
       "title": "美粉屋ちょーぐると 乳酸菌飲料の特徴と成分",
       "status": "published",
       "created_at": "2026-10-31T10:02:05+09:00",
-      "updated_at": "2026-12-03T10:05:12+09:00",
+      "updated_at": "2026-12-16T10:08:04+09:00",
       "last_checked_at": "2026-12-01T10:00:03+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 4,
       "related": [
-        "../../../products/health/kyunan-10002008/",
         "../../../products/food/kyunan-10000248/",
         "../../../products/food/marukichi-kayano-10000017/",
-        "../../../products/food/fuchigami-10000028/"
+        "../../../products/food/fuchigami-10000028/",
+        "../../../products/food/kumamoto-food-10003339/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -19447,7 +19450,7 @@
       "title": "カニ ポーション ずわい蟹のむき身特徴と調理法",
       "status": "published",
       "created_at": "2026-11-02T10:03:09+09:00",
-      "updated_at": "2026-12-13T10:04:40+09:00",
+      "updated_at": "2026-12-16T10:08:03+09:00",
       "last_checked_at": "2026-12-05T10:00:10+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -19456,7 +19459,7 @@
         "../../../products/food/henri-charpentier-10001755/",
         "../../../products/food/1129saisonb-10000102/",
         "../../../products/food/rl-waffle-10000033/",
-        "../../../products/food/matsuyoshi-10002535/"
+        "../../../products/food/sagatofu-10000186/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -22972,7 +22975,7 @@
       "item_name": "値上げ前に★半額クーポンで2980円【更に2個購入で「500g1個おまけ」で計1.5kgに！】周年祭！総合1位！メガ盛り博多もつ鍋500gセット2-4人前！4種類のスープから選べる もつ鍋セット 送料無料 モツ鍋 ホルモン お取り寄せ プチギフト おためし バーベキュー 福岡 冷凍",
       "display_name": "メガ盛り博多もつ鍋500gセット2-4人前",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rphko.dogkmcf1.g00rphko.dogkn6a5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fonce-in%2Fmotsunabe-k002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fonce-in%2Fi%2F10000163%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00rphko.dogkmcf1.g00rphko.dogkn6a5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fonce-in%2Fmotsunabe-k002%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00rphko.dogkmcf1.g00rphko.dogkn6a5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fonce-in%2Fmotsunabe-k002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fonce-in%2Fi%2F10000163%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "food",
       "category_label": "食品・飲料",
       "keyword": "",
@@ -23018,8 +23021,8 @@
       "title": "メガ盛り博多もつ鍋500gセット2-4人前のお取り寄せと特徴",
       "status": "published",
       "created_at": "2026-11-08T10:04:01+09:00",
-      "updated_at": "2026-12-07T10:04:57+09:00",
-      "last_checked_at": "2026-11-08T10:04:01+09:00",
+      "updated_at": "2026-12-16T10:00:06+09:00",
+      "last_checked_at": "2026-12-16T10:00:06+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 1,
@@ -23029,7 +23032,9 @@
         "../../../products/food/motunabe-10000006/",
         "../../../products/food/sanju-10000031/"
       ],
-      "review_changes": 1
+      "review_changes": 1,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "hikaritv:10229479": {
       "item_code": "hikaritv:10229479",
@@ -23082,8 +23087,8 @@
       "title": "P&G レノア ハピネス アロマジュエル 詰め替え 超特大サイズ 1410mL×5袋の仕様",
       "status": "published",
       "created_at": "2026-11-08T10:04:21+09:00",
-      "updated_at": "2026-11-27T10:04:44+09:00",
-      "last_checked_at": "2026-11-08T10:04:21+09:00",
+      "updated_at": "2026-12-16T10:00:09+09:00",
+      "last_checked_at": "2026-12-16T10:00:09+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
@@ -23093,7 +23098,8 @@
         "../../../products/living/rakuten24-11228829/",
         "../../../products/living/rakuten24-11342601/"
       ],
-      "review_changes": 3
+      "review_changes": 3,
+      "missing_count": 1
     },
     "vtcosmetic-official:10001456": {
       "item_code": "vtcosmetic-official:10001456",
@@ -23147,8 +23153,8 @@
       "title": "VT スージング シート マスク セットの仕様と種類",
       "status": "published",
       "created_at": "2026-11-08T10:04:40+09:00",
-      "updated_at": "2026-12-06T10:08:31+09:00",
-      "last_checked_at": "2026-11-08T10:04:40+09:00",
+      "updated_at": "2026-12-16T10:00:11+09:00",
+      "last_checked_at": "2026-12-16T10:00:11+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 3,
@@ -23158,7 +23164,8 @@
         "../../../products/beauty/manyo-official-10000027/",
         "../../../products/beauty/anuajapan-10000000/"
       ],
-      "review_changes": 1
+      "review_changes": 1,
+      "missing_count": 1
     },
     "sanwa-junkei:10000571": {
       "item_code": "sanwa-junkei:10000571",
@@ -28595,16 +28602,16 @@
       "title": "REYS レイズ ホエイ・ソイプロテインの特徴と成分の整理",
       "status": "published",
       "created_at": "2026-11-18T10:02:20+09:00",
-      "updated_at": "2026-12-15T10:09:20+09:00",
+      "updated_at": "2026-12-16T10:08:03+09:00",
       "last_checked_at": "2026-11-18T10:02:20+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 3,
       "related": [
         "../../../products/health/beautyplus-10000055/",
+        "../../../products/sports-outdoor/bulksports-10000057/",
         "../../../products/health/nippon-shinyaku-shop-10000215/",
-        "../../../products/health/x-plosion-10000021/",
-        "../../../products/health/kyowashokken-10000081/"
+        "../../../products/health/x-plosion-10000021/"
       ],
       "review_changes": 1
     },
@@ -30848,16 +30855,16 @@
       "title": "高反発マットレス三つ折り10cmの仕様と選び方ガイド",
       "status": "published",
       "created_at": "2026-11-21T10:04:45+09:00",
-      "updated_at": "2026-11-21T10:04:45+09:00",
+      "updated_at": "2026-12-16T10:08:03+09:00",
       "last_checked_at": "2026-11-21T10:04:45+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 1,
       "related": [
         "../../../products/interior/tansu-10043682/",
+        "../../../products/interior/novilla-japan-10000105/",
         "../../../products/interior/tansu-10011910/",
-        "../../../products/interior/futon-colors-10000021/",
-        "../../../products/interior/dondon-10003667/"
+        "../../../products/interior/futon-colors-10000021/"
       ],
       "review_changes": 1
     },
@@ -35436,7 +35443,7 @@
       "title": "黄金屋 極とろ メガ盛り博多もつ鍋セットの内容と特徴",
       "status": "published",
       "created_at": "2026-11-30T10:01:17+09:00",
-      "updated_at": "2026-12-13T10:04:39+09:00",
+      "updated_at": "2026-12-16T10:08:03+09:00",
       "last_checked_at": "2026-11-30T10:01:17+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -35445,7 +35452,7 @@
         "../../../products/food/once-in-10000163/",
         "../../../products/food/ringerhut-10000331/",
         "../../../products/food/motunabe-10000006/",
-        "../../../products/food/matsuyoshi-10002535/"
+        "../../../products/food/sagatofu-10000186/"
       ],
       "review_changes": 2
     },
@@ -36417,7 +36424,7 @@
       "title": "神戸牛肩ロースすき焼き・しゃぶしゃぶ500gの特徴と仕様",
       "status": "published",
       "created_at": "2026-12-01T10:03:40+09:00",
-      "updated_at": "2026-12-13T10:04:39+09:00",
+      "updated_at": "2026-12-16T10:08:03+09:00",
       "last_checked_at": "2026-12-01T10:03:40+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -36425,8 +36432,8 @@
       "related": [
         "../../../products/food/1129saisonb-10000102/",
         "../../../products/food/kobebeef-10000005/",
-        "../../../products/food/matsuyoshi-10002535/",
-        "../../../products/food/motunabe-10000007/"
+        "../../../products/food/sagatofu-10000186/",
+        "../../../products/food/matsuyoshi-10002535/"
       ],
       "review_changes": 1
     },
@@ -38583,16 +38590,16 @@
       "title": "吉野家の冷凍牛丼の具28袋の仕様と調理法、おうちで味わう特徴",
       "status": "published",
       "created_at": "2026-12-05T10:02:35+09:00",
-      "updated_at": "2026-12-07T10:04:57+09:00",
+      "updated_at": "2026-12-16T10:08:03+09:00",
       "last_checked_at": "2026-12-05T10:02:35+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
       "related": [
         "../../../products/food/ringerhut-10000331/",
+        "../../../products/food/marushige-mekabu-10000007/",
         "../../../products/food/marutengroup-10000021/",
-        "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/sanwa-junkei-10000571/"
+        "../../../products/food/kouragumi-10000004/"
       ],
       "review_changes": 1
     },
@@ -38969,16 +38976,16 @@
       "title": "知育万年カレンダー｜日付や天気を楽しく学べる卓上カレンダー",
       "status": "published",
       "created_at": "2026-12-05T10:05:45+09:00",
-      "updated_at": "2026-12-15T10:09:20+09:00",
+      "updated_at": "2026-12-16T10:08:02+09:00",
       "last_checked_at": "2026-12-05T10:05:45+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 1,
       "related": [
+        "../../../products/toys-hobby/goodgoodsshop-10000354/",
         "../../../products/toys-hobby/raraya-10000160/",
         "../../../products/toys-hobby/kitwell-official-10000005/",
-        "../../../products/toys-hobby/momoshoji-10000381/",
-        "../../../products/toys-hobby/kitwell-official-10000000/"
+        "../../../products/toys-hobby/momoshoji-10000381/"
       ],
       "review_changes": 2
     },
@@ -40019,16 +40026,16 @@
       "title": "磁石ブロック マインクラフト風レゴ互換の仕様と特徴を整理",
       "status": "published",
       "created_at": "2026-12-07T10:03:19+09:00",
-      "updated_at": "2026-12-15T10:09:20+09:00",
+      "updated_at": "2026-12-16T10:08:02+09:00",
       "last_checked_at": "2026-12-07T10:03:19+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/toys-hobby/goodgoodsshop-10000354/",
         "../../../products/toys-hobby/yuistore-10000379/",
         "../../../products/toys-hobby/momoshoji-10000381/",
-        "../../../products/toys-hobby/raraya-10000160/",
-        "../../../products/toys-hobby/kitwell-official-10000005/"
+        "../../../products/toys-hobby/raraya-10000160/"
       ],
       "review_changes": 1
     },
@@ -41517,7 +41524,7 @@
       "title": "オムライスとオムそばの2種セット計8袋の特徴と詳細",
       "status": "published",
       "created_at": "2026-12-09T10:06:49+09:00",
-      "updated_at": "2026-12-09T10:06:49+09:00",
+      "updated_at": "2026-12-16T10:08:02+09:00",
       "last_checked_at": "2026-12-09T10:06:49+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -41525,8 +41532,8 @@
       "related": [
         "../../../products/food/ringerhut-10000331/",
         "../../../products/food/marutengroup-10000021/",
-        "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/sanwa-junkei-10000571/"
+        "../../../products/food/marushige-mekabu-10000007/",
+        "../../../products/food/kouragumi-10000004/"
       ],
       "review_changes": 2
     },
@@ -42828,16 +42835,16 @@
       "title": "キッズカメラ リトポラ 32GBカード付きの特徴と仕様",
       "status": "published",
       "created_at": "2026-12-12T10:01:29+09:00",
-      "updated_at": "2026-12-15T10:09:20+09:00",
+      "updated_at": "2026-12-16T10:08:02+09:00",
       "last_checked_at": "2026-12-12T10:01:29+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 1,
       "related": [
         "../../../products/sports-outdoor/arcraiz-10000033/",
+        "../../../products/toys-hobby/goodgoodsshop-10000354/",
         "../../../products/toys-hobby/iloiloislandimport-10268362/",
-        "../../../products/toys-hobby/raraya-10000160/",
-        "../../../products/toys-hobby/kitwell-official-10000005/"
+        "../../../products/toys-hobby/raraya-10000160/"
       ],
       "review_changes": 1
     },
@@ -44315,16 +44322,16 @@
       "title": "マイクラ 磁石 ブロック マグネットキューブの特徴と遊び方",
       "status": "published",
       "created_at": "2026-12-14T10:04:24+09:00",
-      "updated_at": "2026-12-15T10:09:20+09:00",
+      "updated_at": "2026-12-16T10:08:02+09:00",
       "last_checked_at": "2026-12-14T10:04:24+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 3,
       "related": [
+        "../../../products/toys-hobby/goodgoodsshop-10000354/",
         "../../../products/toys-hobby/iloiloislandimport-10268362/",
         "../../../products/toys-hobby/holystonejapan-10000084/",
-        "../../../products/toys-hobby/growder-10000378/",
-        "../../../products/toys-hobby/momoshoji-10000381/"
+        "../../../products/toys-hobby/growder-10000378/"
       ],
       "review_changes": 1
     },
@@ -44379,7 +44386,7 @@
       "title": "マグネットブロック マインクラフト風磁石100-1000pcsセット",
       "status": "published",
       "created_at": "2026-12-14T10:05:13+09:00",
-      "updated_at": "2026-12-14T10:05:13+09:00",
+      "updated_at": "2026-12-16T10:08:02+09:00",
       "last_checked_at": "2026-12-14T10:05:13+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -44387,8 +44394,8 @@
       "related": [
         "../../../products/toys-hobby/kurashi-valiente-10000020/",
         "../../../products/baby/auc-risecreation-10005355/",
-        "../../../products/toys-hobby/iloiloislandimport-10268362/",
-        "../../../products/toys-hobby/recred-online-10000005/"
+        "../../../products/toys-hobby/goodgoodsshop-10000354/",
+        "../../../products/toys-hobby/iloiloislandimport-10268362/"
       ],
       "review_changes": 3
     },
@@ -44765,16 +44772,16 @@
       "title": "マインクラフト風マグネットブロックのセット内容と特徴",
       "status": "published",
       "created_at": "2026-12-15T10:03:15+09:00",
-      "updated_at": "2026-12-15T10:03:15+09:00",
+      "updated_at": "2026-12-16T10:08:02+09:00",
       "last_checked_at": "2026-12-15T10:03:15+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
       "related": [
         "../../../products/baby/auc-risecreation-10005355/",
+        "../../../products/toys-hobby/goodgoodsshop-10000354/",
         "../../../products/toys-hobby/iloiloislandimport-10268362/",
-        "../../../products/toys-hobby/recred-online-10000005/",
-        "../../../products/toys-hobby/growder-10000378/"
+        "../../../products/toys-hobby/recred-online-10000005/"
       ],
       "review_changes": 3
     },
@@ -44894,16 +44901,16 @@
       "title": "嬉野温泉名物 温泉湯豆腐セットの内容と特徴",
       "status": "published",
       "created_at": "2026-12-15T10:05:21+09:00",
-      "updated_at": "2026-12-15T10:09:20+09:00",
+      "updated_at": "2026-12-16T10:08:02+09:00",
       "last_checked_at": "2026-12-15T10:05:21+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
       "related": [
         "../../../products/food/sagatofu-10000199/",
+        "../../../products/food/sagatofu-10000186/",
         "../../../products/food/sagatofu-10000000/",
-        "../../../products/food/ringerhut-10000331/",
-        "../../../products/food/apro916-10000035/"
+        "../../../products/food/ringerhut-10000331/"
       ],
       "review_changes": 2
     },
@@ -44960,16 +44967,16 @@
       "title": "佐嘉平川屋の温泉湯豆腐セットAGP3の内容と特徴",
       "status": "published",
       "created_at": "2026-12-15T10:05:57+09:00",
-      "updated_at": "2026-12-15T10:05:57+09:00",
+      "updated_at": "2026-12-16T10:08:02+09:00",
       "last_checked_at": "2026-12-15T10:05:57+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/food/sagatofu-10000186/",
         "../../../products/food/sagatofu-10000000/",
         "../../../products/food/sagatofu-10000001/",
-        "../../../products/food/matsuyoshi-10002535/",
-        "../../../products/food/rl-waffle-10000033/"
+        "../../../products/food/matsuyoshi-10002535/"
       ],
       "review_changes": 2
     },
@@ -45187,19 +45194,671 @@
         "../../../products/haircare/kerastase-varie-10000003/"
       ],
       "review_changes": 1
+    },
+    "sagatofu:10000186": {
+      "item_code": "sagatofu:10000186",
+      "slug": "sagatofu-10000186",
+      "item_name": "SALE期間中エントリーでポイント10倍 【日本三大美肌の湯 嬉野温泉名物 温泉湯豆腐AG2 (2～3名様分) 佐賀県産大豆使用】ギフト お取り寄せ グルメ 食べ物 観光地応援 鍋セット 母の日 父の日 敬老の日 お歳暮 お中元 ご当地グルメ 高級 帰省暮【簡易包装の為ラッピング不可】",
+      "display_name": "温泉湯豆腐AG2（2～3名様分）",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00q2jco.dogkm759.g00q2jco.dogkn2a9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsagatofu%2F10000186%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsagatofu%2Fi%2F10000186%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00q2jco.dogkm759.g00q2jco.dogkn2a9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsagatofu%2F10000186%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "温泉湯豆腐セット",
+      "keywords": [
+        "温泉湯豆腐",
+        "佐嘉平川屋",
+        "嬉野温泉",
+        "お取り寄せグルメ",
+        "鍋セット",
+        "ギフト"
+      ],
+      "related_needs": [
+        "ご当地鍋セット",
+        "高級豆腐",
+        "お歳暮ギフト",
+        "お中元ギフト"
+      ],
+      "primary_score": 65.3,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 10.4,
+        "rating": 9.9,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 7.0,
+        "rank": 3
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 91.3,
+      "lp_path": "products/food/sagatofu-10000186/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/sagatofu-10000186/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/sagatofu/cabinet/item_img/imgrc0077889028.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/sagatofu/cabinet/item_img/ibentbanner/keirou/2022keiro_ag2.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "佐嘉平川屋の温泉湯豆腐AG2（2～3名様分）の特徴と仕様",
+      "status": "published",
+      "created_at": "2026-12-16T10:01:44+09:00",
+      "updated_at": "2026-12-16T10:01:44+09:00",
+      "last_checked_at": "2026-12-16T10:01:44+09:00",
+      "fail_count": 0,
+      "voice": "暮らしの場面から入る描写調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/food/sagatofu-10000000/",
+        "../../../products/food/matsuyoshi-10002535/",
+        "../../../products/food/sagatofu-10000001/",
+        "../../../products/food/sagatofu-10000199/"
+      ],
+      "review_changes": 2
+    },
+    "goodgoodsshop:10000354": {
+      "item_code": "goodgoodsshop:10000354",
+      "slug": "goodgoodsshop-10000354",
+      "item_name": "＼楽天1位！日本正規品・1年保証付き／ キッズ 腕時計 スマートウォッチ 子供 腕時計 32GB 35万画素 カメラ 大画面 録画録音 ゲーム 音楽 アラーム 歩数計 知育玩具 4歳 5歳 6歳 7歳 8歳 9歳 10歳 11歳 男の子 女の子 おもちゃ 小学生 子供 誕生日 クリスマスプレゼント 人気",
+      "display_name": "キッズ スマートウォッチ 子供 腕時計 32GB カメラ",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00t3auo.dogkm043.g00t3auo.dogknc86/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgoodgoodsshop%2Fksw11x%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgoodgoodsshop%2Fi%2F10000354%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00t3auo.dogkm043.g00t3auo.dogknc86/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgoodgoodsshop%2Fksw11x%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "toys-hobby",
+      "category_label": "おもちゃ・ホビー",
+      "keyword": "",
+      "product_type": "キッズスマートウォッチ",
+      "keywords": [
+        "キッズスマートウォッチ",
+        "子供用腕時計",
+        "知育玩具",
+        "子どもカメラ",
+        "プレゼント"
+      ],
+      "related_needs": [
+        "子ども用タブレット",
+        "知育パズル",
+        "キッズカメラ",
+        "子供用目覚まし時計"
+      ],
+      "primary_score": 66.9,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 13.5,
+        "rating": 8.4,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 5.0,
+        "rank": 86
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 93.9,
+      "lp_path": "products/toys-hobby/goodgoodsshop-10000354/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/toys-hobby/goodgoodsshop-10000354/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/goodgoodsshop/cabinet/07202953/10690388/imgrc0106144456.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/goodgoodsshop/cabinet/07202953/10690388/imgrc0106144470.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "キッズスマートウォッチの機能や特徴を整理して紹介",
+      "status": "published",
+      "created_at": "2026-12-16T10:02:06+09:00",
+      "updated_at": "2026-12-16T10:02:06+09:00",
+      "last_checked_at": "2026-12-16T10:02:06+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/baby/auc-risecreation-10005355/",
+        "../../../products/toys-hobby/iloiloislandimport-10268362/",
+        "../../../products/toys-hobby/growder-10000378/",
+        "../../../products/toys-hobby/recred-online-10000005/"
+      ],
+      "review_changes": 3
+    },
+    "rl-waffle:10000013": {
+      "item_code": "rl-waffle:10000013",
+      "item_name": "【12/14 18:00~12/15 09:59 P11倍】 ワッフルケーキ20種入り | ワッフル スイーツ ギフト プレゼント 送料無料 おしゃれ お菓子 詰め合わせ かわいい オシャレスイーツギフト 焼き菓子 手土産 誕生日プレゼント 5000円 おやつ 大人 大人のお菓子 お歳暮 冬ギフト 冬のギフト",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pq4wo.dogkmff8.g00pq4wo.dogkncab/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frl-waffle%2Fw0020%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "other",
+      "status": "excluded",
+      "reason": "品質チェック不合格: meta descriptionの文字数が不適切(29字)",
+      "primary_score": 66.8,
+      "created_at": "2026-12-16T10:02:06+09:00",
+      "updated_at": "2026-12-16T10:02:06+09:00"
+    },
+    "moltishop:10000004": {
+      "item_code": "moltishop:10000004",
+      "slug": "moltishop-10000004",
+      "item_name": "【★1000円OFFで24980円！】最新Android16 PHILIPS タブレット 10.1インチ T7315 国内正規品 WidevineL1 T615 8コア 最大12GB 128GB 1TB拡張 HD 90Hz 6000mAh Wi-Fiモデル 目に優しい オンライン学習 動画視聴 子供 シニア 急速充電 1年保証",
+      "display_name": "最新Android16 PHILIPS タブレット 10.1インチ T7315 国内正規品 WidevineL1",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00upjso.dogkmc14.g00upjso.dogkn499/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmoltishop%2Ft7315%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmoltishop%2Fi%2F10000004%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00upjso.dogkmc14.g00upjso.dogkn499/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmoltishop%2Ft7315%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "pc-smartphone",
+      "category_label": "PC・スマホ周辺機器",
+      "keyword": "",
+      "product_type": "タブレット",
+      "keywords": [
+        "PHILIPS",
+        "タブレット",
+        "Android16",
+        "10.1インチ",
+        "WidevineL1",
+        "T7315"
+      ],
+      "related_needs": [
+        "タブレットケース",
+        "保護フィルム",
+        "microSDカード",
+        "ワイヤレスイヤホン",
+        "タッチペン"
+      ],
+      "primary_score": 62.8,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 12.1,
+        "rating": 8.7,
+        "price": 7,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 7.0,
+        "rank": 14
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 88.8,
+      "lp_path": "products/pc-smartphone/moltishop-10000004/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/pc-smartphone/moltishop-10000004/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/moltishop/cabinet/11836932/11836933/11919386/imgrc0113434404.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/moltishop/cabinet/11765459/imgrc0112501385.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/moltishop/cabinet/11836932/11836933/11919386/imgrc0112337299.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "PHILIPSタブレットT7315のスペックと特徴を整理",
+      "status": "published",
+      "created_at": "2026-12-16T10:04:22+09:00",
+      "updated_at": "2026-12-16T10:04:22+09:00",
+      "last_checked_at": "2026-12-16T10:04:22+09:00",
+      "fail_count": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/pc-smartphone/gracevally-10000003/",
+        "../../../products/pc-smartphone/dasimon-10000055/",
+        "../../../products/pc-smartphone/bridge-store-10000004/",
+        "../../../products/pc-smartphone/anker-10002334/"
+      ],
+      "review_changes": 1
+    },
+    "bulksports:10000057": {
+      "item_code": "bulksports:10000057",
+      "slug": "bulksports-10000057",
+      "item_name": "クレアチン モノハイドレート パウダー ドイツ製 クレアピュア 高純度 サプリ ／ バルクスポーツ 1kg 500g 200g",
+      "display_name": "バルクスポーツ クレアチン モノハイドレート パウダー",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qu5wo.dogkm12d.g00qu5wo.dogkna7e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbulksports%2Fb20200656%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbulksports%2Fi%2F10000057%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qu5wo.dogkm12d.g00qu5wo.dogkna7e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbulksports%2Fb20200656%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "sports-outdoor",
+      "category_label": "スポーツ・アウトドア",
+      "keyword": "",
+      "product_type": "クレアチンサプリメント",
+      "keywords": [
+        "バルクスポーツ",
+        "クレアチン",
+        "クレアピュア",
+        "モノハイドレート",
+        "サプリメント"
+      ],
+      "related_needs": [
+        "カーボサプリメント",
+        "HMBサプリメント",
+        "プロテイン"
+      ],
+      "primary_score": 62.6,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 8.9,
+        "rating": 8.7,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 6.0,
+        "rank": 29
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 88.6,
+      "lp_path": "products/sports-outdoor/bulksports-10000057/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/sports-outdoor/bulksports-10000057/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/bulksports/cabinet/products_img/performance_support/creatine/creatine_1200_01.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/bulksports/cabinet/products_img/performance_support/creatine/creatine_1200_02.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "バルクスポーツ クレアチン モノハイドレート パウダーの仕様",
+      "status": "published",
+      "created_at": "2026-12-16T10:04:43+09:00",
+      "updated_at": "2026-12-16T10:04:43+09:00",
+      "last_checked_at": "2026-12-16T10:04:43+09:00",
+      "fail_count": 0,
+      "voice": "暮らしの場面から入る描写調",
+      "auto_fixes": 2,
+      "related": [
+        "../../../products/health/beautyplus-10000055/",
+        "../../../products/health/sp100-10000389/",
+        "../../../products/health/suntorywellness-10000018/",
+        "../../../products/health/shimin2-10000852/"
+      ],
+      "review_changes": 1
+    },
+    "growder:10000222": {
+      "item_code": "growder:10000222",
+      "slug": "growder-10000222",
+      "item_name": "12/15 Pアップ★【公式】日本正規品★ぐるナイ紹介★楽天一位受賞 Flynova Pro マジック フライングボール ブーメラン ボール 飛ぶ 光る おもちゃ 正規品 フライング スピナー 空飛ぶボール ジャイロ 子供向け 子供 子ども こども 室内 屋外 幼稚園 小学生 外遊び gimama",
+      "display_name": "Flynova Pro マジック フライングボール",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tt81o.dogkmae6.g00tt81o.dogkn62e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrowder%2F10000181%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgrowder%2Fi%2F10000222%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tt81o.dogkmae6.g00tt81o.dogkn62e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgrowder%2F10000181%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "toys-hobby",
+      "category_label": "おもちゃ・ホビー",
+      "keyword": "",
+      "product_type": "フライングボール",
+      "keywords": [
+        "フライングボール",
+        "Flynova Pro",
+        "フライングスピナー",
+        "光るおもちゃ",
+        "室内遊び"
+      ],
+      "related_needs": [
+        "子ども向け知育玩具",
+        "屋外用スポーツ玩具",
+        "パーティーゲーム"
+      ],
+      "primary_score": 64.2,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 11.9,
+        "rating": 7.3,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 81
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 89.2,
+      "lp_path": "products/toys-hobby/growder-10000222/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/toys-hobby/growder-10000222/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/growder/cabinet/base/11178058/xmas2026/278277_0.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "Flynova Pro マジック フライングボールの特徴と選び方",
+      "status": "published",
+      "created_at": "2026-12-16T10:05:23+09:00",
+      "updated_at": "2026-12-16T10:05:23+09:00",
+      "last_checked_at": "2026-12-16T10:05:23+09:00",
+      "fail_count": 0,
+      "voice": "要点先出しの簡潔調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/toys-hobby/goodgoodsshop-10000354/",
+        "../../../products/toys-hobby/raraya-10000160/",
+        "../../../products/toys-hobby/kitwell-official-10000005/",
+        "../../../products/toys-hobby/momoshoji-10000381/"
+      ],
+      "review_changes": 3
+    },
+    "marushige-mekabu:10000007": {
+      "item_code": "marushige-mekabu:10000007",
+      "slug": "marushige-mekabu-10000007",
+      "item_name": "【楽天めかぶ部門32週連続1位】めかぶ 海藻 ギフト 冷凍 農林水産大臣賞 受賞 10秒deおいしいめかぶ 30食入 累計100万食 三陸産 気仙沼 国産 高級 きざみめかぶ スライス 朝食 時短 腸活 ご飯のお供 ダイエット おかず ネバネバ 特許製法 テレビ紹介 ニノさん ZIP 1ヶ月分",
+      "display_name": "めかぶ 海藻 ギフト 冷凍 三陸産 気仙沼 30食入",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00uc6no.dogkm259.g00uc6no.dogkn7bb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarushige-mekabu%2F10s-mekabu-30%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmarushige-mekabu%2Fi%2F10000007%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00uc6no.dogkm259.g00uc6no.dogkn7bb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarushige-mekabu%2F10s-mekabu-30%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "めかぶ",
+      "keywords": [
+        "めかぶ",
+        "冷凍",
+        "三陸産",
+        "気仙沼",
+        "時短"
+      ],
+      "related_needs": [
+        "冷凍納豆",
+        "とろろ芋",
+        "カットわかめ",
+        "ご飯のお供セット"
+      ],
+      "primary_score": 64.2,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 9.2,
+        "rating": 10.0,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 94
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 8,
+        "lp_fit": 4
+      },
+      "final_score": 88.2,
+      "lp_path": "products/food/marushige-mekabu-10000007/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/marushige-mekabu-10000007/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/marushige-mekabu/cabinet/i/new10ssamune30-5.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "三陸産気仙沼の冷凍めかぶ！時短解凍できる30食入りの特徴",
+      "status": "published",
+      "created_at": "2026-12-16T10:06:00+09:00",
+      "updated_at": "2026-12-16T10:06:00+09:00",
+      "last_checked_at": "2026-12-16T10:06:00+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 2,
+      "related": [
+        "../../../products/food/ringerhut-10000331/",
+        "../../../products/food/kouragumi-10000004/",
+        "../../../products/food/sanwa-junkei-10000571/",
+        "../../../products/food/cerestbread-10000185/"
+      ],
+      "review_changes": 1
+    },
+    "whitebang:10127764": {
+      "item_code": "whitebang:10127764",
+      "slug": "whitebang-10127764",
+      "item_name": "4年使える！3WAYキックバイク 送料無料 1年保証 キッズバイク 子供用自転車 12インチ 2歳半 3歳 4歳 5歳 ランバイク 男の子 女の子 ブレーキ付き ペダル 補助輪 補助輪付き ランニングバイク 子ども用 自転車 クリスマスプレゼント 誕生日 孫 ギフト",
+      "display_name": "4年使える 3WAYキックバイク",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00sm3fo.dogkm74f.g00sm3fo.dogkn0eb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwhitebang%2Ftans4573576677663%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwhitebang%2Fi%2F10127764%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00sm3fo.dogkm74f.g00sm3fo.dogkn0eb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwhitebang%2Ftans4573576677663%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "sports-outdoor",
+      "category_label": "スポーツ・アウトドア",
+      "keyword": "",
+      "product_type": "キックバイク",
+      "keywords": [
+        "キックバイク",
+        "キッズバイク",
+        "子供用自転車",
+        "3WAY",
+        "補助輪付き自転車",
+        "ブレーキ付き"
+      ],
+      "related_needs": [
+        "子ども用ヘルメット",
+        "プロテクター",
+        "子ども用自転車用小物"
+      ],
+      "primary_score": 61.8,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 12.4,
+        "rating": 7.4,
+        "price": 7,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 79
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 87.8,
+      "lp_path": "products/sports-outdoor/whitebang-10127764/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/sports-outdoor/whitebang-10127764/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/whitebang/cabinet/tan/tank/tans4573576677663_a.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/whitebang/cabinet/newkidsbike/tans4573576677663_01.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "4年使える3WAYキックバイクの仕様と特徴を解説",
+      "status": "published",
+      "created_at": "2026-12-16T10:06:33+09:00",
+      "updated_at": "2026-12-16T10:06:33+09:00",
+      "last_checked_at": "2026-12-16T10:06:33+09:00",
+      "fail_count": 0,
+      "voice": "暮らしの場面から入る描写調",
+      "auto_fixes": 4,
+      "related": [
+        "../../../products/baby/auc-risecreation-10005355/",
+        "../../../products/sports-outdoor/h2brothers-10000452/",
+        "../../../products/sports-outdoor/kinokokinoko-10011410/",
+        "../../../products/sports-outdoor/e-techpowershop-10000079/"
+      ],
+      "review_changes": 4
+    },
+    "novilla-japan:10000105": {
+      "item_code": "novilla-japan:10000105",
+      "slug": "novilla-japan-10000105",
+      "item_name": "【12/15限定 10%OFF】マットレス 厚さ20cm ポケットコイル エッジサポート 高反発 ウレタン 体圧分散 通気性 静音 マットレスシングル セミダブル ダブル クイーン 寝心地UP ベッドマットレス 三列加固 スプリング S/SD/D/Q Novilla N-M02071",
+      "display_name": "マットレス 厚さ20cm ポケットコイル エッジサポート 高反発 ウレタン",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00ui4ro.dogkme6b.g00ui4ro.dogkn664/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnovilla-japan%2Fn-m02071%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnovilla-japan%2Fi%2F10000105%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00ui4ro.dogkme6b.g00ui4ro.dogkn664/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnovilla-japan%2Fn-m02071%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "interior",
+      "category_label": "収納・インテリア",
+      "keyword": "",
+      "product_type": "マットレス",
+      "keywords": [
+        "Novilla",
+        "マットレス",
+        "ポケットコイル",
+        "高反発",
+        "体圧分散",
+        "厚さ20cm"
+      ],
+      "related_needs": [
+        "ベッドフレーム",
+        "敷きパッド",
+        "枕",
+        "マットレスプロテクター"
+      ],
+      "primary_score": 61.7,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 7.8,
+        "rating": 8.9,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 76
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 88.7,
+      "lp_path": "products/interior/novilla-japan-10000105/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/interior/novilla-japan-10000105/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/novilla-japan/cabinet/12505002/imgrc0122415586.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/novilla-japan/cabinet/12505002/13710654/20260806-174005.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "Novilla 厚さ20cmポケットコイルマットレスの特徴とサイズ",
+      "status": "published",
+      "created_at": "2026-12-16T10:07:18+09:00",
+      "updated_at": "2026-12-16T10:07:18+09:00",
+      "last_checked_at": "2026-12-16T10:07:18+09:00",
+      "fail_count": 0,
+      "voice": "暮らしの場面から入る描写調",
+      "auto_fixes": 1,
+      "related": [
+        "../../../products/interior/tansu-10043682/",
+        "../../../products/interior/dondon-10003667/",
+        "../../../products/interior/tansu-10050605/",
+        "../../../products/health/luckyspread-10000001/"
+      ],
+      "review_changes": 1
+    },
+    "monmarche:10000795": {
+      "item_code": "monmarche:10000795",
+      "slug": "monmarche-10000795",
+      "item_name": "【先着順 税込4,000円以上の購入で300円OFF 12/26まで】 お歳暮 冬ギフト 2026 野菜をMOTTO 国産野菜スープ おまかせ 6個 ギフト セット ｜ クリスマス お年賀 内祝い お祝い 誕生日 プレゼント 包装 熨斗 リボンラッピング｜簡単 常温保存 おしゃれ 送料無料 配送日指定可",
+      "display_name": "野菜をMOTTO 国産野菜スープ おまかせ 6個 ギフト セット",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00sn93o.dogkme28.g00sn93o.dogkn1c0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmonmarche%2Fgyrv-6%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmonmarche%2Fi%2F10000795%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00sn93o.dogkme28.g00sn93o.dogkn1c0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmonmarche%2Fgyrv-6%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "野菜スープギフトセット",
+      "keywords": [
+        "野菜をMOTTO",
+        "スープギフト",
+        "国産野菜スープ",
+        "常温保存",
+        "お歳暮",
+        "内祝い"
+      ],
+      "related_needs": [
+        "ドレッシング詰め合わせ",
+        "高級お茶漬けセット",
+        "レトルトカレーギフト",
+        "フリーズドライスープ"
+      ],
+      "primary_score": 61.1,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 11.7,
+        "rating": 9.6,
+        "price": 10,
+        "images": 10,
+        "specificity": 4.8,
+        "trend_bonus": 4.0,
+        "rank": 78
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 88.1,
+      "lp_path": "products/food/monmarche-10000795/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/monmarche-10000795/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/monmarche/cabinet/set-soup/thumb_02/gift_06_2612-2.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "野菜をMOTTOスープギフト6個のセット内容と保存方法",
+      "status": "published",
+      "created_at": "2026-12-16T10:07:39+09:00",
+      "updated_at": "2026-12-16T10:07:39+09:00",
+      "last_checked_at": "2026-12-16T10:07:39+09:00",
+      "fail_count": 0,
+      "voice": "要点先出しの簡潔調",
+      "auto_fixes": 3,
+      "related": [
+        "../../../products/food/rl-waffle-10000033/",
+        "../../../products/food/henri-charpentier-10001741/",
+        "../../../products/gift/kihachi-10000007/",
+        "../../../products/food/henri-charpentier-10001755/"
+      ],
+      "review_changes": 1
+    },
+    "sea-story-kagoshima:10000423": {
+      "item_code": "sea-story-kagoshima:10000423",
+      "slug": "sea-story-kagoshima-10000423",
+      "item_name": "Fire TV Stick ファイヤースティック Fire TV Stick HD Alexa対応音声認識リモコン付属 ストリーミングメディアプレーヤー ファイヤーtvスティック amazonファイヤースティック ファイアースティックtv アレクサ Netflix",
+      "display_name": "Fire TV Stick ファイヤースティック Fire TV Stick HD Alexa対応音声認識リモコン付属",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00u87zo.dogkmfd9.g00u87zo.dogkn021/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsea-story-kagoshima%2Fsea-story-0840268991890%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsea-story-kagoshima%2Fi%2F10000423%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00u87zo.dogkmfd9.g00u87zo.dogkn021/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsea-story-kagoshima%2Fsea-story-0840268991890%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "pc-smartphone",
+      "category_label": "PC・スマホ周辺機器",
+      "keyword": "",
+      "product_type": "ストリーミングメディアプレーヤー",
+      "keywords": [
+        "Fire TV Stick",
+        "ファイヤースティック",
+        "ストリーミングメディアプレーヤー",
+        "Alexa対応",
+        "Netflix",
+        "YouTube"
+      ],
+      "related_needs": [
+        "Wi-Fiルーター",
+        "HDMI延長ケーブル",
+        "電源アダプター",
+        "サウンドバー"
+      ],
+      "primary_score": 60.7,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 11.5,
+        "rating": 9.7,
+        "price": 10,
+        "images": 10,
+        "specificity": 4.5,
+        "trend_bonus": 4.0,
+        "rank": 84
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 87.7,
+      "lp_path": "products/pc-smartphone/sea-story-kagoshima-10000423/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/pc-smartphone/sea-story-kagoshima-10000423/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/sea-story-kagoshima/cabinet/14247136/14366401/imgrc0127380565.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "Fire TV Stickの仕様と使い方｜自宅のテレビで動画配信を見る",
+      "status": "published",
+      "created_at": "2026-12-16T10:08:02+09:00",
+      "updated_at": "2026-12-16T10:08:02+09:00",
+      "last_checked_at": "2026-12-16T10:08:02+09:00",
+      "fail_count": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/pc-smartphone/starfocus-10002278/",
+        "../../../products/pc-smartphone/hitidear-10000115/",
+        "../../../products/pc-smartphone/anker-10001959/",
+        "../../../products/pc-smartphone/anker-10001561/"
+      ],
+      "review_changes": 3
     }
   },
   "state": {
     "next_category": 4,
     "next_ranking_source": 0,
     "gemini_calls": {
-      "2026-12-09": 35,
       "2026-12-10": 30,
       "2026-12-11": 34,
       "2026-12-12": 32,
       "2026-12-13": 33,
       "2026-12-14": 30,
-      "2026-12-15": 36
+      "2026-12-15": 36,
+      "2026-12-16": 33
     }
   }
 }
