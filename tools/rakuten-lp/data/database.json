@@ -912,16 +912,16 @@
       "title": "スーツケースのサイズ選び｜容量・機内持ち込み条件を確認",
       "status": "published",
       "created_at": "2026-09-26T10:05:39+09:00",
-      "updated_at": "2026-11-24T10:00:15+09:00",
+      "updated_at": "2026-12-18T10:06:29+09:00",
       "last_checked_at": "2026-11-24T10:00:15+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 1,
       "related": [
+        "../../../products/fashion/haloaboxart-10000657/",
         "../../../products/other/tripleshop-10000181/",
         "../../../products/fashion/excitech-10000320/",
-        "../../../products/fashion/fukukyugoods-10000017/",
-        "../../../products/fashion/libetee-10000012/"
+        "../../../products/sports-outdoor/haloaboxart-10000751/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -1387,7 +1387,7 @@
       "title": "超軽量スーツケースのサイズ・容量比較｜拡張機能と機内持ち込み条件",
       "status": "published",
       "created_at": "2026-09-26T10:14:18+09:00",
-      "updated_at": "2026-11-25T10:00:09+09:00",
+      "updated_at": "2026-12-18T10:06:29+09:00",
       "last_checked_at": "2026-11-25T10:00:09+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -1396,7 +1396,7 @@
         "../../../products/fashion/euphoric-10000029/",
         "../../../products/fashion/fukukyugoods-10000017/",
         "../../../products/fashion/libetee-10000012/",
-        "../../../products/other/tripleshop-10000181/"
+        "../../../products/fashion/haloaboxart-10000657/"
       ],
       "review_changes": 2,
       "missing_count": 1,
@@ -4238,7 +4238,7 @@
       "title": "割れチョコ ミックス 12種｜原材料・保存方法・購入前の確認点",
       "status": "published",
       "created_at": "2026-10-01T10:04:45+09:00",
-      "updated_at": "2026-12-15T10:09:22+09:00",
+      "updated_at": "2026-12-18T10:06:29+09:00",
       "last_checked_at": "2026-11-28T10:00:03+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -4246,8 +4246,8 @@
       "related": [
         "../../../products/food/henri-charpentier-10001755/",
         "../../../products/food/akaimi-10001975/",
-        "../../../products/gift/royce-10000483/",
-        "../../../products/food/dripcoffee-10000044/"
+        "../../../products/gift/henri-charpentier-10002078/",
+        "../../../products/gift/royce-10000483/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -5911,8 +5911,8 @@
       "title": "ALL OUTパワーグリップ｜サイズ・使い方と特徴を解説",
       "status": "published",
       "created_at": "2026-10-03T10:14:14+09:00",
-      "updated_at": "2026-11-21T10:04:46+09:00",
-      "last_checked_at": "2026-11-10T10:00:03+09:00",
+      "updated_at": "2026-12-18T10:00:10+09:00",
+      "last_checked_at": "2026-12-18T10:00:10+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
@@ -5977,8 +5977,8 @@
       "title": "フェニックス アイラッシュサポートジェル｜クリア・ブラックの違いと使い方",
       "status": "published",
       "created_at": "2026-10-03T10:15:29+09:00",
-      "updated_at": "2026-12-01T10:04:54+09:00",
-      "last_checked_at": "2026-11-10T10:00:04+09:00",
+      "updated_at": "2026-12-18T10:00:11+09:00",
+      "last_checked_at": "2026-12-18T10:00:11+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 1,
@@ -6044,8 +6044,8 @@
       "title": "ライオンペット ニオイをとる砂 5L×4個｜原材料・商品説明",
       "status": "published",
       "created_at": "2026-10-03T10:17:03+09:00",
-      "updated_at": "2026-11-19T10:05:19+09:00",
-      "last_checked_at": "2026-11-10T10:00:05+09:00",
+      "updated_at": "2026-12-18T10:00:12+09:00",
+      "last_checked_at": "2026-12-18T10:00:12+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
@@ -11726,8 +11726,8 @@
       "title": "素焼きアーモンド1kg｜無塩・保存方法と使い方",
       "status": "published",
       "created_at": "2026-10-12T10:02:15+09:00",
-      "updated_at": "2026-12-11T10:06:53+09:00",
-      "last_checked_at": "2026-11-10T10:00:07+09:00",
+      "updated_at": "2026-12-18T10:00:14+09:00",
+      "last_checked_at": "2026-12-18T10:00:14+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 1,
@@ -11791,8 +11791,8 @@
       "title": "洗濯機かさ上げ台の選び方｜高さ・防振・設置条件を確認",
       "status": "published",
       "created_at": "2026-10-12T10:03:24+09:00",
-      "updated_at": "2026-11-10T10:00:08+09:00",
-      "last_checked_at": "2026-11-10T10:00:08+09:00",
+      "updated_at": "2026-12-18T10:00:16+09:00",
+      "last_checked_at": "2026-12-18T10:00:16+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
@@ -13390,7 +13390,7 @@
       "title": "New Tripスーツケース｜サイズ・ストッパー・仕様を確認",
       "status": "published",
       "created_at": "2026-10-14T10:07:51+09:00",
-      "updated_at": "2026-11-14T10:00:15+09:00",
+      "updated_at": "2026-12-18T10:06:28+09:00",
       "last_checked_at": "2026-11-14T10:00:15+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -13399,7 +13399,7 @@
         "../../../products/fashion/euphoric-10000029/",
         "../../../products/fashion/excitech-10000320/",
         "../../../products/fashion/libetee-10000012/",
-        "../../../products/other/tripleshop-10000181/"
+        "../../../products/fashion/haloaboxart-10000657/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -15119,16 +15119,16 @@
       "title": "リンツ リンドール36粒セット｜セット内容とフレーバー",
       "status": "published",
       "created_at": "2026-10-17T10:02:18+09:00",
-      "updated_at": "2026-12-10T10:06:34+09:00",
+      "updated_at": "2026-12-18T10:06:28+09:00",
       "last_checked_at": "2026-11-21T10:00:07+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 1,
       "related": [
         "../../../products/food/henri-charpentier-10001755/",
-        "../../../products/food/rl-waffle-10000033/",
-        "../../../products/food/mochikichi-10000534/",
-        "../../../products/food/henri-charpentier-10001741/"
+        "../../../products/food/cerestshop-10011151/",
+        "../../../products/gift/henri-charpentier-10002078/",
+        "../../../products/food/rl-waffle-10000033/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -16646,7 +16646,7 @@
       "title": "リンツ リンドール テイスティングセット 16個入｜フレーバーと内容を確認",
       "status": "published",
       "created_at": "2026-10-19T10:03:51+09:00",
-      "updated_at": "2026-12-10T10:06:34+09:00",
+      "updated_at": "2026-12-18T10:06:28+09:00",
       "last_checked_at": "2026-11-26T10:00:03+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -16654,8 +16654,8 @@
       "related": [
         "../../../products/food/henri-charpentier-10001755/",
         "../../../products/gift/shiseido-parlour-10000382/",
-        "../../../products/gift/royce-10000483/",
-        "../../../products/food/rl-waffle-10000033/"
+        "../../../products/gift/henri-charpentier-10002078/",
+        "../../../products/gift/royce-10000483/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -17849,7 +17849,7 @@
       "title": "フロントオープンスーツケースのサイズ・機能・保証条件",
       "status": "published",
       "created_at": "2026-10-20T10:18:07+09:00",
-      "updated_at": "2026-11-29T10:00:14+09:00",
+      "updated_at": "2026-12-18T10:06:28+09:00",
       "last_checked_at": "2026-11-29T10:00:14+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -17858,7 +17858,7 @@
         "../../../products/fashion/euphoric-10000029/",
         "../../../products/fashion/fukukyugoods-10000017/",
         "../../../products/fashion/excitech-10000320/",
-        "../../../products/pc-smartphone/hitidear-10000115/"
+        "../../../products/fashion/haloaboxart-10000657/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -19103,7 +19103,7 @@
       "title": "VARON オールインワンセラムの仕様と使い方を解説",
       "status": "published",
       "created_at": "2026-11-01T10:04:26+09:00",
-      "updated_at": "2026-12-03T10:00:13+09:00",
+      "updated_at": "2026-12-18T10:06:28+09:00",
       "last_checked_at": "2026-12-03T10:00:13+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -19111,7 +19111,8 @@
       "related": [
         "../../../products/beauty/larocheposay-10000039/",
         "../../../products/fashion/adidas-10204230/",
-        "../../../products/beauty/sk-ii-10003011/"
+        "../../../products/beauty/sk-ii-10003011/",
+        "../../../products/fashion/spotcheck-10002027/"
       ],
       "review_changes": 2,
       "missing_count": 1
@@ -23623,7 +23624,7 @@
       "item_name": "【クーポンで最安5805円】「楽天1位」ふわとろ毛布 電気毛布 掛け敷き モコモコブランケット 極上ふわとろ 毛布ブランケット もこもこ ふわふわ シングル 即暖 保温 電気毛布 ひざ掛け シングル 電気ブランケット 洗える ふわもこ 2枚合わせ毛布 厚手 あったかい",
       "display_name": "ふわとろ毛布 電気毛布 掛け敷き モコモコブランケット",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00uab6o.dogkm40b.g00uab6o.dogkndf0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhitidear%2Fcozywave-g1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhitidear%2Fi%2F10000173%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00uab6o.dogkm40b.g00uab6o.dogkndf0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhitidear%2Fcozywave-g1%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00uab6o.dogkm40b.g00uab6o.dogkndf0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhitidear%2Fcozywave-g1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhitidear%2Fi%2F10000173%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "appliances",
       "category_label": "家電",
       "keyword": "",
@@ -23669,8 +23670,8 @@
       "title": "ふわとろ毛布 電気毛布のサイズと掛け敷き兼用仕様を整理",
       "status": "published",
       "created_at": "2026-11-09T10:03:39+09:00",
-      "updated_at": "2026-11-13T10:05:33+09:00",
-      "last_checked_at": "2026-11-09T10:03:39+09:00",
+      "updated_at": "2026-12-18T10:00:03+09:00",
+      "last_checked_at": "2026-12-18T10:00:03+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 2,
@@ -23680,7 +23681,9 @@
         "../../../products/appliances/mpowjapan-10000823/",
         "../../../products/appliances/e-kurashi-10000628/"
       ],
-      "review_changes": 2
+      "review_changes": 2,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "at-rescue:10000170": {
       "item_code": "at-rescue:10000170",
@@ -23744,8 +23747,8 @@
       "title": "ロイズのアドベントカレンダーでクリスマスを待つ日々",
       "status": "published",
       "created_at": "2026-11-09T10:04:32+09:00",
-      "updated_at": "2026-12-10T10:06:34+09:00",
-      "last_checked_at": "2026-11-09T10:04:32+09:00",
+      "updated_at": "2026-12-18T10:00:05+09:00",
+      "last_checked_at": "2026-12-18T10:00:05+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 2,
@@ -23755,7 +23758,8 @@
         "../../../products/gift/kihachi-10000007/",
         "../../../products/gift/henri-charpentier-10002080/"
       ],
-      "review_changes": 3
+      "review_changes": 3,
+      "missing_count": 1
     },
     "x-plosion:10000051": {
       "item_code": "x-plosion:10000051",
@@ -23763,7 +23767,7 @@
       "item_name": "プロテイン WPC エクスプロージョン 3kg 抹茶オレ味 ホエイプロテイン 3キロ 最安値 大容量 筋肉 タンパク質 高たんぱく 運動 ダイエット 置き換え 男性 女性 子供 こども",
       "display_name": "プロテイン WPC エクスプロージョン 3kg 抹茶オレ味",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00sxk4o.dogkm14d.g00sxk4o.dogkn23e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fx-plosion%2F10000045%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fx-plosion%2Fi%2F10000051%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00sxk4o.dogkm14d.g00sxk4o.dogkn23e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fx-plosion%2F10000045%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00sxk4o.dogkm14d.g00sxk4o.dogkn23e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fx-plosion%2F10000045%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fx-plosion%2Fi%2F10000051%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "health",
       "category_label": "健康・リラックス",
       "keyword": "",
@@ -23807,8 +23811,8 @@
       "title": "プロテイン WPC エクスプロージョン 3kg 抹茶オレ味の仕様と特徴",
       "status": "published",
       "created_at": "2026-11-09T10:04:52+09:00",
-      "updated_at": "2026-12-15T10:09:21+09:00",
-      "last_checked_at": "2026-11-09T10:04:52+09:00",
+      "updated_at": "2026-12-18T10:00:07+09:00",
+      "last_checked_at": "2026-12-18T10:00:07+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 2,
@@ -23818,7 +23822,9 @@
         "../../../products/health/nippon-shinyaku-shop-10000215/",
         "../../../products/health/mk-mart2-10000536/"
       ],
-      "review_changes": 1
+      "review_changes": 1,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "wwpc:10064889": {
       "item_code": "wwpc:10064889",
@@ -23826,7 +23832,7 @@
       "item_name": "ロイヤルカナン 猫用 ユリナリーS／O オルファクトリー(4kg)【ロイヤルカナン療法食】",
       "display_name": "ロイヤルカナン 猫用 ユリナリーS／O オルファクトリー(4kg)",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pt32o.dogkm953.g00pt32o.dogkne67/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwwpc%2F3182550901154%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwwpc%2Fi%2F10064889%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pt32o.dogkm953.g00pt32o.dogkne67/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwwpc%2F3182550901154%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pt32o.dogkm953.g00pt32o.dogkne67/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwwpc%2F3182550901154%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwwpc%2Fi%2F10064889%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "pet",
       "category_label": "ペット用品",
       "keyword": "",
@@ -23872,8 +23878,8 @@
       "title": "ロイヤルカナン ユリナリーS/O オルファクトリー 4kgの特徴",
       "status": "published",
       "created_at": "2026-11-09T10:05:12+09:00",
-      "updated_at": "2026-11-18T10:04:24+09:00",
-      "last_checked_at": "2026-11-09T10:05:12+09:00",
+      "updated_at": "2026-12-18T10:00:08+09:00",
+      "last_checked_at": "2026-12-18T10:00:08+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 8,
@@ -23883,7 +23889,9 @@
         "../../../products/pet/wwpc-10064883/",
         "../../../products/pet/petdr-x-10000652/"
       ],
-      "review_changes": 2
+      "review_changes": 2,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "bonaventura-shop:10000211": {
       "item_code": "bonaventura-shop:10000211",
@@ -26368,14 +26376,16 @@
       "title": "スーツケース 機内持ち込み キャリーケースの特徴と選び方",
       "status": "published",
       "created_at": "2026-11-13T10:04:53+09:00",
-      "updated_at": "2026-11-26T10:04:18+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-11-13T10:04:53+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
       "related": [
         "../../../products/fashion/euphoric-10000029/",
-        "../../../products/pc-smartphone/enterb-10000082/"
+        "../../../products/fashion/haloaboxart-10000657/",
+        "../../../products/pc-smartphone/enterb-10000082/",
+        "../../../products/sports-outdoor/haloaboxart-10000751/"
       ],
       "review_changes": 1
     },
@@ -27398,16 +27408,16 @@
       "title": "リンツ リンドールアソートの内容と詰め合わせの特長",
       "status": "published",
       "created_at": "2026-11-15T10:02:42+09:00",
-      "updated_at": "2026-12-10T10:06:34+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-11-15T10:02:42+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 11,
       "related": [
+        "../../../products/food/cerestshop-10011151/",
         "../../../products/food/lindt-chocolate-10002111/",
         "../../../products/gift/shiseido-parlour-10000382/",
-        "../../../products/gift/royce-10000483/",
-        "../../../products/food/henri-charpentier-10001755/"
+        "../../../products/gift/royce-10000483/"
       ],
       "review_changes": 3
     },
@@ -27854,16 +27864,16 @@
       "title": "マキシワンピースできれいめ体型カバーを叶える選び方",
       "status": "published",
       "created_at": "2026-11-16T10:02:00+09:00",
-      "updated_at": "2026-11-23T10:05:03+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-11-16T10:02:00+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/fashion/spotcheck-10002027/",
         "../../../products/fashion/outletshoes-10017017/",
         "../../../products/fashion/adidas-10204230/",
-        "../../../products/fashion/adidas-10185022/",
-        "../../../products/fashion/adidas-10204437/"
+        "../../../products/fashion/adidas-10185022/"
       ],
       "review_changes": 2
     },
@@ -29048,7 +29058,7 @@
       "title": "クレイツ イオンカールプロ SRのサイズ選びと特徴",
       "status": "published",
       "created_at": "2026-11-19T10:01:32+09:00",
-      "updated_at": "2026-11-30T10:05:45+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-11-19T10:01:32+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -29057,7 +29067,7 @@
         "../../../products/haircare/moroccanoil-10000012/",
         "../../../products/haircare/kerastase-varie-10000003/",
         "../../../products/haircare/kerastase-varie-10000005/",
-        "../../../products/haircare/moroccanoil-10000064/"
+        "../../../products/haircare/chouchou-store-10001143/"
       ],
       "review_changes": 2
     },
@@ -30340,16 +30350,16 @@
       "title": "パティスリーキハチの焼菓子ギフト20個入のセット内容と特徴",
       "status": "published",
       "created_at": "2026-11-21T10:01:25+09:00",
-      "updated_at": "2026-12-13T10:04:39+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-11-21T10:01:25+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 3,
       "related": [
+        "../../../products/gift/henri-charpentier-10002078/",
         "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/giftland-showa-10000007/",
-        "../../../products/gift/bellevie-harima-10084670/",
-        "../../../products/gift/proudia-10000040/"
+        "../../../products/gift/bellevie-harima-10084670/"
       ],
       "review_changes": 2
     },
@@ -31623,7 +31633,7 @@
       "title": "アンリ・シャルパンティエのガトー・キュイ・ラビテュール 18個入り",
       "status": "published",
       "created_at": "2026-11-23T10:01:18+09:00",
-      "updated_at": "2026-12-10T10:06:33+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-11-23T10:01:18+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -31631,8 +31641,8 @@
       "related": [
         "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/shiseido-parlour-10000382/",
-        "../../../products/gift/kihachi-10000007/",
-        "../../../products/food/henri-charpentier-10001755/"
+        "../../../products/gift/henri-charpentier-10002078/",
+        "../../../products/gift/kihachi-10000007/"
       ],
       "review_changes": 1
     },
@@ -31751,16 +31761,16 @@
       "title": "リンツ クリアランスバッグ500gの内容と販売情報の確認",
       "status": "published",
       "created_at": "2026-11-23T10:01:57+09:00",
-      "updated_at": "2026-12-10T10:06:33+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-11-23T10:01:57+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 3,
       "related": [
+        "../../../products/food/cerestshop-10011151/",
         "../../../products/food/kaisenshop-10015621/",
         "../../../products/gift/royce-10000483/",
-        "../../../products/food/cerestshop-10008088/",
-        "../../../products/gift/shiseido-parlour-10000382/"
+        "../../../products/food/cerestshop-10008088/"
       ],
       "review_changes": 2
     },
@@ -33571,7 +33581,7 @@
       "title": "結わえるの寝かせ玄米4種ミックスの仕様と種類",
       "status": "published",
       "created_at": "2026-11-26T10:01:42+09:00",
-      "updated_at": "2026-11-30T10:05:45+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-11-26T10:01:42+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -33579,8 +33589,8 @@
       "related": [
         "../../../products/food/kyunan-10020444/",
         "../../../products/food/nuthyougo-10000672/",
-        "../../../products/food/sonoshokuan-10000264/",
-        "../../../products/food/apro916-10000035/"
+        "../../../products/food/saintlabo-10000032/",
+        "../../../products/food/sonoshokuan-10000264/"
       ],
       "review_changes": 1
     },
@@ -34217,7 +34227,7 @@
       "title": "ヨックモック サンク デリス 5種40個入りの特長と内容を確認",
       "status": "published",
       "created_at": "2026-11-27T10:02:00+09:00",
-      "updated_at": "2026-12-10T10:06:33+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-11-27T10:02:00+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -34226,7 +34236,7 @@
         "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/kihachi-10000007/",
         "../../../products/gift/shiseido-parlour-10000382/",
-        "../../../products/gift/bellevie-harima-10084670/"
+        "../../../products/gift/henri-charpentier-10002078/"
       ],
       "review_changes": 1
     },
@@ -35572,7 +35582,7 @@
       "title": "博多華味鳥 博多のご馳走 12点 ギフトの中身と常温保存の仕様",
       "status": "published",
       "created_at": "2026-11-30T10:01:37+09:00",
-      "updated_at": "2026-12-10T10:06:33+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-11-30T10:01:37+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -35581,7 +35591,7 @@
         "../../../products/gift/kihachi-10000007/",
         "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/shiseido-parlour-10000382/",
-        "../../../products/gift/bellevie-harima-10084670/"
+        "../../../products/gift/rebun-10010593/"
       ],
       "review_changes": 1
     },
@@ -35902,16 +35912,16 @@
       "title": "みらいのしょうがの仕様と特徴を整理",
       "status": "published",
       "created_at": "2026-11-30T10:05:06+09:00",
-      "updated_at": "2026-12-06T10:08:31+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-11-30T10:05:06+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 4,
       "related": [
+        "../../../products/food/saintlabo-10000032/",
         "../../../products/food/marukichi-kayano-10000017/",
         "../../../products/food/fuchigami-10000028/",
-        "../../../products/food/hanwha-10001756/",
-        "../../../products/food/kumamoto-food-10003339/"
+        "../../../products/food/hanwha-10001756/"
       ],
       "review_changes": 1
     },
@@ -36874,16 +36884,16 @@
       "title": "アンリ・シャルパンティエ モンブラン・スペシャリテ・アソートの詰め合わせ内容と仕様",
       "status": "published",
       "created_at": "2026-12-02T10:05:36+09:00",
-      "updated_at": "2026-12-05T10:06:27+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-12-02T10:05:36+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 3,
       "related": [
         "../../../products/food/henri-charpentier-10001755/",
+        "../../../products/gift/henri-charpentier-10002078/",
         "../../../products/food/rl-waffle-10000033/",
-        "../../../products/gift/henri-charpentier-10001037/",
-        "../../../products/gift/kihachi-10000007/"
+        "../../../products/gift/henri-charpentier-10001037/"
       ],
       "review_changes": 2
     },
@@ -37284,7 +37294,7 @@
       "title": "ヨックモック ホリデー シーズン アソート 50個入のセット内容",
       "status": "published",
       "created_at": "2026-12-02T10:08:09+09:00",
-      "updated_at": "2026-12-04T10:06:01+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-12-02T10:08:09+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -37292,8 +37302,8 @@
       "related": [
         "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/kihachi-10000007/",
-        "../../../products/gift/bellevie-harima-10084670/",
-        "../../../products/gift/royce-10000483/"
+        "../../../products/gift/henri-charpentier-10002078/",
+        "../../../products/gift/bellevie-harima-10084670/"
       ],
       "review_changes": 3
     },
@@ -37544,16 +37554,16 @@
       "title": "アンリ・シャルパンティエのタルト・フリュイ・アソートS秋冬の内容と特徴",
       "status": "published",
       "created_at": "2026-12-03T10:02:00+09:00",
-      "updated_at": "2026-12-04T10:06:01+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-12-03T10:02:00+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 3,
       "related": [
+        "../../../products/food/cerestshop-10011151/",
         "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/food/henri-charpentier-10001741/",
-        "../../../products/food/lindt-chocolate-10002111/",
-        "../../../products/food/kaisenshop-10015621/"
+        "../../../products/food/lindt-chocolate-10002111/"
       ],
       "review_changes": 2
     },
@@ -38016,7 +38026,7 @@
       "title": "ヨックモック カドー ドゥ ノエル 3種44個入の内容と特徴",
       "status": "published",
       "created_at": "2026-12-03T10:05:11+09:00",
-      "updated_at": "2026-12-15T10:09:20+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-12-03T10:05:11+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -38024,8 +38034,8 @@
       "related": [
         "../../../products/gift/royce-10000483/",
         "../../../products/gift/shiseido-parlour-10000382/",
-        "../../../products/food/henri-charpentier-10001755/",
-        "../../../products/food/akaimi-10001975/"
+        "../../../products/gift/henri-charpentier-10002078/",
+        "../../../products/food/henri-charpentier-10001755/"
       ],
       "review_changes": 2
     },
@@ -38080,16 +38090,16 @@
       "title": "アンリ・シャルパンティエのフィナンシェ・マドレーヌ詰合せ",
       "status": "published",
       "created_at": "2026-12-04T10:02:12+09:00",
-      "updated_at": "2026-12-13T10:04:39+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-12-04T10:02:12+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 2,
       "related": [
         "../../../products/gift/henri-charpentier-10002080/",
+        "../../../products/gift/henri-charpentier-10002078/",
         "../../../products/gift/kihachi-10000007/",
-        "../../../products/gift/bellevie-harima-10084670/",
-        "../../../products/gift/proudia-10000040/"
+        "../../../products/gift/bellevie-harima-10084670/"
       ],
       "review_changes": 3
     },
@@ -38459,7 +38469,7 @@
       "title": "ウェルチ果汁ギフトセットの詰め合わせ内容と仕様",
       "status": "published",
       "created_at": "2026-12-04T10:05:34+09:00",
-      "updated_at": "2026-12-13T10:04:39+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-12-04T10:05:34+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -38467,8 +38477,8 @@
       "related": [
         "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/kihachi-10000007/",
-        "../../../products/gift/proudia-10000040/",
-        "../../../products/gift/shiseido-parlour-10000382/"
+        "../../../products/gift/henri-charpentier-10002078/",
+        "../../../products/gift/proudia-10000040/"
       ],
       "review_changes": 1
     },
@@ -38717,7 +38727,7 @@
       "title": "ワッフルケーキ10個詰め合わせの仕様と選び方ガイド",
       "status": "published",
       "created_at": "2026-12-05T10:03:02+09:00",
-      "updated_at": "2026-12-05T10:03:02+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-12-05T10:03:02+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -38726,7 +38736,7 @@
         "../../../products/food/henri-charpentier-10001741/",
         "../../../products/food/henri-charpentier-10001755/",
         "../../../products/gift/kihachi-10000007/",
-        "../../../products/gift/henri-charpentier-10001037/"
+        "../../../products/gift/henri-charpentier-10002078/"
       ],
       "review_changes": 1
     },
@@ -40740,7 +40750,7 @@
       "title": "クレイツ カールプロ SRの仕様と太さの選び方",
       "status": "published",
       "created_at": "2026-12-08T10:05:13+09:00",
-      "updated_at": "2026-12-17T10:07:10+09:00",
+      "updated_at": "2026-12-18T10:06:27+09:00",
       "last_checked_at": "2026-12-08T10:05:13+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -40748,8 +40758,8 @@
       "related": [
         "../../../products/haircare/kerastase-varie-10000003/",
         "../../../products/haircare/angelique-10016960/",
-        "../../../products/haircare/shizenshop-10000392/",
-        "../../../products/haircare/mtgec-beauty-10002009/"
+        "../../../products/haircare/chouchou-store-10001143/",
+        "../../../products/haircare/shizenshop-10000392/"
       ],
       "review_changes": 2
     },
@@ -41653,16 +41663,16 @@
       "title": "もち吉お味見セット味まどかの内容と購入前の確認点",
       "status": "published",
       "created_at": "2026-12-10T10:02:12+09:00",
-      "updated_at": "2026-12-15T10:09:20+09:00",
+      "updated_at": "2026-12-18T10:06:26+09:00",
       "last_checked_at": "2026-12-10T10:02:12+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 5,
       "related": [
+        "../../../products/food/cerestshop-10011151/",
         "../../../products/food/akaimi-10001975/",
         "../../../products/food/gyouzakan-10000533/",
-        "../../../products/food/henri-charpentier-10001755/",
-        "../../../products/food/cerestbread-10000185/"
+        "../../../products/food/henri-charpentier-10001755/"
       ],
       "review_changes": 1
     },
@@ -41912,7 +41922,7 @@
       "title": "資生堂パーラー 冬の菓子詰め合わせの構成内容と特徴",
       "status": "published",
       "created_at": "2026-12-10T10:03:57+09:00",
-      "updated_at": "2026-12-10T10:03:57+09:00",
+      "updated_at": "2026-12-18T10:06:26+09:00",
       "last_checked_at": "2026-12-10T10:03:57+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -41920,8 +41930,8 @@
       "related": [
         "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/kihachi-10000007/",
-        "../../../products/gift/bellevie-harima-10084670/",
-        "../../../products/gift/royce-10000483/"
+        "../../../products/gift/henri-charpentier-10002078/",
+        "../../../products/gift/bellevie-harima-10084670/"
       ],
       "review_changes": 1
     },
@@ -42234,16 +42244,16 @@
       "title": "純ココアパウダー 500g 香料不使用 砂糖不使用の特徴と仕様",
       "status": "published",
       "created_at": "2026-12-11T10:01:29+09:00",
-      "updated_at": "2026-12-11T10:01:29+09:00",
+      "updated_at": "2026-12-18T10:06:26+09:00",
       "last_checked_at": "2026-12-11T10:01:29+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 1,
       "related": [
+        "../../../products/food/cerestshop-10011151/",
         "../../../products/food/lindt-chocolate-10002111/",
         "../../../products/food/kaisenshop-10015621/",
-        "../../../products/food/cerestshop-10008088/",
-        "../../../products/gift/shiseido-parlour-10000382/"
+        "../../../products/food/cerestshop-10008088/"
       ],
       "review_changes": 4
     },
@@ -43804,7 +43814,7 @@
       "title": "ガトーフェスタハラダのラスクプレミアムセレクション内容と詳細",
       "status": "published",
       "created_at": "2026-12-13T10:03:38+09:00",
-      "updated_at": "2026-12-13T10:03:38+09:00",
+      "updated_at": "2026-12-18T10:06:26+09:00",
       "last_checked_at": "2026-12-13T10:03:38+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -43813,7 +43823,7 @@
         "../../../products/gift/shiseido-parlour-10000382/",
         "../../../products/gift/henri-charpentier-10001037/",
         "../../../products/gift/kihachi-10000007/",
-        "../../../products/gift/bellevie-harima-10084670/"
+        "../../../products/gift/henri-charpentier-10002078/"
       ],
       "review_changes": 1
     },
@@ -44709,16 +44719,16 @@
       "title": "大容量ナッツフロランタン40枚入の内容量や原材料を整理",
       "status": "published",
       "created_at": "2026-12-15T10:02:07+09:00",
-      "updated_at": "2026-12-15T10:02:07+09:00",
+      "updated_at": "2026-12-18T10:06:26+09:00",
       "last_checked_at": "2026-12-15T10:02:07+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 1,
       "related": [
+        "../../../products/food/cerestshop-10011151/",
         "../../../products/food/kaisenshop-10015621/",
         "../../../products/food/lindt-chocolate-10002111/",
-        "../../../products/food/henri-charpentier-10001755/",
-        "../../../products/gift/shiseido-parlour-10000382/"
+        "../../../products/food/henri-charpentier-10001755/"
       ],
       "review_changes": 3
     },
@@ -46486,19 +46496,671 @@
         "../../../products/living/decori-10000583/"
       ],
       "review_changes": 1
+    },
+    "chouchou-store:10001143": {
+      "item_code": "chouchou-store:10001143",
+      "slug": "chouchou-store-10001143",
+      "item_name": "【正規販売店/楽天1位/ヘアオイルとセットでお得！】クレイツ カールプロSR 正規品 26mm 32mm 38mm 45mm 美容師 ヘアケア ギフト プレゼント プロ サロン専売品 痛まない 太め コテ ヘアアイロン 巻き髪 前髪 軽量 持ち運び 1年保証 送料無料",
+      "display_name": "クレイツ カールプロSR 正規品 26mm 32mm 38mm 45mm",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tlvio.dogkm810.g00tlvio.dogknb31/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchouchou-store%2Fcurlpro-sr-32mm%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fchouchou-store%2Fi%2F10001143%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tlvio.dogkm810.g00tlvio.dogknb31/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchouchou-store%2Fcurlpro-sr-32mm%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "haircare",
+      "category_label": "ヘアケア",
+      "keyword": "",
+      "product_type": "カールアイロン",
+      "keywords": [
+        "クレイツ",
+        "カールプロSR",
+        "ヘアアイロン",
+        "コテ",
+        "巻き髪",
+        "32mm"
+      ],
+      "related_needs": [
+        "ヘアオイル",
+        "耐熱ヘアアイロンケース",
+        "スタイリングスプレー",
+        "ヘアクリップ"
+      ],
+      "primary_score": 64.1,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 10.2,
+        "rating": 8.9,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 95
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 90.1,
+      "lp_path": "products/haircare/chouchou-store-10001143/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/haircare/chouchou-store-10001143/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/chouchou-store/cabinet/create/curlpro-sr/cpsr_lp-2.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/chouchou-store/cabinet/create/curlpro-sr/cpsr_lp_sq_03.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "クレイツ カールプロSRの仕様と選ぶポイント",
+      "status": "published",
+      "created_at": "2026-12-18T10:01:26+09:00",
+      "updated_at": "2026-12-18T10:01:26+09:00",
+      "last_checked_at": "2026-12-18T10:01:26+09:00",
+      "fail_count": 0,
+      "voice": "落ち着いた解説調",
+      "auto_fixes": 2,
+      "related": [
+        "../../../products/haircare/createsstore-10000002/",
+        "../../../products/haircare/angelique-10016960/",
+        "../../../products/haircare/marble-inc-10000649/",
+        "../../../products/haircare/mtgec-beauty-10002127/"
+      ],
+      "review_changes": 1
+    },
+    "saintlabo:10000032": {
+      "item_code": "saintlabo:10000032",
+      "slug": "saintlabo-10000032",
+      "item_name": "蒸し金時生姜パウダー 70g 生姜パウダー しょうがパウダー ジンジャーパウダー 金時生姜 粉末 無添加 ショウガオール469mg含有 蒸し生姜パウダー 国内加工 生姜湯 飲み物 温活 冷えが気になる方 虎松屋",
+      "display_name": "蒸し金時生姜パウダー 70g 生姜パウダー 無添加",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00s5sgo.dogkmc0b.g00s5sgo.dogkna91/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsaintlabo%2Fginger%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsaintlabo%2Fi%2F10000032%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00s5sgo.dogkmc0b.g00s5sgo.dogkna91/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsaintlabo%2Fginger%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "蒸し金時生姜パウダー",
+      "keywords": [
+        "蒸し金時生姜パウダー",
+        "生姜パウダー",
+        "金時生姜",
+        "ショウガオール",
+        "温活",
+        "無添加"
+      ],
+      "related_needs": [
+        "はちみつ",
+        "白湯カップ",
+        "温活グッズ",
+        "ハーブティー"
+      ],
+      "primary_score": 64.0,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 9.8,
+        "rating": 9.2,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 91
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 91.0,
+      "lp_path": "products/food/saintlabo-10000032/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/saintlabo-10000032/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/saintlabo/cabinet/gingerginger/12756566/13834578/syouga2026.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/saintlabo/cabinet/gingerginger/12756566/13834578/1.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/saintlabo/cabinet/gingerginger/12756566/13834578/2.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "蒸し金時生姜パウダーの特徴と活用方法を整理",
+      "status": "published",
+      "created_at": "2026-12-18T10:02:32+09:00",
+      "updated_at": "2026-12-18T10:02:32+09:00",
+      "last_checked_at": "2026-12-18T10:02:32+09:00",
+      "fail_count": 0,
+      "voice": "暮らしの場面から入る描写調",
+      "auto_fixes": 2,
+      "related": [
+        "../../../products/health/kyunan-10001653/",
+        "../../../products/food/hanwha-10001756/",
+        "../../../products/food/maruka-foods-10000233/",
+        "../../../products/fashion/adidas-10204230/"
+      ],
+      "review_changes": 2
+    },
+    "cerestshop:10011151": {
+      "item_code": "cerestshop:10011151",
+      "slug": "cerestshop-10011151",
+      "item_name": "選べる リンツ リンドール 9種50粒アソート 1種50粒単品セット 超大容量セット！ オリジナルセット 個包装 詰め合わせ 625g【送料無料】 [メール便］[並行輸入品]［予約販売：12月21日～12月26日の間に出荷］[L][ch95]",
+      "display_name": "選べる リンツ リンドール 9種50粒アソート 1種50粒単品セット",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00sl9eo.dogkmba1.g00sl9eo.dogkna38/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcerestshop%2F44160-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcerestshop%2Fi%2F10011151%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00sl9eo.dogkmba1.g00sl9eo.dogkna38/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcerestshop%2F44160-1%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "チョコレート",
+      "keywords": [
+        "リンツ",
+        "リンドール",
+        "チョコレート",
+        "詰め合わせ",
+        "個包装",
+        "大容量"
+      ],
+      "related_needs": [
+        "高級チョコレート",
+        "コーヒー豆",
+        "紅茶",
+        "ギフト用ラッピング用品"
+      ],
+      "primary_score": 62.9,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 8.2,
+        "rating": 9.7,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 77
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 88.9,
+      "lp_path": "products/food/cerestshop-10011151/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/cerestshop-10011151/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/cerestshop/cabinet/chocolate/44160-1c.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/cerestshop/cabinet/chocolate/44160-1_1c.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/cerestshop/cabinet/chocolate/44160-1_2.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "リンツ リンドール 50粒セットの特徴と選べる種類を解説",
+      "status": "published",
+      "created_at": "2026-12-18T10:03:38+09:00",
+      "updated_at": "2026-12-18T10:03:38+09:00",
+      "last_checked_at": "2026-12-18T10:03:38+09:00",
+      "fail_count": 0,
+      "voice": "暮らしの場面から入る描写調",
+      "auto_fixes": 2,
+      "related": [
+        "../../../products/food/kaisenshop-10015621/",
+        "../../../products/food/lindt-chocolate-10002111/",
+        "../../../products/gift/shiseido-parlour-10000382/",
+        "../../../products/gift/royce-10000483/"
+      ],
+      "review_changes": 3
+    },
+    "rebun:10010593": {
+      "item_code": "rebun:10010593",
+      "slug": "rebun-10010593",
+      "item_name": "お歳暮 ギフト 北海道 礼文島創業 海鮮6点 島の人セレクション内祝い お返し おつまみ セット 食べ物 食品 海鮮 海産 高級 誕生日 プレゼント お取り寄せグルメ 出産 結婚 いくら お礼 お祝い 冷凍 記念日 贈答 自宅 年末年始 冬ギフト 年内お届け可能 オードブル",
+      "display_name": "北海道 礼文島創業 海鮮6点 島の人セレクション",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pp1qo.dogkm255.g00pp1qo.dogknded/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frebun%2Fshimanohito-selection%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Frebun%2Fi%2F10010593%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pp1qo.dogkm255.g00pp1qo.dogknded/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Frebun%2Fshimanohito-selection%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "gift",
+      "category_label": "ギフト",
+      "keyword": "",
+      "product_type": "海鮮セット",
+      "keywords": [
+        "島の人",
+        "海鮮セット",
+        "お歳暮",
+        "ギフト",
+        "北海道",
+        "お取り寄せグルメ"
+      ],
+      "related_needs": [
+        "カニ 詰め合わせ",
+        "北海道産 旨ウニ",
+        "海鮮お茶漬けセット",
+        "高級干物セット"
+      ],
+      "primary_score": 62.4,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 10.4,
+        "rating": 7.0,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 98
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 89.4,
+      "lp_path": "products/gift/rebun-10010593/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/gift/rebun-10010593/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/rebun/cabinet/2507sele600r.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "北海道 礼文島創業 海鮮6点 島の人セレクションの内容と特徴",
+      "status": "published",
+      "created_at": "2026-12-18T10:04:00+09:00",
+      "updated_at": "2026-12-18T10:06:26+09:00",
+      "last_checked_at": "2026-12-18T10:04:00+09:00",
+      "fail_count": 0,
+      "voice": "落ち着いた解説調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/gift/henri-charpentier-10001037/",
+        "../../../products/gift/kihachi-10000007/",
+        "../../../products/gift/henri-charpentier-10002078/",
+        "../../../products/gift/bellevie-harima-10084670/"
+      ],
+      "review_changes": 2
+    },
+    "henri-charpentier:10002078": {
+      "item_code": "henri-charpentier:10002078",
+      "slug": "henri-charpentier-10002078",
+      "item_name": "お歳暮 クリスマス スイーツ お菓子 洋菓子 焼き菓子 ギフト 個包装 詰め合わせ 手土産 お祝い お返し 内祝い 退職 高級【季節限定】HYM-40N3 モンブラン・スペシャリテ・アソート　M 〈お届けは12/31まで〉",
+      "display_name": "お歳暮 スイーツ お菓子 洋菓子 焼き菓子 ギフト 個包装 詰め合わせ 手土産",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxo.dogkm6b2.g00qsfxo.dogkn27d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F773024%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhenri-charpentier%2Fi%2F10002078%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qsfxo.dogkm6b2.g00qsfxo.dogkn27d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhenri-charpentier%2F773024%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "gift",
+      "category_label": "ギフト",
+      "keyword": "",
+      "product_type": "焼き菓子詰め合わせ",
+      "keywords": [
+        "アンリ・シャルパンティエ",
+        "焼き菓子",
+        "詰め合わせ",
+        "ギフト",
+        "お歳暮",
+        "個包装"
+      ],
+      "related_needs": [
+        "手提げ袋",
+        "メッセージカード",
+        "のし紙"
+      ],
+      "primary_score": 62.3,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 8.4,
+        "rating": 8.9,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 57
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 89.3,
+      "lp_path": "products/gift/henri-charpentier-10002078/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/gift/henri-charpentier-10002078/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/henri-charpentier/cabinet/2026/specialfeature/oseibo2026/hym-40.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/henri-charpentier/cabinet/ctg/gift01/generated_eb7e24ae.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "アンリ・シャルパンティエ 焼き菓子詰め合わせの構成と特徴",
+      "status": "published",
+      "created_at": "2026-12-18T10:04:20+09:00",
+      "updated_at": "2026-12-18T10:04:20+09:00",
+      "last_checked_at": "2026-12-18T10:04:20+09:00",
+      "fail_count": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 5,
+      "related": [
+        "../../../products/gift/henri-charpentier-10001037/",
+        "../../../products/gift/kihachi-10000007/",
+        "../../../products/food/henri-charpentier-10001755/",
+        "../../../products/food/henri-charpentier-10001741/"
+      ],
+      "review_changes": 3
+    },
+    "spotcheck:10002027": {
+      "item_code": "spotcheck:10002027",
+      "slug": "spotcheck-10002027",
+      "item_name": "ロスコ ジャケット MA-1 メンズ レディース フライトジャケット 大きいサイズ ROTHCO MA－1 USAモデル ナイロンジャケット ジャンパー 秋冬 無地 ミリタリー アウター 軍モノ 中綿 リバーシブル 防寒 作業着 カーキ/黒/緑/紺/赤/ベージュ/ゴールド/ネイビー XXS-XL 全7色",
+      "display_name": "ロスコ ジャケット MA-1 メンズ レディース フライトジャケット",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qqgoo.dogkm98c.g00qqgoo.dogkn9a8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fspotcheck%2Frothco-jk-0163%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fspotcheck%2Fi%2F10002027%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qqgoo.dogkm98c.g00qqgoo.dogkn9a8/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fspotcheck%2Frothco-jk-0163%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "fashion",
+      "category_label": "ファッション小物",
+      "keyword": "",
+      "product_type": "フライトジャケット",
+      "keywords": [
+        "ロスコ",
+        "MA-1",
+        "フライトジャケット",
+        "メンズ",
+        "レディース",
+        "ミリタリー"
+      ],
+      "related_needs": [
+        "カーゴパンツ",
+        "チェックシャツ",
+        "パーカー",
+        "キャップ"
+      ],
+      "primary_score": 60.2,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 9.2,
+        "rating": 6.0,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 6.0,
+        "rank": 30
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 85.2,
+      "lp_path": "products/fashion/spotcheck-10002027/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/fashion/spotcheck-10002027/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/spotcheck/cabinet/2020/11/rothco-jk-0163-20_1.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/spotcheck/cabinet/2020/11/rothco-jk-0163-20_2.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/spotcheck/cabinet/2020/11/rothco-jk-0163-20_3.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "ロスコのMA-1ジャケットは自分に合う？サイズ感や特徴を解説",
+      "status": "published",
+      "created_at": "2026-12-18T10:04:39+09:00",
+      "updated_at": "2026-12-18T10:04:39+09:00",
+      "last_checked_at": "2026-12-18T10:04:39+09:00",
+      "fail_count": 0,
+      "voice": "暮らしの場面から入る描写調",
+      "auto_fixes": 1,
+      "related": [
+        "../../../products/fashion/auc-ecoloco-10003311/",
+        "../../../products/baby/netbaby-10035957/",
+        "../../../products/haircare/shizenshop-10000392/",
+        "../../../products/baby/netbaby-10053126/"
+      ],
+      "review_changes": 1
+    },
+    "tabemore:10001204": {
+      "item_code": "tabemore:10001204",
+      "slug": "tabemore-10001204",
+      "item_name": "お歳暮 冬ギフト ギフト 2026 お年賀 お菓子 こがね芋 10個 なると金時芋の和風 スイートポテト 中島大祥堂 和菓子 スイーツ 個包装 人気 贈り物 出産祝い プレゼント 手土産 お供え 詰め合わせ お礼 内祝い 法事 のし付き 日持ち お供え物 さつまいも 食べ物 御歳暮",
+      "display_name": "お歳暮 冬ギフト ギフト 2026 お年賀 お菓子 こがね芋 10個",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tdzto.dogkm960.g00tdzto.dogknb0b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftabemore%2Ft-11-026%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftabemore%2Fi%2F10001204%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tdzto.dogkm960.g00tdzto.dogknb0b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftabemore%2Ft-11-026%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "和風スイートポテト",
+      "keywords": [
+        "こがね芋",
+        "中島大祥堂",
+        "スイートポテト",
+        "なると金時",
+        "お歳暮",
+        "ギフト"
+      ],
+      "related_needs": [
+        "焼き菓子詰め合わせ",
+        "わらびもち",
+        "ゼリー",
+        "アイスデザート"
+      ],
+      "primary_score": 58.9,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 7.4,
+        "rating": 6.5,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 7.0,
+        "rank": 18
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 83.9,
+      "lp_path": "products/food/tabemore-10001204/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/tabemore-10001204/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/tabemore/cabinet/11718347/12523561/sss/imgrc0341143908_emb.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "中島大祥堂のこがね芋10個入：なると金時芋スイーツの特徴",
+      "status": "published",
+      "created_at": "2026-12-18T10:05:05+09:00",
+      "updated_at": "2026-12-18T10:05:05+09:00",
+      "last_checked_at": "2026-12-18T10:05:05+09:00",
+      "fail_count": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 2,
+      "related": [
+        "../../../products/food/rl-waffle-10000033/",
+        "../../../products/food/henri-charpentier-10001741/",
+        "../../../products/food/henri-charpentier-10001755/",
+        "../../../products/food/imobuta-10000242/"
+      ],
+      "review_changes": 2
+    },
+    "haloaboxart:10000657": {
+      "item_code": "haloaboxart:10000657",
+      "slug": "haloaboxart-10000657",
+      "item_name": "イノベーター innovator アルミスーツケース inv1811stp 36L Sサイズ　機内持ち込みサイズ アルミキャリーケース キャリーバッグ アルミボデー 北欧 トラベル 送料無料",
+      "display_name": "イノベーター innovator アルミスーツケース 36L Sサイズ",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qcf8o.dogkm631.g00qcf8o.dogknf15/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhaloaboxart%2Finv-1811%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhaloaboxart%2Fi%2F10000657%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qcf8o.dogkm631.g00qcf8o.dogknf15/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhaloaboxart%2Finv-1811%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "fashion",
+      "category_label": "ファッション小物",
+      "keyword": "",
+      "product_type": "アルミスーツケース",
+      "keywords": [
+        "イノベーター",
+        "innovator",
+        "スーツケース",
+        "アルミ",
+        "機内持ち込み",
+        "36L"
+      ],
+      "related_needs": [
+        "トラベルポーチ",
+        "パスポートケース",
+        "ネックピロー",
+        "スーツケースベルト"
+      ],
+      "primary_score": 61.7,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 9.7,
+        "rating": 10.0,
+        "price": 7,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 61
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 86.7,
+      "lp_path": "products/fashion/haloaboxart-10000657/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/fashion/haloaboxart-10000657/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/haloaboxart/cabinet/06425281/1811.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/haloaboxart/cabinet/06425281/image_2.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/haloaboxart/cabinet/06425281/1811_2.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "イノベーターのアルミ製スーツケース36Lの特徴と選び方",
+      "status": "published",
+      "created_at": "2026-12-18T10:05:25+09:00",
+      "updated_at": "2026-12-18T10:06:26+09:00",
+      "last_checked_at": "2026-12-18T10:05:25+09:00",
+      "fail_count": 0,
+      "voice": "要点先出しの簡潔調",
+      "auto_fixes": 1,
+      "related": [
+        "../../../products/fashion/euphoric-10000029/",
+        "../../../products/sports-outdoor/haloaboxart-10000751/",
+        "../../../products/other/tripleshop-10000181/",
+        "../../../products/fashion/fukukyugoods-10000017/"
+      ],
+      "review_changes": 1
+    },
+    "haloaboxart:10000751": {
+      "item_code": "haloaboxart:10000751",
+      "slug": "haloaboxart-10000751",
+      "item_name": "イノベーター innovator アルミスーツケース inv5811stp 70L Mサイズ 大容量 アルミキャリーケース キャリーバッグ アルミボデー 北欧 トラベル 送料無料",
+      "display_name": "イノベーター アルミスーツケース inv5811stp 70L Mサイズ",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qcf8o.dogkm631.g00qcf8o.dogknf15/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhaloaboxart%2Finv5811%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fhaloaboxart%2Fi%2F10000751%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qcf8o.dogkm631.g00qcf8o.dogknf15/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhaloaboxart%2Finv5811%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "sports-outdoor",
+      "category_label": "スポーツ・アウトドア",
+      "keyword": "",
+      "product_type": "アルミスーツケース",
+      "keywords": [
+        "イノベーター",
+        "innovator",
+        "スーツケース",
+        "アルミスーツケース",
+        "70L",
+        "キャリーケース"
+      ],
+      "related_needs": [
+        "トラベルポーチ",
+        "スーツケースベルト",
+        "パスポートケース",
+        "ネックピロー"
+      ],
+      "primary_score": 60.6,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 8.6,
+        "rating": 10.0,
+        "price": 7,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 56
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 8,
+        "lp_fit": 4
+      },
+      "final_score": 84.6,
+      "lp_path": "products/sports-outdoor/haloaboxart-10000751/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/sports-outdoor/haloaboxart-10000751/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/haloaboxart/cabinet/06425281/07359076/5811.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/haloaboxart/cabinet/06425281/07359076/inv5811_titan2.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/haloaboxart/cabinet/06425281/07359076/5811_2.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "イノベーター inv5811stp 70L Mサイズ アルミスーツケースの仕様",
+      "status": "published",
+      "created_at": "2026-12-18T10:05:59+09:00",
+      "updated_at": "2026-12-18T10:05:59+09:00",
+      "last_checked_at": "2026-12-18T10:05:59+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/fashion/haloaboxart-10000657/",
+        "../../../products/fashion/euphoric-10000029/",
+        "../../../products/other/tripleshop-10000181/",
+        "../../../products/fashion/fukukyugoods-10000017/"
+      ],
+      "review_changes": 3
+    },
+    "lovechrome:10000050": {
+      "item_code": "lovechrome:10000050",
+      "slug": "lovechrome-10000050",
+      "item_name": "【ラブクロム公式】 K24GP ツキ ゴールド ヘアコーム 名入れ オリジナル ギフト プレゼント 美容 くし 櫛 コーム 女性 日本製 軽量 コンパクト 誕生日 彼女 妻 ツヤ髪 高級くし ヘアケア ラッピング 静電気防止 持ち運び 正規品 ケース クリスマス ホリデー LOVECHROME",
+      "display_name": "K24GP ツキ ゴールド ヘアコーム",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00s4xmo.dogkm0d9.g00s4xmo.dogkn2fc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flovechrome%2F10000041%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flovechrome%2Fi%2F10000050%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00s4xmo.dogkm0d9.g00s4xmo.dogkn2fc/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Flovechrome%2F10000041%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "haircare",
+      "category_label": "ヘアケア",
+      "keyword": "",
+      "product_type": "ヘアコーム",
+      "keywords": [
+        "ラブクロム",
+        "K24GP",
+        "ツキ",
+        "ゴールド",
+        "ヘアコーム",
+        "名入れ"
+      ],
+      "related_needs": [
+        "ヘアブラシ",
+        "ヘアオイル",
+        "ヘアケアセット",
+        "トリートメント"
+      ],
+      "primary_score": 58.3,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 9.5,
+        "rating": 6.6,
+        "price": 10,
+        "images": 10,
+        "specificity": 7.2,
+        "trend_bonus": 6.0,
+        "rank": 21
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 84.3,
+      "lp_path": "products/haircare/lovechrome-10000050/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/haircare/lovechrome-10000050/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/lovechrome/cabinet/14107944/tsuki_gold_holiday/imgrc0118386921.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/lovechrome/cabinet/14107944/tsuki_gold_holiday/4.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "K24GP ツキ ゴールド ヘアコームの特徴とサイズ",
+      "status": "published",
+      "created_at": "2026-12-18T10:06:26+09:00",
+      "updated_at": "2026-12-18T10:06:26+09:00",
+      "last_checked_at": "2026-12-18T10:06:26+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/haircare/kerastase-varie-10000003/",
+        "../../../products/haircare/moroccanoil-10000064/",
+        "../../../products/haircare/mtgec-beauty-10002009/",
+        "../../../products/haircare/kerastase-varie-10000005/"
+      ],
+      "review_changes": 2
     }
   },
   "state": {
     "next_category": 4,
     "next_ranking_source": 0,
     "gemini_calls": {
-      "2026-12-11": 34,
       "2026-12-12": 32,
       "2026-12-13": 33,
       "2026-12-14": 30,
       "2026-12-15": 36,
       "2026-12-16": 33,
-      "2026-12-17": 31
+      "2026-12-17": 31,
+      "2026-12-18": 32
     }
   }
 }
