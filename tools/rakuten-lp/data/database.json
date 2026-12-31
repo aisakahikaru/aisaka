@@ -714,16 +714,16 @@
       "title": "はぐくみ太郎 こっそり鉄分｜使い方と原材料",
       "status": "published",
       "created_at": "2026-09-26T10:02:16+09:00",
-      "updated_at": "2026-12-05T10:06:29+09:00",
+      "updated_at": "2026-12-31T10:05:59+09:00",
       "last_checked_at": "2026-11-23T10:00:07+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/baby/natural-living-10017723/",
         "../../../products/food/kyowashokken-10000095/",
         "../../../products/baby/yamabikoya-10000344/",
-        "../../../products/baby/auc-risecreation-10005355/",
-        "../../../products/food/sunao-syokudou-10001311/"
+        "../../../products/baby/auc-risecreation-10005355/"
       ],
       "review_changes": 5,
       "missing_count": 0,
@@ -912,16 +912,16 @@
       "title": "スーツケースのサイズ選び｜容量・機内持ち込み条件を確認",
       "status": "published",
       "created_at": "2026-09-26T10:05:39+09:00",
-      "updated_at": "2026-12-29T10:05:35+09:00",
+      "updated_at": "2026-12-31T10:05:59+09:00",
       "last_checked_at": "2026-11-24T10:00:15+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 1,
       "related": [
         "../../../products/fashion/kroeus-10000456/",
+        "../../../products/fashion/galleria-10027216/",
         "../../../products/fashion/haloaboxart-10000657/",
-        "../../../products/other/tripleshop-10000181/",
-        "../../../products/fashion/excitech-10000320/"
+        "../../../products/other/tripleshop-10000181/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -1387,7 +1387,7 @@
       "title": "超軽量スーツケースのサイズ・容量比較｜拡張機能と機内持ち込み条件",
       "status": "published",
       "created_at": "2026-09-26T10:14:18+09:00",
-      "updated_at": "2026-12-29T10:05:35+09:00",
+      "updated_at": "2026-12-31T10:05:59+09:00",
       "last_checked_at": "2026-11-25T10:00:09+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -1396,7 +1396,7 @@
         "../../../products/fashion/euphoric-10000029/",
         "../../../products/fashion/kroeus-10000456/",
         "../../../products/fashion/fukukyugoods-10000017/",
-        "../../../products/fashion/libetee-10000012/"
+        "../../../products/fashion/galleria-10027216/"
       ],
       "review_changes": 2,
       "missing_count": 1,
@@ -5974,7 +5974,7 @@
       "title": "フェニックス アイラッシュサポートジェル｜クリア・ブラックの違いと使い方",
       "status": "published",
       "created_at": "2026-10-03T10:15:29+09:00",
-      "updated_at": "2026-12-22T10:06:28+09:00",
+      "updated_at": "2026-12-31T10:05:59+09:00",
       "last_checked_at": "2026-12-18T10:00:11+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -5983,7 +5983,7 @@
         "../../../products/beauty/brain-service-10000144/",
         "../../../products/beauty/brandshiseido-10000124/",
         "../../../products/beauty/fujifilm-h-10000333/",
-        "../../../products/beauty/beautyforest2018-10000703/"
+        "../../../products/beauty/beautypark2017-10000950/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -6966,8 +6966,8 @@
       "title": "澤井珈琲 金と銀のブレンド｜味わい・内容量・挽き方",
       "status": "published",
       "created_at": "2026-10-05T10:05:00+09:00",
-      "updated_at": "2026-12-09T10:06:51+09:00",
-      "last_checked_at": "2026-11-16T10:00:14+09:00",
+      "updated_at": "2026-12-31T10:00:03+09:00",
+      "last_checked_at": "2026-12-31T10:00:03+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 0,
@@ -6978,7 +6978,7 @@
         "../../../products/kitchen/keurig-10000080/"
       ],
       "review_changes": 3,
-      "missing_count": 0,
+      "missing_count": 1,
       "unavailable_count": 0
     },
     "lecdirect:10001752": {
@@ -7299,7 +7299,7 @@
       "title": "D-クリアファンデーション｜毛穴カバーと崩れにくさを確認",
       "status": "published",
       "created_at": "2026-10-05T10:12:54+09:00",
-      "updated_at": "2026-11-25T10:05:31+09:00",
+      "updated_at": "2026-12-31T10:05:59+09:00",
       "last_checked_at": "2026-11-18T10:00:10+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -7308,7 +7308,7 @@
         "../../../products/beauty/rakuten24-11254138/",
         "../../../products/beauty/larocheposay-10000039/",
         "../../../products/beauty/sk-ii-10003757/",
-        "../../../products/beauty/d-ray-10000007/"
+        "../../../products/beauty/kaigonagomi-10001640/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -9509,7 +9509,7 @@
       "title": "iPhoneガラスフィルムの対応機種・貼り方・サイズ",
       "status": "published",
       "created_at": "2026-10-08T10:12:59+09:00",
-      "updated_at": "2026-12-08T10:06:49+09:00",
+      "updated_at": "2026-12-31T10:05:58+09:00",
       "last_checked_at": "2026-12-02T10:00:07+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -9517,8 +9517,8 @@
       "related": [
         "../../../products/pc-smartphone/starfocus-10002278/",
         "../../../products/pc-smartphone/keitai-10814347/",
-        "../../../products/pc-smartphone/hitidear-10000115/",
-        "../../../products/pc-smartphone/anker-10001959/"
+        "../../../products/pc-smartphone/smartphonecase-10001722/",
+        "../../../products/pc-smartphone/hitidear-10000115/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -13444,7 +13444,7 @@
       "title": "New Tripスーツケース｜サイズ・ストッパー・仕様を確認",
       "status": "published",
       "created_at": "2026-10-14T10:07:51+09:00",
-      "updated_at": "2026-12-29T10:05:34+09:00",
+      "updated_at": "2026-12-31T10:05:58+09:00",
       "last_checked_at": "2026-12-27T10:00:07+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -13453,7 +13453,7 @@
         "../../../products/fashion/euphoric-10000029/",
         "../../../products/fashion/excitech-10000320/",
         "../../../products/fashion/kroeus-10000456/",
-        "../../../products/fashion/libetee-10000012/"
+        "../../../products/fashion/galleria-10027216/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -14712,7 +14712,7 @@
       "title": "ロイヤルカナン 犬用 消化器サポート 低脂肪 ドライ 3kg｜原材料・購入前の確認点",
       "status": "published",
       "created_at": "2026-10-16T10:06:38+09:00",
-      "updated_at": "2026-11-19T10:05:18+09:00",
+      "updated_at": "2026-12-31T10:05:58+09:00",
       "last_checked_at": "2026-11-19T10:00:13+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -14720,8 +14720,8 @@
       "related": [
         "../../../products/pet/petdr-x-10000169/",
         "../../../products/pet/petdr-x-10000652/",
-        "../../../products/pet/petdr-x-10000326/",
-        "../../../products/pet/wwpc-10006754/"
+        "../../../products/pet/petdr-x-10000001/",
+        "../../../products/pet/petdr-x-10000326/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -18011,16 +18011,16 @@
       "title": "フロントオープンスーツケースのサイズ・機能・保証条件",
       "status": "published",
       "created_at": "2026-10-20T10:18:07+09:00",
-      "updated_at": "2026-12-29T10:05:33+09:00",
+      "updated_at": "2026-12-31T10:05:58+09:00",
       "last_checked_at": "2026-11-29T10:00:14+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 2,
       "related": [
+        "../../../products/fashion/galleria-10027216/",
         "../../../products/fashion/euphoric-10000029/",
         "../../../products/fashion/fukukyugoods-10000017/",
-        "../../../products/fashion/excitech-10000320/",
-        "../../../products/fashion/kroeus-10000456/"
+        "../../../products/fashion/excitech-10000320/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -19464,16 +19464,16 @@
       "title": "布団セット 洗える 増量 抗菌 防臭 防カビの仕様と選び方",
       "status": "published",
       "created_at": "2026-11-02T10:02:09+09:00",
-      "updated_at": "2026-12-23T10:05:16+09:00",
+      "updated_at": "2026-12-31T10:05:58+09:00",
       "last_checked_at": "2026-12-05T10:00:05+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 1,
       "related": [
+        "../../../products/interior/t-interior-10000157/",
         "../../../products/interior/support-3shop-10000340/",
         "../../../products/interior/kaiminya-10000039/",
-        "../../../products/interior/aooka-10000990/",
-        "../../../products/interior/futon-colors-10000021/"
+        "../../../products/interior/aooka-10000990/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -21043,16 +21043,16 @@
       "title": "ベルタプレリズムの成分と特徴。サプリメントを検討する方へ",
       "status": "published",
       "created_at": "2026-11-05T10:03:11+09:00",
-      "updated_at": "2026-12-25T10:05:42+09:00",
+      "updated_at": "2026-12-31T10:05:58+09:00",
       "last_checked_at": "2026-12-09T10:00:12+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 4,
       "related": [
+        "../../../products/baby/girls-web-10000083/",
         "../../../products/health/luckyspread-10000001/",
         "../../../products/health/nippon-shinyaku-shop-10000215/",
-        "../../../products/health/salua-eyemaskstore-10000000/",
-        "../../../products/health/kyunan-10001653/"
+        "../../../products/health/salua-eyemaskstore-10000000/"
       ],
       "review_changes": 2,
       "missing_count": 1
@@ -26131,7 +26131,7 @@
       "title": "モバイルバッテリー 半固体電池 20800mAhの容量と特徴",
       "status": "published",
       "created_at": "2026-11-13T10:01:43+09:00",
-      "updated_at": "2026-12-25T10:00:12+09:00",
+      "updated_at": "2026-12-31T10:05:57+09:00",
       "last_checked_at": "2026-12-25T10:00:12+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -26140,7 +26140,7 @@
         "../../../products/pc-smartphone/enterb-10000082/",
         "../../../products/pc-smartphone/anker-10001959/",
         "../../../products/pc-smartphone/anker-10001908/",
-        "../../../products/pc-smartphone/anker-10001561/"
+        "../../../products/pc-smartphone/smartphonecase-10001722/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -26411,16 +26411,16 @@
       "title": "スワリス 3wayベビーチェアの特徴とサイズ、仕様の確認",
       "status": "published",
       "created_at": "2026-11-13T10:03:22+09:00",
-      "updated_at": "2026-12-26T10:00:03+09:00",
+      "updated_at": "2026-12-31T10:05:57+09:00",
       "last_checked_at": "2026-12-26T10:00:03+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/baby/natural-living-10017723/",
         "../../../products/baby/yamabikoya-10000344/",
         "../../../products/baby/kyowashokken-10000097/",
-        "../../../products/baby/fingeralert-10000012/",
-        "../../../products/baby/kuroma-shop-10000213/"
+        "../../../products/baby/fingeralert-10000012/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -26612,7 +26612,7 @@
       "title": "スーツケース 機内持ち込み キャリーケースの特徴と選び方",
       "status": "published",
       "created_at": "2026-11-13T10:04:53+09:00",
-      "updated_at": "2026-12-29T10:05:33+09:00",
+      "updated_at": "2026-12-31T10:05:57+09:00",
       "last_checked_at": "2026-12-26T10:00:08+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -26620,8 +26620,8 @@
       "related": [
         "../../../products/fashion/kroeus-10000456/",
         "../../../products/fashion/euphoric-10000029/",
-        "../../../products/fashion/haloaboxart-10000657/",
-        "../../../products/pc-smartphone/enterb-10000082/"
+        "../../../products/fashion/galleria-10027216/",
+        "../../../products/fashion/haloaboxart-10000657/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -27940,7 +27940,7 @@
       "title": "サイベックス メリオ カーボン 2026 最新モデルの特徴と違い",
       "status": "published",
       "created_at": "2026-11-15T10:04:10+09:00",
-      "updated_at": "2026-12-30T10:00:03+09:00",
+      "updated_at": "2026-12-31T10:05:57+09:00",
       "last_checked_at": "2026-12-30T10:00:03+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -27948,8 +27948,8 @@
       "related": [
         "../../../products/baby/yamabikoya-10000344/",
         "../../../products/baby/natural-living-10024085/",
-        "../../../products/baby/netbaby-10028658/",
-        "../../../products/baby/netbaby-10018748/"
+        "../../../products/baby/natural-living-10017723/",
+        "../../../products/baby/netbaby-10028658/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -28026,7 +28026,7 @@
       "item_name": "お歳暮 冬ギフト プレゼント【天然魚の西京漬＆粕漬ギフトセット13点入〜舞まい〜】送料無料 贈り物 高級感 天然魚 お祝 内祝 お返し【★配達日指定がない場合は最短発送★】",
       "display_name": "天然魚の西京漬＆粕漬ギフトセット13点入〜舞まい〜",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00r5q1o.dogkm4ff.g00r5q1o.dogkn63a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkado-select%2Fr202%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkado-select%2Fi%2F10000106%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r5q1o.dogkm4ff.g00r5q1o.dogkn63a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkado-select%2Fr202%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r5q1o.dogkm4ff.g00r5q1o.dogkn63a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkado-select%2Fr202%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkado-select%2Fi%2F10000106%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "food",
       "category_label": "食品・飲料",
       "keyword": "",
@@ -28073,8 +28073,8 @@
       "title": "天然魚の西京漬＆粕漬ギフトセットの内容と特徴",
       "status": "published",
       "created_at": "2026-11-16T10:01:39+09:00",
-      "updated_at": "2026-12-30T10:09:12+09:00",
-      "last_checked_at": "2026-11-16T10:01:39+09:00",
+      "updated_at": "2026-12-31T10:00:04+09:00",
+      "last_checked_at": "2026-12-31T10:00:04+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 1,
@@ -28084,7 +28084,9 @@
         "../../../products/food/tarunoaji-10000405/",
         "../../../products/food/e-cha-10002295/"
       ],
-      "review_changes": 2
+      "review_changes": 2,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "darkangel:10037257": {
       "item_code": "darkangel:10037257",
@@ -28092,7 +28094,7 @@
       "item_name": "50%OFF！【期間限定：1,990円〜2,290円！】 【年間ランキング5位】 ワンピース きれいめ レディース 選べる5タイプ マキシワンピース ロングワンピ 半袖 アメスリ 長袖 クルーネック キーネック 体型カバー 低身長 高身長 大人カジュアル シンプル 通勤 5分袖がページ内最安",
       "display_name": "ワンピース きれいめ レディース 選べる5タイプ マキシワンピース ロングワンピ",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00q8qjo.dogkm1fa.g00q8qjo.dogkna39/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdarkangel%2Fop2502-4732%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdarkangel%2Fi%2F10037257%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00q8qjo.dogkm1fa.g00q8qjo.dogkna39/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdarkangel%2Fop2502-4732%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00q8qjo.dogkm1fa.g00q8qjo.dogkna39/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdarkangel%2Fop2502-4732%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdarkangel%2Fi%2F10037257%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "fashion",
       "category_label": "ファッション小物",
       "keyword": "",
@@ -28138,8 +28140,8 @@
       "title": "マキシワンピースできれいめ体型カバーを叶える選び方",
       "status": "published",
       "created_at": "2026-11-16T10:02:00+09:00",
-      "updated_at": "2026-12-21T10:05:09+09:00",
-      "last_checked_at": "2026-11-16T10:02:00+09:00",
+      "updated_at": "2026-12-31T10:00:07+09:00",
+      "last_checked_at": "2026-12-31T10:00:07+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
@@ -28149,7 +28151,9 @@
         "../../../products/fashion/outletshoes-10017017/",
         "../../../products/fashion/adidas-10204230/"
       ],
-      "review_changes": 2
+      "review_changes": 2,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "petdr-x:10000338": {
       "item_code": "petdr-x:10000338",
@@ -28157,7 +28161,7 @@
       "item_name": "ロイヤルカナン 療法食 犬用 満腹感サポート 小型犬用S ドライ 3kg",
       "display_name": "ロイヤルカナン 療法食 犬用 満腹感サポート 小型犬用S ドライ 3kg",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00sudho.dogkm714.g00sudho.dogkn09e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpetdr-x%2F10000089-3%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpetdr-x%2Fi%2F10000338%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00sudho.dogkm714.g00sudho.dogkn09e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpetdr-x%2F10000089-3%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00sudho.dogkm714.g00sudho.dogkn09e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpetdr-x%2F10000089-3%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpetdr-x%2Fi%2F10000338%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "pet",
       "category_label": "ペット用品",
       "keyword": "",
@@ -28203,8 +28207,8 @@
       "title": "ロイヤルカナン療法食満腹感サポート小型犬用Sの特徴と内容",
       "status": "published",
       "created_at": "2026-11-16T10:02:20+09:00",
-      "updated_at": "2026-11-19T10:05:18+09:00",
-      "last_checked_at": "2026-11-16T10:02:20+09:00",
+      "updated_at": "2026-12-31T10:00:08+09:00",
+      "last_checked_at": "2026-12-31T10:00:08+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 10,
@@ -28214,7 +28218,9 @@
         "../../../products/pet/wwpc-10006754/",
         "../../../products/pet/wwpc-10064883/"
       ],
-      "review_changes": 3
+      "review_changes": 3,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "tansu:10056062": {
       "item_code": "tansu:10056062",
@@ -28222,7 +28228,7 @@
       "item_name": "【本日5%引クーポン】 累計8万台突破＆楽天1位 パレットベッド お掃除ロボ対応 天然木パイン シングルベッド セミダブルベッド ダブルベッド クイーンベッド シングル セミダブル ダブル クイーン キング ファミリーベッド すのこベッド すのこ ベッド フレーム",
       "display_name": "天然木パイン パレットベッド シングル セミダブル ダブル",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00ppglo.dogkm346.g00ppglo.dogkn969/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftansu%2F17620113%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftansu%2Fi%2F10056062%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00ppglo.dogkm346.g00ppglo.dogkn969/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftansu%2F17620113%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00ppglo.dogkm346.g00ppglo.dogkn969/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftansu%2F17620113%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftansu%2Fi%2F10056062%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "interior",
       "category_label": "収納・インテリア",
       "keyword": "",
@@ -28268,8 +28274,8 @@
       "title": "天然木パイン材パレットベッドの特徴と選び方",
       "status": "published",
       "created_at": "2026-11-16T10:02:40+09:00",
-      "updated_at": "2026-12-21T10:05:09+09:00",
-      "last_checked_at": "2026-11-16T10:02:40+09:00",
+      "updated_at": "2026-12-31T10:00:10+09:00",
+      "last_checked_at": "2026-12-31T10:00:10+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
@@ -28279,7 +28285,9 @@
         "../../../products/interior/eunicedress-10001862/",
         "../../../products/interior/ignis-10000376/"
       ],
-      "review_changes": 2
+      "review_changes": 2,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "carpetsingu-kaiteki:10114204": {
       "item_code": "carpetsingu-kaiteki:10114204",
@@ -28287,7 +28295,7 @@
       "item_name": "ラグ 洗える 撥水 カーペット ラグ 夏用 1畳 1.5畳 2畳 3畳 4畳 ラグマット おしゃれ 「 アイリス 」 90×185〜200×300cm シェニール ラグ ホットカーペット カバー 滑り止め付 無地 コンパクト オールシーズン 新生活 冬用",
       "display_name": "ラグ 洗える 撥水 カーペット ラグマット アイリス",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qjmbo.dogkm6a2.g00qjmbo.dogkn509/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcarpetsingu-kaiteki%2F4576319%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcarpetsingu-kaiteki%2Fi%2F10114204%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qjmbo.dogkm6a2.g00qjmbo.dogkn509/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcarpetsingu-kaiteki%2F4576319%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qjmbo.dogkm6a2.g00qjmbo.dogkn509/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcarpetsingu-kaiteki%2F4576319%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fcarpetsingu-kaiteki%2Fi%2F10114204%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "interior",
       "category_label": "収納・インテリア",
       "keyword": "",
@@ -28333,8 +28341,8 @@
       "title": "洗える撥水ラグマットの選び方。お部屋に合うサイズと特徴",
       "status": "published",
       "created_at": "2026-11-16T10:03:03+09:00",
-      "updated_at": "2026-12-27T10:05:55+09:00",
-      "last_checked_at": "2026-11-16T10:03:03+09:00",
+      "updated_at": "2026-12-31T10:00:12+09:00",
+      "last_checked_at": "2026-12-31T10:00:12+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 1,
@@ -28344,7 +28352,9 @@
         "../../../products/appliances/tansu-10044250/",
         "../../../products/interior/support-3shop-10000340/"
       ],
-      "review_changes": 1
+      "review_changes": 1,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "wwpc:10006754": {
       "item_code": "wwpc:10006754",
@@ -28352,7 +28362,7 @@
       "item_name": "ロイヤルカナン 猫用 消化器サポート 可溶性繊維 ドライ(2kg)【ロイヤルカナン療法食】",
       "display_name": "ロイヤルカナン 猫用 消化器サポート 可溶性繊維 ドライ(2kg)",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pt32o.dogkm953.g00pt32o.dogkne67/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwwpc%2F10006754%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwwpc%2Fi%2F10006754%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pt32o.dogkm953.g00pt32o.dogkne67/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwwpc%2F10006754%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pt32o.dogkm953.g00pt32o.dogkne67/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwwpc%2F10006754%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwwpc%2Fi%2F10006754%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "pet",
       "category_label": "ペット用品",
       "keyword": "",
@@ -28399,8 +28409,8 @@
       "title": "ロイヤルカナン 可溶性繊維 ドライ 猫用消化器サポートの仕様と特徴",
       "status": "published",
       "created_at": "2026-11-16T10:03:24+09:00",
-      "updated_at": "2026-11-19T10:05:18+09:00",
-      "last_checked_at": "2026-11-16T10:03:24+09:00",
+      "updated_at": "2026-12-31T10:00:14+09:00",
+      "last_checked_at": "2026-12-31T10:00:14+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 8,
@@ -28410,7 +28420,9 @@
         "../../../products/pet/wwpc-10064883/",
         "../../../products/pet/petdr-x-10000652/"
       ],
-      "review_changes": 1
+      "review_changes": 1,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "wwpc:10014371": {
       "item_code": "wwpc:10014371",
@@ -28475,8 +28487,8 @@
       "title": "アタック抗菌EX つめかえ用(1590g×6個)の特長と購入前の確認点",
       "status": "published",
       "created_at": "2026-11-16T10:04:10+09:00",
-      "updated_at": "2026-12-22T10:06:27+09:00",
-      "last_checked_at": "2026-11-16T10:04:10+09:00",
+      "updated_at": "2026-12-31T10:00:16+09:00",
+      "last_checked_at": "2026-12-31T10:00:16+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 1,
@@ -28486,7 +28498,8 @@
         "../../../products/living/rakuten24-11223013/",
         "../../../products/living/rakuten24-11163653/"
       ],
-      "review_changes": 1
+      "review_changes": 1,
+      "missing_count": 1
     },
     "darkangel:10034443": {
       "item_code": "darkangel:10034443",
@@ -28494,7 +28507,7 @@
       "item_name": "【24H限定：3,980円→1,998円！】【楽天一位】デニム風ニット パンツ ワイドパンツ レディース 裏起毛 秋冬 ストレッチ ズボン 美脚 ゆったり スウェット 通勤 きれいめ 大きいサイズ 体型カバー 選べる丈 ピンタック 元祖裏起毛[y_3999bag]",
       "display_name": "デニム風ニット パンツ ワイドパンツ",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00q8qjo.dogkm1fa.g00q8qjo.dogkna39/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdarkangel%2Fpa2010-2536%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdarkangel%2Fi%2F10034443%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
-      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00q8qjo.dogkm1fa.g00q8qjo.dogkna39/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdarkangel%2Fpa2010-2536%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00q8qjo.dogkm1fa.g00q8qjo.dogkna39/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdarkangel%2Fpa2010-2536%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdarkangel%2Fi%2F10034443%2F&rafcid=wsc_i_is_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "fashion",
       "category_label": "ファッション小物",
       "keyword": "",
@@ -28539,8 +28552,8 @@
       "title": "デニム風ニットワイドパンツの特徴と選び方ガイド",
       "status": "published",
       "created_at": "2026-11-16T10:04:30+09:00",
-      "updated_at": "2026-11-25T10:05:30+09:00",
-      "last_checked_at": "2026-11-16T10:04:30+09:00",
+      "updated_at": "2026-12-31T10:00:18+09:00",
+      "last_checked_at": "2026-12-31T10:00:18+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
@@ -28550,7 +28563,9 @@
         "../../../products/fashion/adidas-10204230/",
         "../../../products/fashion/adidas-10185022/"
       ],
-      "review_changes": 3
+      "review_changes": 3,
+      "missing_count": 0,
+      "unavailable_count": 0
     },
     "wwpc:10066081": {
       "item_code": "wwpc:10066081",
@@ -28615,16 +28630,16 @@
       "title": "ロイヤルカナン 犬用 消化器サポート 低脂肪 200g×12の仕様と特徴",
       "status": "published",
       "created_at": "2026-11-16T10:05:41+09:00",
-      "updated_at": "2026-12-04T10:06:01+09:00",
+      "updated_at": "2026-12-31T10:05:57+09:00",
       "last_checked_at": "2026-11-16T10:05:41+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 18,
       "related": [
         "../../../products/pet/petdr-x-10000169/",
+        "../../../products/pet/petdr-x-10000001/",
         "../../../products/pet/wwpc-10006754/",
-        "../../../products/pet/petdr-x-10000338/",
-        "../../../products/pet/dog-kan-10000208/"
+        "../../../products/pet/petdr-x-10000338/"
       ],
       "review_changes": 2
     },
@@ -29462,7 +29477,7 @@
       "title": "ニュートロ シュプレモ 小型犬用 成犬用 3kgの特徴と仕様",
       "status": "published",
       "created_at": "2026-11-19T10:02:24+09:00",
-      "updated_at": "2026-11-19T10:05:18+09:00",
+      "updated_at": "2026-12-31T10:05:57+09:00",
       "last_checked_at": "2026-11-19T10:02:24+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -29470,8 +29485,8 @@
       "related": [
         "../../../products/pet/petdr-x-10000169/",
         "../../../products/pet/petdr-x-10000652/",
-        "../../../products/kitchen/scope-10086833/",
-        "../../../products/kitchen/scope-10052259/"
+        "../../../products/pet/petdr-x-10000001/",
+        "../../../products/kitchen/scope-10086833/"
       ],
       "review_changes": 1
     },
@@ -29589,16 +29604,16 @@
       "title": "エルゴベビー オムニ クラシック 抱っこ紐の仕様と特徴を解説",
       "status": "published",
       "created_at": "2026-11-19T10:03:04+09:00",
-      "updated_at": "2026-12-12T10:04:45+09:00",
+      "updated_at": "2026-12-31T10:05:57+09:00",
       "last_checked_at": "2026-11-19T10:03:04+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/baby/yamabikoya-10000035/",
         "../../../products/baby/auc-risecreation-10005177/",
         "../../../products/baby/lovetree-mothersmile-10000049/",
-        "../../../products/baby/evercloset-10000015/",
-        "../../../products/baby/auc-risecreation-10005082/"
+        "../../../products/baby/evercloset-10000015/"
       ],
       "review_changes": 2
     },
@@ -29848,16 +29863,16 @@
       "title": "ロイヤルカナン 消化器サポート 低脂肪 3kgの特長と選び方",
       "status": "published",
       "created_at": "2026-11-19T10:04:46+09:00",
-      "updated_at": "2026-11-19T10:04:46+09:00",
+      "updated_at": "2026-12-31T10:05:57+09:00",
       "last_checked_at": "2026-11-19T10:04:46+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 10,
       "related": [
         "../../../products/pet/petdr-x-10000652/",
+        "../../../products/pet/petdr-x-10000001/",
         "../../../products/pet/wwpc-10006754/",
-        "../../../products/pet/petdr-x-10000326/",
-        "../../../products/pet/petdr-x-10000338/"
+        "../../../products/pet/petdr-x-10000326/"
       ],
       "review_changes": 1
     },
@@ -33402,7 +33417,7 @@
       "title": "サイベックス パラス G3の仕様と対象年齢を整理",
       "status": "published",
       "created_at": "2026-11-25T10:03:14+09:00",
-      "updated_at": "2026-12-29T10:05:32+09:00",
+      "updated_at": "2026-12-31T10:05:57+09:00",
       "last_checked_at": "2026-11-25T10:03:14+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -33411,7 +33426,7 @@
         "../../../products/interior/eunicedress-10001812/",
         "../../../products/interior/alamode-10021350/",
         "../../../products/baby/natural-living-10022354/",
-        "../../../products/baby/netbaby-10028658/"
+        "../../../products/baby/natural-living-10017723/"
       ],
       "review_changes": 1
     },
@@ -37287,7 +37302,7 @@
       "title": "ビヨンドジュニア ベビーチェア ハイチェアの仕様と特徴",
       "status": "published",
       "created_at": "2026-12-02T10:06:15+09:00",
-      "updated_at": "2026-12-12T10:04:44+09:00",
+      "updated_at": "2026-12-31T10:05:57+09:00",
       "last_checked_at": "2026-12-02T10:06:15+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -37296,7 +37311,7 @@
         "../../../products/baby/yamabikoya-10000344/",
         "../../../products/baby/kuroma-shop-10000213/",
         "../../../products/baby/justrich-10001489/",
-        "../../../products/kitchen/kurashi-zakka-10001500/"
+        "../../../products/baby/natural-living-10017723/"
       ],
       "review_changes": 2
     },
@@ -40052,16 +40067,16 @@
       "title": "2wayヒップシート ショルダーバッグの特徴と確認ポイント",
       "status": "published",
       "created_at": "2026-12-06T10:08:30+09:00",
-      "updated_at": "2026-12-12T10:04:44+09:00",
+      "updated_at": "2026-12-31T10:05:57+09:00",
       "last_checked_at": "2026-12-06T10:08:30+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 2,
       "related": [
         "../../../products/baby/natural-living-10027320/",
+        "../../../products/baby/yamabikoya-10000035/",
         "../../../products/baby/lovetree-mothersmile-10000049/",
-        "../../../products/baby/yamabikoya-10000344/",
-        "../../../products/baby/auc-risecreation-10005082/"
+        "../../../products/baby/yamabikoya-10000344/"
       ],
       "review_changes": 2
     },
@@ -43370,7 +43385,7 @@
       "title": "べべスワン BTベスト抱っこ紐の特徴と購入前の確認点",
       "status": "published",
       "created_at": "2026-12-12T10:02:57+09:00",
-      "updated_at": "2026-12-12T10:02:57+09:00",
+      "updated_at": "2026-12-31T10:05:56+09:00",
       "last_checked_at": "2026-12-12T10:02:57+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -43379,7 +43394,7 @@
         "../../../products/appliances/hitidear-10000173/",
         "../../../products/baby/auc-risecreation-10005177/",
         "../../../products/baby/natural-living-10027320/",
-        "../../../products/baby/aricobebe-10000007/"
+        "../../../products/baby/yamabikoya-10000035/"
       ],
       "review_changes": 2
     },
@@ -45736,7 +45751,7 @@
       "title": "PHILIPSタブレットT7315のスペックと特徴を整理",
       "status": "published",
       "created_at": "2026-12-16T10:04:22+09:00",
-      "updated_at": "2026-12-23T10:05:15+09:00",
+      "updated_at": "2026-12-31T10:05:56+09:00",
       "last_checked_at": "2026-12-16T10:04:22+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -45745,7 +45760,7 @@
         "../../../products/pc-smartphone/bmaxshop-10000003/",
         "../../../products/pc-smartphone/gracevally-10000003/",
         "../../../products/pc-smartphone/dasimon-10000055/",
-        "../../../products/pc-smartphone/bridge-store-10000004/"
+        "../../../products/pc-smartphone/smartphonecase-10001722/"
       ],
       "review_changes": 1
     },
@@ -45799,7 +45814,7 @@
       "title": "バルクスポーツ クレアチン モノハイドレート パウダーの仕様",
       "status": "published",
       "created_at": "2026-12-16T10:04:43+09:00",
-      "updated_at": "2026-12-16T10:04:43+09:00",
+      "updated_at": "2026-12-31T10:05:56+09:00",
       "last_checked_at": "2026-12-16T10:04:43+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -45807,8 +45822,8 @@
       "related": [
         "../../../products/health/beautyplus-10000055/",
         "../../../products/health/sp100-10000389/",
-        "../../../products/health/suntorywellness-10000018/",
-        "../../../products/health/shimin2-10000852/"
+        "../../../products/baby/girls-web-10000083/",
+        "../../../products/health/suntorywellness-10000018/"
       ],
       "review_changes": 1
     },
@@ -47279,16 +47294,16 @@
       "title": "イノベーターのアルミ製スーツケース36Lの特徴と選び方",
       "status": "published",
       "created_at": "2026-12-18T10:05:25+09:00",
-      "updated_at": "2026-12-29T10:05:31+09:00",
+      "updated_at": "2026-12-31T10:05:56+09:00",
       "last_checked_at": "2026-12-18T10:05:25+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 1,
       "related": [
+        "../../../products/fashion/galleria-10027216/",
         "../../../products/fashion/euphoric-10000029/",
         "../../../products/fashion/kroeus-10000456/",
-        "../../../products/sports-outdoor/haloaboxart-10000751/",
-        "../../../products/other/tripleshop-10000181/"
+        "../../../products/sports-outdoor/haloaboxart-10000751/"
       ],
       "review_changes": 1
     },
@@ -47345,7 +47360,7 @@
       "title": "イノベーター inv5811stp 70L Mサイズ アルミスーツケースの仕様",
       "status": "published",
       "created_at": "2026-12-18T10:05:59+09:00",
-      "updated_at": "2026-12-29T10:05:31+09:00",
+      "updated_at": "2026-12-31T10:05:56+09:00",
       "last_checked_at": "2026-12-18T10:05:59+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -47354,7 +47369,7 @@
         "../../../products/fashion/haloaboxart-10000657/",
         "../../../products/fashion/euphoric-10000029/",
         "../../../products/fashion/kroeus-10000456/",
-        "../../../products/other/tripleshop-10000181/"
+        "../../../products/fashion/galleria-10027216/"
       ],
       "review_changes": 3
     },
@@ -53764,16 +53779,16 @@
       "title": "国産うなぎ蒲焼き3種セット かわすいの特徴と選び方",
       "status": "published",
       "created_at": "2026-12-29T10:01:27+09:00",
-      "updated_at": "2026-12-30T10:09:10+09:00",
+      "updated_at": "2026-12-31T10:05:56+09:00",
       "last_checked_at": "2026-12-29T10:01:27+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 1,
       "related": [
         "../../../products/food/wakamaru-10002210/",
+        "../../../products/food/sircars-10000002/",
         "../../../products/food/kawasui-10000321/",
-        "../../../products/food/e-cha-10002295/",
-        "../../../products/food/yonekyu-10000040/"
+        "../../../products/food/e-cha-10002295/"
       ],
       "review_changes": 1
     },
@@ -53957,7 +53972,7 @@
       "title": "スーツケース キャリーバッグ 機内持ち込み 軽量の特徴と仕様",
       "status": "published",
       "created_at": "2026-12-29T10:02:38+09:00",
-      "updated_at": "2026-12-29T10:02:38+09:00",
+      "updated_at": "2026-12-31T10:05:56+09:00",
       "last_checked_at": "2026-12-29T10:02:38+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -53965,8 +53980,8 @@
       "related": [
         "../../../products/fashion/euphoric-10000029/",
         "../../../products/other/tripleshop-10000181/",
-        "../../../products/fashion/haloaboxart-10000657/",
-        "../../../products/fashion/excitech-10000320/"
+        "../../../products/fashion/galleria-10027216/",
+        "../../../products/fashion/haloaboxart-10000657/"
       ],
       "review_changes": 2
     },
@@ -55043,19 +55058,673 @@
         "../../../products/interior/apoloce-10000016/"
       ],
       "review_changes": 1
+    },
+    "girls-web:10000083": {
+      "item_code": "girls-web:10000083",
+      "slug": "girls-web-10000083",
+      "item_name": "ベルタ葉酸サプリ 安全臨床試験済み 妊婦 妊娠 妊活 サプリメント 無添加 鉄分 カルシウム ビタミンd ビタミンe  亜鉛 ミネラル 時期別  (1袋120粒/30日分) belta ベルタ",
+      "display_name": "ベルタ葉酸サプリ",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rphto.dogkmd60.g00rphto.dogkn6b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgirls-web%2Fbelta_folate_1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgirls-web%2Fi%2F10000083%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00rphto.dogkmd60.g00rphto.dogkn6b7/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgirls-web%2Fbelta_folate_1%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "baby",
+      "category_label": "育児・ベビー用品",
+      "keyword": "",
+      "product_type": "葉酸サプリ",
+      "keywords": [
+        "ベルタ葉酸サプリ",
+        "葉酸",
+        "妊活",
+        "妊娠",
+        "サプリメント",
+        "無添加"
+      ],
+      "related_needs": [
+        "マタニティウェア",
+        "妊娠線クリーム",
+        "授乳服",
+        "ベビー服"
+      ],
+      "primary_score": 65.4,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 14.5,
+        "rating": 5.9,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 55
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 90.4,
+      "lp_path": "products/baby/girls-web-10000083/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/baby/girls-web-10000083/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/girls-web/cabinet/folate/tmb_flt_ab_v5.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "ベルタ葉酸サプリの内容と特徴、飲む時期を整理",
+      "status": "published",
+      "created_at": "2026-12-31T10:01:33+09:00",
+      "updated_at": "2026-12-31T10:01:33+09:00",
+      "last_checked_at": "2026-12-31T10:01:33+09:00",
+      "fail_count": 0,
+      "voice": "要点先出しの簡潔調",
+      "auto_fixes": 6,
+      "related": [
+        "../../../products/baby/yamabikoya-10000344/",
+        "../../../products/baby/i-may-10000039/",
+        "../../../products/fashion/tu-hacci-10004733/",
+        "../../../products/baby/babycareshop-10000000/"
+      ],
+      "review_changes": 2
+    },
+    "sircars:10000002": {
+      "item_code": "sircars:10000002",
+      "slug": "sircars-10000002",
+      "item_name": "【12/30 12時まで当日発送】【ランキング1位受賞】お歳暮 誕生日 祝い 熟成赤身肉 三宿ローストビーフ（400g/600g/800g）200g×2〜4個《自家製ソース2種付》MISHUKU 高級 熨斗【ローストビーフ専門店｜THE ROAST BEEF】2~4人前",
+      "display_name": "三宿ローストビーフ（400g/600g/800g）",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00to09o.dogkmb06.g00to09o.dogkn9e9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsircars%2F10000002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsircars%2Fi%2F10000002%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00to09o.dogkmb06.g00to09o.dogkn9e9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsircars%2F10000002%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "ローストビーフ",
+      "keywords": [
+        "ローストビーフ",
+        "お取り寄せ",
+        "ギフト",
+        "赤身肉",
+        "三宿ローストビーフ"
+      ],
+      "related_needs": [
+        "マッシュポテト",
+        "ワイン",
+        "ステーキ肉",
+        "ハンバーグ"
+      ],
+      "primary_score": 63.7,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 9.4,
+        "rating": 9.3,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 83
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 90.7,
+      "lp_path": "products/food/sircars-10000002/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/sircars-10000002/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/sircars/cabinet/oseibo/imgrc0089441234.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/sircars/cabinet/oseibo/noshi.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "三宿ローストビーフの特徴と通販情報を整理",
+      "status": "published",
+      "created_at": "2026-12-31T10:02:05+09:00",
+      "updated_at": "2026-12-31T10:02:05+09:00",
+      "last_checked_at": "2026-12-31T10:02:05+09:00",
+      "fail_count": 0,
+      "voice": "要点先出しの簡潔調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/food/matsuyoshi-10002535/",
+        "../../../products/food/kawasui-10000130/",
+        "../../../products/food/wakamaru-10002210/",
+        "../../../products/food/e-cha-10002295/"
+      ],
+      "review_changes": 2
+    },
+    "beautypark2017:10000950": {
+      "item_code": "beautypark2017:10000950",
+      "slug": "beautypark2017-10000950",
+      "item_name": "【正規品/楽天1位】ラッシュアディクト 製品保証番号付 まつげ美容液 アイラッシュ コンディショニングセラム アドバンス 5ml Lashaddict まつ毛美容液 ラッシュアデクト 人気 長い おすすめ ランキング 製造番号 シリアルナンバー 楽天ベストコスメ2023 まつエク",
+      "display_name": "ラッシュアディクト アイラッシュ コンディショニングセラム アドバンス",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00sqjgo.dogkm2c1.g00sqjgo.dogknf4a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeautypark2017%2F0742832359252%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbeautypark2017%2Fi%2F10000950%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00sqjgo.dogkm2c1.g00sqjgo.dogknf4a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbeautypark2017%2F0742832359252%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "beauty",
+      "category_label": "美容・スキンケア",
+      "keyword": "",
+      "product_type": "まつげ美容液",
+      "keywords": [
+        "ラッシュアディクト",
+        "まつげ美容液",
+        "アイラッシュセラム",
+        "サロン専売品",
+        "正規品"
+      ],
+      "related_needs": [
+        "クレンジング",
+        "洗顔料",
+        "アイクリーム",
+        "マスカラ"
+      ],
+      "primary_score": 63.3,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 10.8,
+        "rating": 7.5,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 75
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 88.3,
+      "lp_path": "products/beauty/beautypark2017-10000950/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/beauty/beautypark2017-10000950/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/beautypark2017/cabinet/goods/lashaddict/lashaddict.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/beautypark2017/cabinet/goods/lashaddict/soaddicted_ninsyo.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/beautypark2017/cabinet/goods/lashaddict/hairaddict/lash_ad_03.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "ラッシュアディクトの成分と正規品を見分ける保証番号",
+      "status": "published",
+      "created_at": "2026-12-31T10:02:26+09:00",
+      "updated_at": "2026-12-31T10:02:26+09:00",
+      "last_checked_at": "2026-12-31T10:02:26+09:00",
+      "fail_count": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/beauty/attenir-10000250/",
+        "../../../products/beauty/fancl-shop-10009421/",
+        "../../../products/beauty/fancl-shop-10009046/",
+        "../../../products/beauty/attenir-10000252/"
+      ],
+      "review_changes": 3
+    },
+    "yamabikoya:10000035": {
+      "item_code": "yamabikoya:10000035",
+      "slug": "yamabikoya-10000035",
+      "item_name": "【10％オフクーポン配布中】【新色登場】【楽天1位】 (ケラッタ) ベビースリング 抱っこ紐 新生児 スリング 横抱き 首すわり前 成長に合わせて使える6WAY 抱っこひも u-sling【送料無料】",
+      "display_name": "(ケラッタ) ベビースリング 抱っこ紐 新生児",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00t7v5o.dogkmf3c.g00t7v5o.dogkna98/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamabikoya%2Fbabysling%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fyamabikoya%2Fi%2F10000035%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00t7v5o.dogkmf3c.g00t7v5o.dogkna98/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamabikoya%2Fbabysling%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "baby",
+      "category_label": "育児・ベビー用品",
+      "keyword": "",
+      "product_type": "ベビースリング",
+      "keywords": [
+        "ケラッタ",
+        "ベビースリング",
+        "新生児",
+        "横抱き",
+        "抱っこ紐"
+      ],
+      "related_needs": [
+        "ヒップシート",
+        "授乳ケープ",
+        "抱っこ紐用よだれカバー"
+      ],
+      "primary_score": 62.9,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 11.7,
+        "rating": 6.2,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 94
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 88.9,
+      "lp_path": "products/baby/yamabikoya-10000035/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/baby/yamabikoya-10000035/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/yamabikoya/cabinet/discount_top/13458442/13458444/babysling_tscp.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/yamabikoya/cabinet/07868012/14242389/2611_r_usling_sl_01.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "新生児の横抱きができるケラッタのベビースリング仕様解説",
+      "status": "published",
+      "created_at": "2026-12-31T10:02:50+09:00",
+      "updated_at": "2026-12-31T10:02:50+09:00",
+      "last_checked_at": "2026-12-31T10:02:50+09:00",
+      "fail_count": 0,
+      "voice": "落ち着いた解説調",
+      "auto_fixes": 6,
+      "related": [
+        "../../../products/baby/auc-risecreation-10005177/",
+        "../../../products/baby/natural-living-10027320/",
+        "../../../products/baby/lovetree-mothersmile-10000049/",
+        "../../../products/baby/luckybabygoods-10000606/"
+      ],
+      "review_changes": 2
+    },
+    "kaigonagomi:10001640": {
+      "item_code": "kaigonagomi:10001640",
+      "slug": "kaigonagomi-10001640",
+      "item_name": "【資生堂認定オンラインショップ】資生堂　マキアージュドラマティックパウダリー　EX　（レフィル） オークル10 やや明るめ NEW【定形外郵便専用送料無料】ケースは別売",
+      "display_name": "マキアージュ ドラマティックパウダリー EX レフィル オークル10",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rqr1o.dogkm5f9.g00rqr1o.dogkn452/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaigonagomi%2F4909978103699%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkaigonagomi%2Fi%2F10001640%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00rqr1o.dogkm5f9.g00rqr1o.dogkn452/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkaigonagomi%2F4909978103699%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "beauty",
+      "category_label": "美容・スキンケア",
+      "keyword": "",
+      "product_type": "パウダーファンデーション",
+      "keywords": [
+        "マキアージュ",
+        "パウダーファンデーション",
+        "ドラマティックパウダリー",
+        "毛穴カバー",
+        "レフィル"
+      ],
+      "related_needs": [
+        "化粧下地",
+        "ファンデーションケース",
+        "スポンジクリーナー"
+      ],
+      "primary_score": 61.7,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 7.9,
+        "rating": 8.8,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 5.0,
+        "rank": 74
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 87.7,
+      "lp_path": "products/beauty/kaigonagomi-10001640/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/beauty/kaigonagomi-10001640/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/kaigonagomi/cabinet/rakuten/imgrc0108150718.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/kaigonagomi/cabinet/03312293/syouhin2/imgrc0093227431.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/kaigonagomi/cabinet/03312293/syouhin2/imgrc0093227432.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "マキアージュ ドラマティックパウダリー EXの特徴と仕様",
+      "status": "published",
+      "created_at": "2026-12-31T10:03:51+09:00",
+      "updated_at": "2026-12-31T10:03:51+09:00",
+      "last_checked_at": "2026-12-31T10:03:51+09:00",
+      "fail_count": 0,
+      "voice": "暮らしの場面から入る描写調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/beauty/rakuten24-11254138/",
+        "../../../products/beauty/brandshiseido-10000016/",
+        "../../../products/beauty/larocheposay-10000039/",
+        "../../../products/beauty/and-a-me-10000023/"
+      ],
+      "review_changes": 2
+    },
+    "smartphonecase:10001722": {
+      "item_code": "smartphonecase:10001722",
+      "slug": "smartphonecase-10001722",
+      "item_name": "【歳末大感謝祭100円OFF】 【2枚目半額・3枚目99％OFF】 保護フィルム 覗き防止 ガラスフィルム iPhone17 iPhone17e iPhone iPhone16 iPhone16e iPhone18pro iPhoneduo iPhone18ProMax iPhone17Pro 15 SE 13 12 14 スマホ フィルム 除き見防止フィルム ブルーライトカット",
+      "display_name": "保護フィルム 覗き防止 ガラスフィルム",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tcjgo.dogkm2d9.g00tcjgo.dogkn43f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmartphonecase%2Fbb-film%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsmartphonecase%2Fi%2F10001722%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tcjgo.dogkm2d9.g00tcjgo.dogkn43f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsmartphonecase%2Fbb-film%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "pc-smartphone",
+      "category_label": "PC・スマホ周辺機器",
+      "keyword": "",
+      "product_type": "ガラスフィルム",
+      "keywords": [
+        "覗き見防止",
+        "ブルーライトカット",
+        "ガラスフィルム",
+        "iPhone保護フィルム",
+        "スマホケース"
+      ],
+      "related_needs": [
+        "iPhoneケース",
+        "スマホリング",
+        "充電ケーブル",
+        "モバイルバッテリー"
+      ],
+      "primary_score": 64.7,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 15,
+        "rating": 7.7,
+        "price": 7,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 2.0,
+        "rank": 106
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 90.7,
+      "lp_path": "products/pc-smartphone/smartphonecase-10001722/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/pc-smartphone/smartphonecase-10001722/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/smartphonecase/cabinet/bb-film_360_01.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "iPhone保護フィルム！覗き見防止とブルーライトカット",
+      "status": "published",
+      "created_at": "2026-12-31T10:04:11+09:00",
+      "updated_at": "2026-12-31T10:04:11+09:00",
+      "last_checked_at": "2026-12-31T10:04:11+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 2,
+      "related": [
+        "../../../products/pc-smartphone/starfocus-10002278/",
+        "../../../products/pc-smartphone/hitidear-10000115/",
+        "../../../products/pc-smartphone/anker-10001959/",
+        "../../../products/pc-smartphone/anker-10001561/"
+      ],
+      "review_changes": 1
+    },
+    "petdr-x:10000001": {
+      "item_code": "petdr-x:10000001",
+      "slug": "petdr-x-10000001",
+      "item_name": "ロイヤルカナン 療法食 犬用 消化器サポート 低脂肪 ドライ 8kg",
+      "display_name": "ロイヤルカナン 療法食 犬用 消化器サポート 低脂肪 ドライ 8kg",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00sudho.dogkm714.g00sudho.dogkn09e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpetdr-x%2F10000002%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpetdr-x%2Fi%2F10000001%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00sudho.dogkm714.g00sudho.dogkn09e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fpetdr-x%2F10000002%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "pet",
+      "category_label": "ペット用品",
+      "keyword": "",
+      "product_type": "犬用療法食",
+      "keywords": [
+        "ロイヤルカナン",
+        "消化器サポート",
+        "低脂肪",
+        "療法食",
+        "犬用",
+        "8kg"
+      ],
+      "related_needs": [
+        "犬用ウェットフード",
+        "低脂肪おやつ",
+        "サプリメント"
+      ],
+      "primary_score": 60.5,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 10.6,
+        "rating": 9.5,
+        "price": 7,
+        "images": 10,
+        "specificity": 8.4,
+        "trend_bonus": 5.0,
+        "rank": 49
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 86.5,
+      "lp_path": "products/pet/petdr-x-10000001/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/pet/petdr-x-10000001/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/petdr-x/cabinet/mem_item/imgrc0089106693.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/petdr-x/cabinet/mem_item/3182550716239-2.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/petdr-x/cabinet/mem_item/3182550716239-3.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "ロイヤルカナン 療法食 犬用 消化器サポート 低脂肪 ドライ 8kgの仕様",
+      "status": "published",
+      "created_at": "2026-12-31T10:04:33+09:00",
+      "updated_at": "2026-12-31T10:04:33+09:00",
+      "last_checked_at": "2026-12-31T10:04:33+09:00",
+      "fail_count": 0,
+      "voice": "落ち着いた解説調",
+      "auto_fixes": 9,
+      "related": [
+        "../../../products/pet/petdr-x-10000169/",
+        "../../../products/pet/petdr-x-10000652/",
+        "../../../products/pet/wwpc-10006754/",
+        "../../../products/pet/petdr-x-10000326/"
+      ],
+      "review_changes": 2
+    },
+    "galleria:10027216": {
+      "item_code": "galleria:10027216",
+      "slug": "galleria-10027216",
+      "item_name": "【最大43倍 三が日限定】 ノベルティ付 【当店限定色】【正規品2年保証】 イノベーター スーツケース フロントオープン Sサイズ 機内持ち込み innovator キャリーケース ストッパー付き ブランド 3泊 4泊 Extreme Journey 38L Cabin INV50/INV50G",
+      "display_name": "イノベーター スーツケース フロントオープン Sサイズ 機内持ち込み",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00pyapo.dogkmdd2.g00pyapo.dogkn77a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgalleria%2Finn00029%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fgalleria%2Fi%2F10027216%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00pyapo.dogkmdd2.g00pyapo.dogkn77a/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgalleria%2Finn00029%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "fashion",
+      "category_label": "ファッション小物",
+      "keyword": "",
+      "product_type": "スーツケース",
+      "keywords": [
+        "イノベーター",
+        "スーツケース",
+        "機内持ち込み",
+        "フロントオープン",
+        "38L",
+        "キャスターストッパー"
+      ],
+      "related_needs": [
+        "トラベルポーチ",
+        "パスポートケース",
+        "ネックピロー",
+        "スーツケースベルト"
+      ],
+      "primary_score": 62.2,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 10.2,
+        "rating": 10.0,
+        "price": 7,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 3.0,
+        "rank": 118
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 89.2,
+      "lp_path": "products/fashion/galleria-10027216/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/fashion/galleria-10027216/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/galleria/cabinet/202609_7/inn_limited_mb.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/galleria/cabinet/202609_7/inn00029_contrastt.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "イノベーターの機内持ち込みスーツケース：フロントオープンと38Lの仕様を確認",
+      "status": "published",
+      "created_at": "2026-12-31T10:04:58+09:00",
+      "updated_at": "2026-12-31T10:04:58+09:00",
+      "last_checked_at": "2026-12-31T10:04:58+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 2,
+      "related": [
+        "../../../products/fashion/haloaboxart-10000657/",
+        "../../../products/fashion/euphoric-10000029/",
+        "../../../products/fashion/kroeus-10000456/",
+        "../../../products/fashion/libetee-10000012/"
+      ],
+      "review_changes": 4
+    },
+    "t-interior:10000157": {
+      "item_code": "t-interior:10000157",
+      "slug": "t-interior-10000157",
+      "item_name": "[新春セール]20%OFFクーポン1/1 0時～ 布団カバー NERUS 正規品 セット ストライプ 綿100% 掛け布団カバー セット シングル セミダブル ダブル クイーン 枕カバー ボックスシーツ 綿100 ベッドシーツ シーツ 掛布団カバー 韓国 おしゃれ Luft ルフト コットン JST0001",
+      "display_name": "NERUS 布団カバーセット ストライプ 綿100% Luft ルフト",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00u9h5o.dogkm697.g00u9h5o.dogkn383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ft-interior%2Fjst0001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ft-interior%2Fi%2F10000157%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00u9h5o.dogkm697.g00u9h5o.dogkn383/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ft-interior%2Fjst0001%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "interior",
+      "category_label": "収納・インテリア",
+      "keyword": "",
+      "product_type": "布団カバーセット",
+      "keywords": [
+        "布団カバーセット",
+        "綿100%",
+        "ストライプ",
+        "NERUS",
+        "Luft",
+        "韓国風インテリア"
+      ],
+      "related_needs": [
+        "掛け布団",
+        "枕",
+        "マットレス",
+        "ラグ"
+      ],
+      "primary_score": 62.6,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 9.1,
+        "rating": 8.5,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 2.0,
+        "rank": 110
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 88.6,
+      "lp_path": "products/interior/t-interior-10000157/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/interior/t-interior-10000157/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/t-interior/cabinet/detail/jst0001_bp.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/t-interior/cabinet/detail/jst0001_1a.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/t-interior/cabinet/detail/jst0001_2a.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "NERUS布団カバーセット Luftの綿100%ストライプ寝具",
+      "status": "published",
+      "created_at": "2026-12-31T10:05:18+09:00",
+      "updated_at": "2026-12-31T10:05:18+09:00",
+      "last_checked_at": "2026-12-31T10:05:18+09:00",
+      "fail_count": 0,
+      "voice": "要点先出しの簡潔調",
+      "auto_fixes": 1,
+      "related": [
+        "../../../products/interior/rugly-10004030/",
+        "../../../products/interior/tansu-10049866/",
+        "../../../products/interior/apoloce-10000016/",
+        "../../../products/interior/dondon-10001821/"
+      ],
+      "review_changes": 2
+    },
+    "garage846:10000455": {
+      "item_code": "garage846:10000455",
+      "item_name": "【楽天1位】布団カバー 3点セット シングル ストライプ 布団カバー セット ボックスシーツ ベッドカバー 枕カバー 布団カバー ストライプ ゼミダブル ダブル 4点セット かわいい 高級感 優しい肌触り 北欧 おしゃれ 速乾 寝具カバーセット",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00u341o.dogkm518.g00u341o.dogkn487/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgarage846%2Fmyldd012%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "other",
+      "status": "excluded",
+      "reason": "LPに使える画像がない",
+      "primary_score": 62.4,
+      "created_at": "2026-12-31T10:05:18+09:00",
+      "updated_at": "2026-12-31T10:05:18+09:00"
+    },
+    "natural-living:10017723": {
+      "item_code": "natural-living:10017723",
+      "slug": "natural-living-10017723",
+      "item_name": "＼ポイント16倍／ サイベックス レモ 3in1 cybex LEMO レモチェア ハイチェア ベビーチェア 椅子 テーブル 付き 簡単 組立 調整可能 北欧 赤ちゃん 子供 離乳食 子供椅子 出産祝い ギフト 正規品 送料無料",
+      "display_name": "サイベックス レモ 3in1 レモチェア",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00qcnfo.dogkmb1c.g00qcnfo.dogkna68/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnatural-living%2Fu879673%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnatural-living%2Fi%2F10017723%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00qcnfo.dogkmb1c.g00qcnfo.dogkna68/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnatural-living%2Fu879673%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "baby",
+      "category_label": "育児・ベビー用品",
+      "keyword": "",
+      "product_type": "ハイチェア",
+      "keywords": [
+        "サイベックス",
+        "レモチェア",
+        "ハイチェア",
+        "ベビーチェア",
+        "離乳食"
+      ],
+      "related_needs": [
+        "離乳食食器",
+        "ベビー用エプロン",
+        "床用マット"
+      ],
+      "primary_score": 59.8,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 11.1,
+        "rating": 9.7,
+        "price": 4,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 70
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 86.8,
+      "lp_path": "products/baby/natural-living-10017723/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/baby/natural-living-10017723/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/natural-living/cabinet/spr/4/0/403617134909.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/natural-living/cabinet/4/0/3/403617134909_2.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/natural-living/cabinet/4/0/3/403617134909_3.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "サイベックス レモ 3in1 レモチェアの対象年齢とサイズ",
+      "status": "published",
+      "created_at": "2026-12-31T10:05:55+09:00",
+      "updated_at": "2026-12-31T10:05:55+09:00",
+      "last_checked_at": "2026-12-31T10:05:55+09:00",
+      "fail_count": 0,
+      "voice": "要点先出しの簡潔調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/baby/kyowashokken-10000097/",
+        "../../../products/baby/yamabikoya-10000344/",
+        "../../../products/food/apro916-10000035/",
+        "../../../products/food/kyowashokken-10000095/"
+      ],
+      "review_changes": 2
     }
   },
   "state": {
     "next_category": 4,
     "next_ranking_source": 0,
     "gemini_calls": {
-      "2026-12-24": 34,
       "2026-12-25": 36,
       "2026-12-26": 45,
       "2026-12-27": 30,
       "2026-12-28": 41,
       "2026-12-29": 32,
-      "2026-12-30": 44
+      "2026-12-30": 44,
+      "2026-12-31": 31
     }
   }
 }
