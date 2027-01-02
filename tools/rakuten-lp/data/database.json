@@ -317,16 +317,16 @@
       "title": "骨取りサバ切身1kg｜無塩・有塩と内容量の確認点",
       "status": "published",
       "created_at": "2026-09-25T00:34:41+09:00",
-      "updated_at": "2026-12-19T10:04:52+09:00",
+      "updated_at": "2027-01-02T10:04:19+09:00",
       "last_checked_at": "2026-12-12T10:00:14+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
       "related": [
         "../../../products/food/kouragumi-10000004/",
+        "../../../products/food/kanenakaya-jihee-10000270/",
         "../../../products/food/ringerhut-10000331/",
-        "../../../products/food/rebun-10007922/",
-        "../../../products/food/sanwa-junkei-10000571/"
+        "../../../products/food/rebun-10007922/"
       ],
       "review_changes": 5,
       "missing_count": 0,
@@ -1188,16 +1188,16 @@
       "title": "銀鮭切り身1kgは何切れ？有塩・骨とりを選ぶ前の確認点",
       "status": "published",
       "created_at": "2026-09-26T10:10:51+09:00",
-      "updated_at": "2026-12-19T10:04:52+09:00",
+      "updated_at": "2027-01-02T10:04:19+09:00",
       "last_checked_at": "2026-11-25T10:00:05+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
       "related": [
         "../../../products/food/kouragumi-10000004/",
+        "../../../products/food/kanenakaya-jihee-10000270/",
         "../../../products/food/ringerhut-10000331/",
-        "../../../products/food/rebun-10007922/",
-        "../../../products/food/sanwa-junkei-10000571/"
+        "../../../products/food/rebun-10007922/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -2122,27 +2122,27 @@
     "kanenakaya-jihee:10000270": {
       "item_code": "kanenakaya-jihee:10000270",
       "slug": "kanenakaya-jihee-10000270",
-      "item_name": "《国産無添加レビュー13,000件！》 無添加 国産 天然 無塩 鮭 切り身 30g×20切【国内加工】魚 骨取り 骨なし 北海道 秋鮭 冷凍 解凍せずにすぐ使える 2個購入400円 3個購入750円 4個購入1,200円OFF まとめ買いクーポン付 塩なし 魚切り身 骨抜き さけ【C配送：冷凍】",
-      "display_name": "国産天然無塩鮭切り身 30g×20切",
+      "item_name": "【原料高騰！1/1より4,499円へ値上げ】無添加 国産 天然 無塩 骨取り 鮭 切り身 30g×20切【国内加工】魚 骨なし 北海道 秋鮭 冷凍 解凍せずにすぐ使える 2個購入400円 3個購入750円 4個購入1,200円OFF まとめ買いクーポン付 塩なし 魚切り身 骨抜き さけ【C配送：冷凍】",
+      "display_name": "無添加 国産 天然 無塩 骨取り 鮭 切り身",
       "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00u00wo.dogkmf86.g00u00wo.dogknc11/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanenakaya-jihee%2Fkirimi-004%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkanenakaya-jihee%2Fi%2F10000270%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00u00wo.dogkmf86.g00u00wo.dogknc11/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkanenakaya-jihee%2Fkirimi-004%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
       "category": "food",
       "category_label": "食品・飲料",
       "keyword": "",
-      "product_type": "鮭の切り身",
+      "product_type": "鮭切り身",
       "keywords": [
-        "北海道産秋鮭",
-        "天然鮭",
-        "無塩鮭",
         "骨取り鮭",
-        "冷凍切り身",
-        "バラ凍結"
+        "無塩鮭",
+        "北海道産",
+        "秋鮭",
+        "冷凍",
+        "無添加"
       ],
       "related_needs": [
-        "魚料理に使う調味料",
-        "冷凍野菜",
-        "ごはん・米",
-        "魚焼き用の調理器具"
+        "骨取りサバ",
+        "冷凍 魚 切り身 詰め合わせ",
+        "無添加 惣菜",
+        "離乳食用 食材"
       ],
       "primary_score": 69.4,
       "score_detail": {
@@ -2153,37 +2153,35 @@
         "images": 10,
         "specificity": 10,
         "trend_bonus": 4.0,
-        "rank": 99
+        "rank": 96
       },
       "ai_scores": {
-        "problem_solving": 12,
-        "target_clarity": 8,
-        "lp_fit": 4
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
       },
-      "final_score": 93.4,
+      "final_score": 96.4,
       "lp_path": "products/food/kanenakaya-jihee-10000270/index.html",
       "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/kanenakaya-jihee-10000270/",
       "images": [
-        "https://thumbnail.image.rakuten.co.jp/@0_mall/kanenakaya-jihee/cabinet/09120873/imgrc0153024235.jpg?_ex=128x128"
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/kanenakaya-jihee/cabinet/14148635/imgrc0163702923.jpg?_ex=128x128"
       ],
       "image_count": 1,
-      "title": "北海道産天然秋鮭の骨取り冷凍切り身｜内容量と保存方法",
-      "status": "excluded",
-      "created_at": "2026-09-28T10:02:19+09:00",
-      "updated_at": "2026-10-09T10:00:03+09:00",
-      "last_checked_at": "2026-10-02T10:00:04+09:00",
+      "title": "無添加・骨取り鮭の切り身選び：北海道産秋鮭の特徴と仕様",
+      "status": "published",
+      "created_at": "2027-01-02T10:01:40+09:00",
+      "updated_at": "2027-01-02T10:01:40+09:00",
+      "last_checked_at": "2027-01-02T10:01:40+09:00",
       "fail_count": 0,
-      "voice": "生活者目線の語りかけ調",
-      "auto_fixes": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 2,
       "related": [
-        "../../../products/food/kouragumi-10000855/",
-        "../../../products/food/sanwa-junkei-10000536/",
-        "../../../products/food/matsuya-10000085/",
-        "../../../products/food/isa-10001664/"
+        "../../../products/food/ringerhut-10000331/",
+        "../../../products/food/apro916-10000035/",
+        "../../../products/food/kyowashokken-10000095/",
+        "../../../products/food/marutengroup-10000021/"
       ],
-      "review_changes": 4,
-      "missing_count": 2,
-      "reason": "取り下げ: 楽天市場で商品が見つからない（販売終了の可能性）"
+      "review_changes": 1
     },
     "apoloce:10000016": {
       "item_code": "apoloce:10000016",
@@ -2632,16 +2630,16 @@
       "title": "BAMBI WATER スタイルナイトブラ｜サイズ・素材・着用方法",
       "status": "published",
       "created_at": "2026-09-28T10:10:01+09:00",
-      "updated_at": "2026-12-04T10:00:09+09:00",
+      "updated_at": "2027-01-02T10:04:19+09:00",
       "last_checked_at": "2026-12-04T10:00:09+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
       "related": [
-        "../../../products/fashion/sockkobe-10011322/",
         "../../../products/fashion/gunze-10039151/",
         "../../../products/fashion/tu-hacci-10004895/",
-        "../../../products/fashion/tu-hacci-10004594/"
+        "../../../products/fashion/tu-hacci-10004594/",
+        "../../../products/fashion/tu-hacci-10004794/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -2897,16 +2895,16 @@
       "title": "綿コットンのハイウエストショーツ｜サイズ・仕様の確認ポイント",
       "status": "published",
       "created_at": "2026-09-29T10:03:35+09:00",
-      "updated_at": "2026-12-21T10:00:03+09:00",
+      "updated_at": "2027-01-02T10:04:19+09:00",
       "last_checked_at": "2026-12-21T10:00:03+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 2,
       "related": [
         "../../../products/fashion/tu-hacci-10004594/",
-        "../../../products/fashion/sockkobe-10011322/",
         "../../../products/fashion/gunze-10039151/",
-        "../../../products/fashion/tu-hacci-10005040/"
+        "../../../products/fashion/tu-hacci-10005040/",
+        "../../../products/fashion/tu-hacci-10005079/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -3433,8 +3431,8 @@
       "title": "アイリスのお茶500ml｜緑茶・焙じ茶・フレーバーの選び方",
       "status": "published",
       "created_at": "2026-09-30T10:02:15+09:00",
-      "updated_at": "2026-11-18T10:00:13+09:00",
-      "last_checked_at": "2026-11-18T10:00:13+09:00",
+      "updated_at": "2027-01-02T10:00:15+09:00",
+      "last_checked_at": "2027-01-02T10:00:15+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
@@ -3569,16 +3567,16 @@
       "title": "特大むきえび1kg｜解凍後800g・加工・解凍方法",
       "status": "published",
       "created_at": "2026-09-30T10:04:41+09:00",
-      "updated_at": "2026-12-19T10:04:52+09:00",
+      "updated_at": "2027-01-02T10:04:19+09:00",
       "last_checked_at": "2026-11-19T10:00:05+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 0,
       "related": [
         "../../../products/food/kouragumi-10000004/",
+        "../../../products/food/kanenakaya-jihee-10000270/",
         "../../../products/food/ringerhut-10000331/",
-        "../../../products/food/rebun-10007922/",
-        "../../../products/food/sanwa-junkei-10000571/"
+        "../../../products/food/rebun-10007922/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -6566,16 +6564,16 @@
       "title": "ゴーダ×サムソーのシュレッドチーズ800g｜原材料・保存方法",
       "status": "published",
       "created_at": "2026-10-04T10:10:22+09:00",
-      "updated_at": "2026-12-26T10:00:13+09:00",
+      "updated_at": "2027-01-02T10:04:19+09:00",
       "last_checked_at": "2026-12-26T10:00:13+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
       "related": [
         "../../../products/food/kouragumi-10000004/",
+        "../../../products/food/kanenakaya-jihee-10000270/",
         "../../../products/food/ringerhut-10000331/",
-        "../../../products/food/rebun-10007922/",
-        "../../../products/food/sanwa-junkei-10000571/"
+        "../../../products/food/rebun-10007922/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -7032,8 +7030,8 @@
       "title": "水99.9％ 手口ふき｜80枚×15個のサイズ・成分・注意点",
       "status": "published",
       "created_at": "2026-10-05T10:06:12+09:00",
-      "updated_at": "2026-12-10T10:06:35+09:00",
-      "last_checked_at": "2026-11-18T10:00:05+09:00",
+      "updated_at": "2027-01-02T10:00:08+09:00",
+      "last_checked_at": "2027-01-02T10:00:08+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
@@ -7101,8 +7099,8 @@
       "title": "い・ろ・は・す天然水ラベルレス560ml・48本｜硬度や保管方法",
       "status": "published",
       "created_at": "2026-10-05T10:07:20+09:00",
-      "updated_at": "2026-12-20T10:05:33+09:00",
-      "last_checked_at": "2026-11-18T10:00:06+09:00",
+      "updated_at": "2027-01-02T10:00:09+09:00",
+      "last_checked_at": "2027-01-02T10:00:09+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 1,
@@ -7234,8 +7232,8 @@
       "title": "AESTURA アトバリア 365 クリーム｜成分・容量と特徴",
       "status": "published",
       "created_at": "2026-10-05T10:10:45+09:00",
-      "updated_at": "2026-12-24T10:05:45+09:00",
-      "last_checked_at": "2026-11-18T10:00:09+09:00",
+      "updated_at": "2027-01-02T10:00:11+09:00",
+      "last_checked_at": "2027-01-02T10:00:11+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
@@ -7299,8 +7297,8 @@
       "title": "D-クリアファンデーション｜毛穴カバーと崩れにくさを確認",
       "status": "published",
       "created_at": "2026-10-05T10:12:54+09:00",
-      "updated_at": "2026-12-31T10:05:59+09:00",
-      "last_checked_at": "2026-11-18T10:00:10+09:00",
+      "updated_at": "2027-01-02T10:00:12+09:00",
+      "last_checked_at": "2027-01-02T10:00:12+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 2,
@@ -7363,9 +7361,9 @@
       ],
       "image_count": 1,
       "title": "カシュクールレース脇高ブラ｜サイズ・仕様と選び方",
-      "status": "published",
+      "status": "excluded",
       "created_at": "2026-10-05T10:14:04+09:00",
-      "updated_at": "2026-12-01T10:04:54+09:00",
+      "updated_at": "2027-01-02T10:00:15+09:00",
       "last_checked_at": "2026-11-18T10:00:12+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -7378,7 +7376,8 @@
       ],
       "review_changes": 3,
       "missing_count": 0,
-      "unavailable_count": 0
+      "unavailable_count": 0,
+      "reason": "取り下げ: 商品画像が表示できなくなった"
     },
     "babycresco:10000854": {
       "item_code": "babycresco:10000854",
@@ -7508,16 +7507,16 @@
       "title": "松屋 牛めしの具135g｜調理方法・保存期間と購入前の確認点",
       "status": "published",
       "created_at": "2026-10-06T10:02:31+09:00",
-      "updated_at": "2026-12-19T10:04:52+09:00",
+      "updated_at": "2027-01-02T10:04:19+09:00",
       "last_checked_at": "2026-11-21T10:00:04+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 4,
       "related": [
         "../../../products/food/kouragumi-10000004/",
+        "../../../products/food/kanenakaya-jihee-10000270/",
         "../../../products/food/ringerhut-10000331/",
-        "../../../products/food/rebun-10007922/",
-        "../../../products/food/sanwa-junkei-10000571/"
+        "../../../products/food/rebun-10007922/"
       ],
       "review_changes": 4,
       "missing_count": 1,
@@ -7641,7 +7640,7 @@
       "title": "ねぎとろ100g×2パック｜2人前分の内容量・解凍方法",
       "status": "published",
       "created_at": "2026-10-06T10:05:44+09:00",
-      "updated_at": "2026-12-07T10:04:58+09:00",
+      "updated_at": "2027-01-02T10:04:19+09:00",
       "last_checked_at": "2026-11-21T10:00:06+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -7650,7 +7649,7 @@
         "../../../products/food/maguronoyamashita-10000018/",
         "../../../products/food/sorekani-10000055/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/ringerhut-10000331/"
+        "../../../products/food/kanenakaya-jihee-10000270/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -7904,7 +7903,7 @@
       "title": "VAKUEN電動真空保存容器｜容量・ポンプ・使用条件",
       "status": "published",
       "created_at": "2026-10-06T10:10:29+09:00",
-      "updated_at": "2026-12-29T10:05:34+09:00",
+      "updated_at": "2027-01-02T10:04:19+09:00",
       "last_checked_at": "2026-11-22T10:00:15+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -7913,7 +7912,7 @@
         "../../../products/kitchen/yamayuu-10019814/",
         "../../../products/kitchen/kitchenavi-10000414/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/marukichi-kayano-10000017/"
+        "../../../products/food/kanenakaya-jihee-10000270/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -9774,7 +9773,7 @@
       "title": "国産純粋はちみつ1kg｜原産国・保存方法・結晶について",
       "status": "published",
       "created_at": "2026-10-09T10:04:53+09:00",
-      "updated_at": "2026-12-06T10:00:04+09:00",
+      "updated_at": "2027-01-02T10:04:19+09:00",
       "last_checked_at": "2026-12-06T10:00:04+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -9783,7 +9782,7 @@
         "../../../products/kitchen/kitchenavi-10000408/",
         "../../../products/kitchen/kitchenavi-10000414/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/marukichi-kayano-10000017/"
+        "../../../products/food/kanenakaya-jihee-10000270/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -9906,7 +9905,7 @@
       "title": "背ワタなし特大むきえび2kg前後｜内容量・解凍方法を確認",
       "status": "published",
       "created_at": "2026-10-09T10:07:36+09:00",
-      "updated_at": "2027-01-01T10:04:43+09:00",
+      "updated_at": "2027-01-02T10:04:19+09:00",
       "last_checked_at": "2026-12-06T10:00:06+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -9915,7 +9914,7 @@
         "../../../products/food/kouragumi-10000855/",
         "../../../products/food/apro916-10000035/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/gourmetcoffee-10004120/"
+        "../../../products/food/kanenakaya-jihee-10000270/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -10317,7 +10316,7 @@
       "title": "菊芋 桑茶100包｜原材料・飲み方・保存方法を確認",
       "status": "published",
       "created_at": "2026-10-10T10:02:34+09:00",
-      "updated_at": "2026-12-10T10:00:03+09:00",
+      "updated_at": "2027-01-02T10:04:18+09:00",
       "last_checked_at": "2026-12-10T10:00:03+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -10326,7 +10325,7 @@
         "../../../products/food/wakuwakuen-10000551/",
         "../../../products/food/hanwha-10001756/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/marukichi-kayano-10000017/"
+        "../../../products/food/kanenakaya-jihee-10000270/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -10461,16 +10460,16 @@
       "title": "広島県産冷凍かき1kg｜解凍後の量・使い方・保存方法",
       "status": "published",
       "created_at": "2026-10-10T10:06:05+09:00",
-      "updated_at": "2026-12-19T10:04:52+09:00",
+      "updated_at": "2027-01-02T10:04:18+09:00",
       "last_checked_at": "2026-12-10T10:00:05+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
       "related": [
         "../../../products/food/kouragumi-10000004/",
+        "../../../products/food/kanenakaya-jihee-10000270/",
         "../../../products/food/ringerhut-10000331/",
-        "../../../products/food/rebun-10007922/",
-        "../../../products/food/sanwa-junkei-10000571/"
+        "../../../products/food/rebun-10007922/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -11511,7 +11510,7 @@
       "title": "リンガーハット 長崎ちゃんぽん・皿うどん｜内容量・保存方法",
       "status": "published",
       "created_at": "2026-10-11T10:15:22+09:00",
-      "updated_at": "2026-12-19T10:04:52+09:00",
+      "updated_at": "2027-01-02T10:04:18+09:00",
       "last_checked_at": "2026-12-15T10:00:03+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -11519,8 +11518,8 @@
       "related": [
         "../../../products/food/ringerhut-10000331/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/rebun-10007922/",
-        "../../../products/food/sanwa-junkei-10000571/"
+        "../../../products/food/kanenakaya-jihee-10000270/",
+        "../../../products/food/rebun-10007922/"
       ],
       "review_changes": 4,
       "missing_count": 0,
@@ -13713,7 +13712,7 @@
       "title": "甲羅組おせち角鹿を検討｜3〜4人前・32品の内容と解凍方法",
       "status": "published",
       "created_at": "2026-10-14T10:13:21+09:00",
-      "updated_at": "2026-12-28T10:00:16+09:00",
+      "updated_at": "2027-01-02T10:04:18+09:00",
       "last_checked_at": "2026-12-28T10:00:16+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -13722,7 +13721,7 @@
         "../../../products/food/2-itamae-10000394/",
         "../../../products/food/2-itamae-10000942/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/marukichi-kayano-10000017/"
+        "../../../products/food/kanenakaya-jihee-10000270/"
       ],
       "review_changes": 2,
       "missing_count": 1,
@@ -13846,16 +13845,16 @@
       "title": "冷凍銀鮭切り身｜内容量・骨取り・有塩無塩を確認",
       "status": "published",
       "created_at": "2026-10-15T10:02:48+09:00",
-      "updated_at": "2027-01-01T10:00:07+09:00",
+      "updated_at": "2027-01-02T10:04:18+09:00",
       "last_checked_at": "2027-01-01T10:00:07+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/food/kanenakaya-jihee-10000270/",
         "../../../products/food/kouragumi-10000004/",
         "../../../products/food/ringerhut-10000331/",
-        "../../../products/food/rebun-10007922/",
-        "../../../products/food/sanwa-junkei-10000571/"
+        "../../../products/food/rebun-10007922/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -14317,8 +14316,8 @@
       "title": "ムーニーマン パンツM｜寝返り・はいはいMとたっちMの違い",
       "status": "published",
       "created_at": "2026-10-15T10:14:39+09:00",
-      "updated_at": "2026-12-10T10:06:34+09:00",
-      "last_checked_at": "2026-11-17T10:00:14+09:00",
+      "updated_at": "2027-01-02T10:00:03+09:00",
+      "last_checked_at": "2027-01-02T10:00:03+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 8,
@@ -14380,9 +14379,9 @@
       ],
       "image_count": 1,
       "title": "ビオルチア まつ毛美容液｜2WAY形状・配合成分",
-      "status": "published",
+      "status": "excluded",
       "created_at": "2026-10-15T10:16:11+09:00",
-      "updated_at": "2026-11-17T10:00:16+09:00",
+      "updated_at": "2027-01-02T10:00:05+09:00",
       "last_checked_at": "2026-11-17T10:00:16+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -14394,7 +14393,8 @@
         "../../../products/beauty/brain-service-10000144/"
       ],
       "review_changes": 3,
-      "missing_count": 1
+      "missing_count": 2,
+      "reason": "取り下げ: 楽天市場で商品が見つからない（販売終了の可能性）"
     },
     "naturavie:10000289": {
       "item_code": "naturavie:10000289",
@@ -14447,8 +14447,8 @@
       "title": "ママ&キッズ ベビーミルキーローション 380ml｜使い方と確認点",
       "status": "published",
       "created_at": "2026-10-15T10:18:06+09:00",
-      "updated_at": "2026-12-22T10:06:28+09:00",
-      "last_checked_at": "2026-11-18T10:00:03+09:00",
+      "updated_at": "2027-01-02T10:00:05+09:00",
+      "last_checked_at": "2027-01-02T10:00:05+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
@@ -15961,7 +15961,7 @@
       "title": "天然水500ml×24本ラベルレス｜内容量と購入前の確認点",
       "status": "published",
       "created_at": "2026-10-17T10:30:22+09:00",
-      "updated_at": "2026-12-24T10:05:44+09:00",
+      "updated_at": "2027-01-02T10:04:18+09:00",
       "last_checked_at": "2026-11-22T10:00:10+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -15970,7 +15970,7 @@
         "../../../products/living/auc-risecreation-10005320/",
         "../../../products/interior/e-kurashi-10006164/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/marukichi-kayano-10000017/"
+        "../../../products/food/kanenakaya-jihee-10000270/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -19862,16 +19862,16 @@
       "title": "NISHIZARC ふわとろ毛布の特徴と選べる2タイプ",
       "status": "published",
       "created_at": "2026-11-02T10:04:16+09:00",
-      "updated_at": "2026-12-05T10:00:14+09:00",
+      "updated_at": "2027-01-02T10:04:18+09:00",
       "last_checked_at": "2026-12-05T10:00:14+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 1,
       "related": [
+        "../../../products/interior/visionshop-10000551/",
         "../../../products/interior/ease-space-10009401/",
         "../../../products/interior/rack-kan-10029626/",
-        "../../../products/interior/aooka-10000433/",
-        "../../../products/interior/support-3shop-10000340/"
+        "../../../products/interior/aooka-10000433/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -20980,7 +20980,7 @@
       "title": "昼夜兼用ナイトブラの特徴と仕様を確認する",
       "status": "published",
       "created_at": "2026-11-05T10:02:48+09:00",
-      "updated_at": "2027-01-01T10:04:42+09:00",
+      "updated_at": "2027-01-02T10:04:18+09:00",
       "last_checked_at": "2026-12-09T10:00:11+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -20988,8 +20988,8 @@
       "related": [
         "../../../products/fashion/tu-hacci-10004733/",
         "../../../products/fashion/tu-hacci-10004413/",
-        "../../../products/fashion/radianne-10000736/",
-        "../../../products/beauty/tu-hacci-10000858/"
+        "../../../products/fashion/dengding-10270571/",
+        "../../../products/fashion/radianne-10000736/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -21241,7 +21241,7 @@
       "title": "Teaflex ティーフレックス グリーンティーの原材料と仕様",
       "status": "published",
       "created_at": "2026-11-05T10:04:12+09:00",
-      "updated_at": "2026-12-11T10:06:52+09:00",
+      "updated_at": "2027-01-02T10:04:18+09:00",
       "last_checked_at": "2026-12-09T10:00:19+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -21249,8 +21249,8 @@
       "related": [
         "../../../products/food/d-rink-hokkaido-10000139/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/marukichi-kayano-10000017/",
-        "../../../products/food/auc-garlic-10000608/"
+        "../../../products/food/kanenakaya-jihee-10000270/",
+        "../../../products/food/marukichi-kayano-10000017/"
       ],
       "review_changes": 3,
       "missing_count": 1
@@ -21373,7 +21373,7 @@
       "title": "リンガーハット長崎ちゃんぽん冷凍8食セットの仕様と内容量",
       "status": "published",
       "created_at": "2026-11-06T10:01:25+09:00",
-      "updated_at": "2026-12-19T10:04:51+09:00",
+      "updated_at": "2027-01-02T10:04:18+09:00",
       "last_checked_at": "2026-12-11T10:00:03+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -21382,7 +21382,7 @@
         "../../../products/food/marutengroup-10000021/",
         "../../../products/food/cerestbread-10000185/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/rebun-10007922/"
+        "../../../products/food/kanenakaya-jihee-10000270/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -21570,16 +21570,16 @@
       "title": "無添加の塩昆布『3袋セット塩昆布』の特徴と販売情報",
       "status": "published",
       "created_at": "2026-11-06T10:03:33+09:00",
-      "updated_at": "2026-12-29T10:05:33+09:00",
+      "updated_at": "2027-01-02T10:04:18+09:00",
       "last_checked_at": "2026-12-11T10:00:08+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 0,
       "related": [
         "../../../products/food/apro916-10000035/",
+        "../../../products/food/kanenakaya-jihee-10000270/",
         "../../../products/food/kawasui-10000130/",
-        "../../../products/food/kyunan-10020444/",
-        "../../../products/food/ringerhut-10000331/"
+        "../../../products/food/kyunan-10020444/"
       ],
       "review_changes": 1,
       "missing_count": 0,
@@ -23501,7 +23501,7 @@
       "title": "とろりんスープ昆布と海藻オートミールプラスの仕様と特徴",
       "status": "published",
       "created_at": "2026-11-09T10:01:41+09:00",
-      "updated_at": "2026-12-17T10:00:10+09:00",
+      "updated_at": "2027-01-02T10:04:18+09:00",
       "last_checked_at": "2026-12-17T10:00:10+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -23509,8 +23509,8 @@
       "related": [
         "../../../products/food/toyomarket-10000250/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/marukichi-kayano-10000017/",
-        "../../../products/food/auc-garlic-10000608/"
+        "../../../products/food/kanenakaya-jihee-10000270/",
+        "../../../products/food/marukichi-kayano-10000017/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -26199,16 +26199,16 @@
       "title": "むむむだし 鶏ガラスープの素 無添加の特徴と使い方",
       "status": "published",
       "created_at": "2026-11-13T10:02:02+09:00",
-      "updated_at": "2026-12-25T10:00:14+09:00",
+      "updated_at": "2027-01-02T10:04:17+09:00",
       "last_checked_at": "2026-12-25T10:00:14+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
       "related": [
         "../../../products/food/apro916-10000035/",
+        "../../../products/food/kanenakaya-jihee-10000270/",
         "../../../products/food/kyunan-10020444/",
-        "../../../products/food/yuwaeru-10004175/",
-        "../../../products/food/nuthyougo-10000672/"
+        "../../../products/food/yuwaeru-10004175/"
       ],
       "review_changes": 3,
       "missing_count": 0,
@@ -26748,16 +26748,16 @@
       "title": "広島県産のジャンボむき身牡蠣1kg 特徴と調理方法",
       "status": "published",
       "created_at": "2026-11-14T10:01:30+09:00",
-      "updated_at": "2026-12-27T10:00:10+09:00",
+      "updated_at": "2027-01-02T10:04:17+09:00",
       "last_checked_at": "2026-12-27T10:00:10+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 2,
       "related": [
         "../../../products/food/sorekani-10000055/",
+        "../../../products/food/kanenakaya-jihee-10000270/",
         "../../../products/food/ringerhut-10000331/",
-        "../../../products/food/rebun-10007922/",
-        "../../../products/food/sanwa-junkei-10000571/"
+        "../../../products/food/rebun-10007922/"
       ],
       "review_changes": 2,
       "missing_count": 0,
@@ -27806,16 +27806,16 @@
       "title": "低温製法米のパックご飯200g×40食の特徴と保存方法",
       "status": "published",
       "created_at": "2026-11-15T10:03:30+09:00",
-      "updated_at": "2026-12-29T10:00:15+09:00",
+      "updated_at": "2027-01-02T10:04:17+09:00",
       "last_checked_at": "2026-12-29T10:00:15+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 1,
       "related": [
+        "../../../products/food/nishikiya-kitchen-10000011/",
         "../../../products/food/sktadv-10001169/",
         "../../../products/food/soukaidrink-10007430/",
-        "../../../products/food/lifedrinkcompany-10000014/",
-        "../../../products/food/ringerhut-10000331/"
+        "../../../products/food/lifedrinkcompany-10000014/"
       ],
       "review_changes": 1,
       "missing_count": 1
@@ -30581,7 +30581,7 @@
       "title": "神戸牛 すき焼き肉 肩・肩みすじの特徴と選び方",
       "status": "published",
       "created_at": "2026-11-20T10:04:47+09:00",
-      "updated_at": "2026-12-24T10:05:43+09:00",
+      "updated_at": "2027-01-02T10:04:17+09:00",
       "last_checked_at": "2026-11-20T10:04:47+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -30589,8 +30589,8 @@
       "related": [
         "../../../products/food/auc-oniku-hirai-10000080/",
         "../../../products/food/1129saisonb-10000102/",
-        "../../../products/food/kouragumi-10001133/",
-        "../../../products/food/nikunohiguchi-10000159/"
+        "../../../products/food/senriya4129-10000019/",
+        "../../../products/food/kouragumi-10001133/"
       ],
       "review_changes": 2
     },
@@ -31350,7 +31350,7 @@
       "title": "松屋 牛めしの具 プレミアム仕様 120gの仕様と特徴",
       "status": "published",
       "created_at": "2026-11-22T10:01:41+09:00",
-      "updated_at": "2026-12-19T10:04:50+09:00",
+      "updated_at": "2027-01-02T10:04:17+09:00",
       "last_checked_at": "2026-11-22T10:01:41+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -31359,7 +31359,7 @@
         "../../../products/food/ringerhut-10000331/",
         "../../../products/food/marutengroup-10000021/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/rebun-10007922/"
+        "../../../products/food/kanenakaya-jihee-10000270/"
       ],
       "review_changes": 3
     },
@@ -31543,7 +31543,7 @@
       "title": "長崎県産のお刺身鮮度アじフライとは？特徴と調理手順",
       "status": "published",
       "created_at": "2026-11-22T10:02:40+09:00",
-      "updated_at": "2026-12-19T10:04:50+09:00",
+      "updated_at": "2027-01-02T10:04:17+09:00",
       "last_checked_at": "2026-11-22T10:02:40+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -31552,7 +31552,7 @@
         "../../../products/food/ringerhut-10000331/",
         "../../../products/food/sanwa-junkei-10000571/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/rebun-10007922/"
+        "../../../products/food/kanenakaya-jihee-10000270/"
       ],
       "review_changes": 1
     },
@@ -32119,7 +32119,7 @@
       "title": "最高級黒毛和牛A5等級クラシタローススライスの特徴と選び方",
       "status": "published",
       "created_at": "2026-11-23T10:02:17+09:00",
-      "updated_at": "2026-12-25T10:05:41+09:00",
+      "updated_at": "2027-01-02T10:04:17+09:00",
       "last_checked_at": "2026-11-23T10:02:17+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -32128,7 +32128,7 @@
         "../../../products/food/kouragumi-10001133/",
         "../../../products/food/katumeshitei-10000066/",
         "../../../products/food/auc-oniku-hirai-10000080/",
-        "../../../products/food/kitauroko-10000341/"
+        "../../../products/food/senriya4129-10000019/"
       ],
       "review_changes": 2
     },
@@ -33213,7 +33213,7 @@
       "title": "豚ひれ肉のローストポーク約360gの特徴と解凍方法",
       "status": "published",
       "created_at": "2026-11-25T10:01:38+09:00",
-      "updated_at": "2026-12-25T10:05:41+09:00",
+      "updated_at": "2027-01-02T10:04:17+09:00",
       "last_checked_at": "2026-11-25T10:01:38+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -33222,7 +33222,7 @@
         "../../../products/food/iwasakihonpo-10000006/",
         "../../../products/food/once-in-10000163/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/sanwa-junkei-10000538/"
+        "../../../products/food/kanenakaya-jihee-10000270/"
       ],
       "review_changes": 3
     },
@@ -33875,16 +33875,16 @@
       "title": "結わえるの寝かせ玄米4種ミックスの仕様と種類",
       "status": "published",
       "created_at": "2026-11-26T10:01:42+09:00",
-      "updated_at": "2026-12-18T10:06:27+09:00",
+      "updated_at": "2027-01-02T10:04:17+09:00",
       "last_checked_at": "2026-11-26T10:01:42+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/food/kanenakaya-jihee-10000270/",
         "../../../products/food/kyunan-10020444/",
         "../../../products/food/nuthyougo-10000672/",
-        "../../../products/food/saintlabo-10000032/",
-        "../../../products/food/sonoshokuan-10000264/"
+        "../../../products/food/nishikiya-kitchen-10000011/"
       ],
       "review_changes": 1
     },
@@ -35229,7 +35229,7 @@
       "title": "A5限定黒毛和牛のすき焼き肉！サーロインとリブロースの特徴",
       "status": "published",
       "created_at": "2026-11-29T10:02:03+09:00",
-      "updated_at": "2026-12-24T10:05:43+09:00",
+      "updated_at": "2027-01-02T10:04:17+09:00",
       "last_checked_at": "2026-11-29T10:02:03+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -35237,8 +35237,8 @@
       "related": [
         "../../../products/food/katumeshitei-10000066/",
         "../../../products/food/1129saisonb-10000102/",
-        "../../../products/food/kouragumi-10001133/",
-        "../../../products/food/auc-oniku-hirai-10000080/"
+        "../../../products/food/senriya4129-10000019/",
+        "../../../products/food/kouragumi-10001133/"
       ],
       "review_changes": 1
     },
@@ -35487,16 +35487,16 @@
       "title": "無添加ペプチド出汁粉末の特徴と使い方を解説",
       "status": "published",
       "created_at": "2026-11-29T10:03:21+09:00",
-      "updated_at": "2026-11-29T10:03:21+09:00",
+      "updated_at": "2027-01-02T10:04:17+09:00",
       "last_checked_at": "2026-11-29T10:03:21+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
       "auto_fixes": 1,
       "related": [
         "../../../products/food/kyowashokken-10000095/",
+        "../../../products/food/kanenakaya-jihee-10000270/",
         "../../../products/food/kyunan-10020444/",
-        "../../../products/food/yuwaeru-10004175/",
-        "../../../products/food/nuthyougo-10000672/"
+        "../../../products/food/yuwaeru-10004175/"
       ],
       "review_changes": 1
     },
@@ -36015,7 +36015,7 @@
       "title": "本ズワイガニむき身刺身生食用の特徴と選び方のポイント",
       "status": "published",
       "created_at": "2026-11-30T10:02:46+09:00",
-      "updated_at": "2026-12-25T10:05:41+09:00",
+      "updated_at": "2027-01-02T10:04:17+09:00",
       "last_checked_at": "2026-11-30T10:02:46+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -36023,8 +36023,8 @@
       "related": [
         "../../../products/food/kitauroko-10000341/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/ringerhut-10000331/",
-        "../../../products/food/rebun-10007922/"
+        "../../../products/food/kanenakaya-jihee-10000270/",
+        "../../../products/food/ringerhut-10000331/"
       ],
       "review_changes": 2
     },
@@ -36394,16 +36394,16 @@
       "title": "NEWシリコンマット 60×80 耐熱の仕様と特徴を整理",
       "status": "published",
       "created_at": "2026-12-01T10:01:20+09:00",
-      "updated_at": "2026-12-29T10:05:32+09:00",
+      "updated_at": "2027-01-02T10:04:17+09:00",
       "last_checked_at": "2026-12-01T10:01:20+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 0,
       "related": [
         "../../../products/kitchen/latuna-10000000/",
+        "../../../products/kitchen/dainichi-corp-10000058/",
         "../../../products/kitchen/yamayuu-10019814/",
-        "../../../products/kitchen/roomy-10015766/",
-        "../../../products/kitchen/scope-10005932/"
+        "../../../products/kitchen/roomy-10015766/"
       ],
       "review_changes": 2
     },
@@ -36791,16 +36791,16 @@
       "title": "神戸牛肩ロースすき焼き・しゃぶしゃぶ500gの特徴と仕様",
       "status": "published",
       "created_at": "2026-12-01T10:03:40+09:00",
-      "updated_at": "2026-12-24T10:05:43+09:00",
+      "updated_at": "2027-01-02T10:04:17+09:00",
       "last_checked_at": "2026-12-01T10:03:40+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 2,
       "related": [
+        "../../../products/food/senriya4129-10000019/",
         "../../../products/food/1129saisonb-10000102/",
         "../../../products/food/kouragumi-10001133/",
-        "../../../products/food/katumeshitei-10000066/",
-        "../../../products/food/kobebeef-10000005/"
+        "../../../products/food/katumeshitei-10000066/"
       ],
       "review_changes": 1
     },
@@ -37924,16 +37924,16 @@
       "title": "かわすい 国産きざみうなぎの蒲焼き仕様と特徴",
       "status": "published",
       "created_at": "2026-12-03T10:02:38+09:00",
-      "updated_at": "2026-12-19T10:04:50+09:00",
+      "updated_at": "2027-01-02T10:04:17+09:00",
       "last_checked_at": "2026-12-03T10:02:38+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 0,
       "related": [
         "../../../products/food/kouragumi-10000004/",
+        "../../../products/food/kanenakaya-jihee-10000270/",
         "../../../products/food/ringerhut-10000331/",
-        "../../../products/food/rebun-10007922/",
-        "../../../products/food/sanwa-junkei-10000571/"
+        "../../../products/food/rebun-10007922/"
       ],
       "review_changes": 1
     },
@@ -39675,16 +39675,16 @@
       "title": "北海道産天然秋鮭の骨取り切り身の特徴と選び方",
       "status": "published",
       "created_at": "2026-12-06T10:03:46+09:00",
-      "updated_at": "2026-12-06T10:03:46+09:00",
+      "updated_at": "2027-01-02T10:04:16+09:00",
       "last_checked_at": "2026-12-06T10:03:46+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 0,
       "related": [
+        "../../../products/food/kanenakaya-jihee-10000270/",
         "../../../products/food/kyunan-10020444/",
         "../../../products/food/nuthyougo-10000672/",
-        "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/ringerhut-10000331/"
+        "../../../products/food/kouragumi-10000004/"
       ],
       "review_changes": 1
     },
@@ -40456,7 +40456,7 @@
       "title": "ウァンの冷凍豚まん10個入：国産食材使用のこだわり",
       "status": "published",
       "created_at": "2026-12-07T10:03:38+09:00",
-      "updated_at": "2026-12-19T10:04:50+09:00",
+      "updated_at": "2027-01-02T10:04:16+09:00",
       "last_checked_at": "2026-12-07T10:03:38+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -40465,7 +40465,7 @@
         "../../../products/food/ringerhut-10000331/",
         "../../../products/food/cerestbread-10000185/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/rebun-10007922/"
+        "../../../products/food/kanenakaya-jihee-10000270/"
       ],
       "review_changes": 2
     },
@@ -40585,16 +40585,16 @@
       "title": "冷凍のねぎとろを自宅でストックして楽しむ方法",
       "status": "published",
       "created_at": "2026-12-07T10:04:29+09:00",
-      "updated_at": "2026-12-19T10:04:50+09:00",
+      "updated_at": "2027-01-02T10:04:16+09:00",
       "last_checked_at": "2026-12-07T10:04:29+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
       "auto_fixes": 1,
       "related": [
         "../../../products/food/kouragumi-10000004/",
+        "../../../products/food/kanenakaya-jihee-10000270/",
         "../../../products/food/ringerhut-10000331/",
-        "../../../products/food/rebun-10007922/",
-        "../../../products/food/sanwa-junkei-10000571/"
+        "../../../products/food/rebun-10007922/"
       ],
       "review_changes": 2
     },
@@ -40851,7 +40851,7 @@
       "title": "一龍堂 海老餃子 冷凍の大容量パックを解説",
       "status": "published",
       "created_at": "2026-12-08T10:04:00+09:00",
-      "updated_at": "2026-12-08T10:04:00+09:00",
+      "updated_at": "2027-01-02T10:04:16+09:00",
       "last_checked_at": "2026-12-08T10:04:00+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
@@ -40860,7 +40860,7 @@
         "../../../products/food/sanwa-junkei-10000571/",
         "../../../products/food/mitsuboshi-store-10000006/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/ringerhut-10000331/"
+        "../../../products/food/kanenakaya-jihee-10000270/"
       ],
       "review_changes": 1
     },
@@ -43644,16 +43644,16 @@
       "title": "千房 ミックス焼 10枚冷凍の仕様とレンジ調理の特徴",
       "status": "published",
       "created_at": "2026-12-12T10:04:22+09:00",
-      "updated_at": "2026-12-19T10:04:50+09:00",
+      "updated_at": "2027-01-02T10:04:16+09:00",
       "last_checked_at": "2026-12-12T10:04:22+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
       "auto_fixes": 1,
       "related": [
         "../../../products/food/kouragumi-10000004/",
+        "../../../products/food/kanenakaya-jihee-10000270/",
         "../../../products/food/ringerhut-10000331/",
-        "../../../products/food/rebun-10007922/",
-        "../../../products/food/sanwa-junkei-10000571/"
+        "../../../products/food/rebun-10007922/"
       ],
       "review_changes": 2
     },
@@ -43772,16 +43772,16 @@
       "title": "NIPLUX NECK RELAX 1Sの特徴と仕様を整理",
       "status": "published",
       "created_at": "2026-12-13T10:01:42+09:00",
-      "updated_at": "2026-12-25T10:05:41+09:00",
+      "updated_at": "2027-01-02T10:04:16+09:00",
       "last_checked_at": "2026-12-13T10:01:42+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 2,
       "related": [
         "../../../products/health/salua-eyemaskstore-10000000/",
+        "../../../products/health/nissoplus-10000178/",
         "../../../products/living/cicib-10002043/",
-        "../../../products/interior/e-kurashi-10006164/",
-        "../../../products/health/luckyspread-10000001/"
+        "../../../products/interior/e-kurashi-10006164/"
       ],
       "review_changes": 2
     },
@@ -43836,7 +43836,7 @@
       "title": "松阪牛グルメハンバーグの特徴と冷凍保存方法を解説",
       "status": "published",
       "created_at": "2026-12-13T10:02:01+09:00",
-      "updated_at": "2026-12-24T10:05:42+09:00",
+      "updated_at": "2027-01-02T10:04:16+09:00",
       "last_checked_at": "2026-12-13T10:02:01+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -43844,8 +43844,8 @@
       "related": [
         "../../../products/food/nikunohiguchi-10000159/",
         "../../../products/food/auc-oniku-hirai-10000080/",
-        "../../../products/food/kouragumi-10001133/",
-        "../../../products/food/1129saisonb-10000102/"
+        "../../../products/food/senriya4129-10000019/",
+        "../../../products/food/kouragumi-10001133/"
       ],
       "review_changes": 1
     },
@@ -44495,16 +44495,16 @@
       "title": "北海道知床・羅臼産鮭いくら醤油漬けの特徴と選び方",
       "status": "published",
       "created_at": "2026-12-14T10:02:51+09:00",
-      "updated_at": "2026-12-29T10:05:32+09:00",
+      "updated_at": "2027-01-02T10:04:16+09:00",
       "last_checked_at": "2026-12-14T10:02:51+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
       "auto_fixes": 0,
       "related": [
         "../../../products/food/morigen-10000635/",
+        "../../../products/food/kanenakaya-jihee-10000270/",
         "../../../products/food/maguronoyamashita-10000018/",
-        "../../../products/food/kawasui-10000130/",
-        "../../../products/food/kyunan-10020444/"
+        "../../../products/food/kawasui-10000130/"
       ],
       "review_changes": 1
     },
@@ -44625,7 +44625,7 @@
       "title": "飛騨牛かたロース肉700gすき焼き用の特徴と仕様",
       "status": "published",
       "created_at": "2026-12-14T10:04:00+09:00",
-      "updated_at": "2026-12-24T10:05:42+09:00",
+      "updated_at": "2027-01-02T10:04:16+09:00",
       "last_checked_at": "2026-12-14T10:04:00+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -44634,7 +44634,7 @@
         "../../../products/food/kouragumi-10001133/",
         "../../../products/food/1129saisonb-10000102/",
         "../../../products/food/auc-oniku-hirai-10000080/",
-        "../../../products/food/katumeshitei-10000066/"
+        "../../../products/food/senriya4129-10000019/"
       ],
       "review_changes": 2
     },
@@ -45944,7 +45944,7 @@
       "title": "三陸産気仙沼の冷凍めかぶ！時短解凍できる30食入りの特徴",
       "status": "published",
       "created_at": "2026-12-16T10:06:00+09:00",
-      "updated_at": "2026-12-19T10:04:49+09:00",
+      "updated_at": "2027-01-02T10:04:16+09:00",
       "last_checked_at": "2026-12-16T10:06:00+09:00",
       "fail_count": 0,
       "voice": "生活者目線の語りかけ調",
@@ -45952,8 +45952,8 @@
       "related": [
         "../../../products/food/ringerhut-10000331/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/rebun-10007922/",
-        "../../../products/food/sanwa-junkei-10000571/"
+        "../../../products/food/kanenakaya-jihee-10000270/",
+        "../../../products/food/rebun-10007922/"
       ],
       "review_changes": 1
     },
@@ -46843,7 +46843,7 @@
       "title": "クレイツ カールプロSRの仕様と選ぶポイント",
       "status": "published",
       "created_at": "2026-12-18T10:01:26+09:00",
-      "updated_at": "2026-12-25T10:05:40+09:00",
+      "updated_at": "2027-01-02T10:04:16+09:00",
       "last_checked_at": "2026-12-18T10:01:26+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -46852,7 +46852,7 @@
         "../../../products/haircare/createsstore-10000002/",
         "../../../products/haircare/angelique-10016960/",
         "../../../products/haircare/marble-inc-10000649/",
-        "../../../products/haircare/celetown-10000058/"
+        "../../../products/haircare/atomya-10003372/"
       ],
       "review_changes": 1
     },
@@ -49405,7 +49405,7 @@
       "title": "リンガーハットのちゃんぽん・皿うどんセットを自宅で楽しむ",
       "status": "published",
       "created_at": "2026-12-22T10:02:52+09:00",
-      "updated_at": "2026-12-22T10:02:52+09:00",
+      "updated_at": "2027-01-02T10:04:16+09:00",
       "last_checked_at": "2026-12-22T10:02:52+09:00",
       "fail_count": 0,
       "voice": "落ち着いた解説調",
@@ -49413,8 +49413,8 @@
       "related": [
         "../../../products/food/ringerhut-10000331/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/rebun-10007922/",
-        "../../../products/food/sanwa-junkei-10000571/"
+        "../../../products/food/kanenakaya-jihee-10000270/",
+        "../../../products/food/rebun-10007922/"
       ],
       "review_changes": 3
     },
@@ -49918,7 +49918,7 @@
       "title": "馬刺し上赤身1kgを自宅で楽しむ。特徴と部位を整理",
       "status": "published",
       "created_at": "2026-12-23T10:01:56+09:00",
-      "updated_at": "2026-12-30T10:09:10+09:00",
+      "updated_at": "2027-01-02T10:04:16+09:00",
       "last_checked_at": "2026-12-23T10:01:56+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -49927,7 +49927,7 @@
         "../../../products/food/wakamaru-10002210/",
         "../../../products/food/rebun-10007922/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/e-cha-10002295/"
+        "../../../products/food/kanenakaya-jihee-10000270/"
       ],
       "review_changes": 2
     },
@@ -50577,16 +50577,16 @@
       "title": "黒毛和牛A5サーロイン・リブローススライス1kgの特徴と判断材料",
       "status": "published",
       "created_at": "2026-12-24T10:02:00+09:00",
-      "updated_at": "2026-12-24T10:05:42+09:00",
+      "updated_at": "2027-01-02T10:04:16+09:00",
       "last_checked_at": "2026-12-24T10:02:00+09:00",
       "fail_count": 0,
       "voice": "比較検討を手伝う整理調",
       "auto_fixes": 1,
       "related": [
         "../../../products/food/1129saisonb-10000102/",
+        "../../../products/food/senriya4129-10000019/",
         "../../../products/food/kouragumi-10001133/",
-        "../../../products/food/auc-oniku-hirai-10000080/",
-        "../../../products/food/katumeshitei-10000059/"
+        "../../../products/food/auc-oniku-hirai-10000080/"
       ],
       "review_changes": 2
     },
@@ -51105,7 +51105,7 @@
       "title": "A5等級の黒毛和牛スライス500gの特徴と購入時の確認点",
       "status": "published",
       "created_at": "2026-12-24T10:05:42+09:00",
-      "updated_at": "2026-12-24T10:05:42+09:00",
+      "updated_at": "2027-01-02T10:04:16+09:00",
       "last_checked_at": "2026-12-24T10:05:42+09:00",
       "fail_count": 0,
       "voice": "暮らしの場面から入る描写調",
@@ -51114,7 +51114,7 @@
         "../../../products/food/1129saisonb-10000102/",
         "../../../products/food/katumeshitei-10000066/",
         "../../../products/food/auc-oniku-hirai-10000080/",
-        "../../../products/food/ringerhut-10000331/"
+        "../../../products/food/senriya4129-10000019/"
       ],
       "review_changes": 2
     },
@@ -55835,7 +55835,7 @@
       "title": "加藤珈琲のしゃちブレンド 2kg 粉の特徴と選び方",
       "status": "published",
       "created_at": "2027-01-01T10:01:51+09:00",
-      "updated_at": "2027-01-01T10:01:51+09:00",
+      "updated_at": "2027-01-02T10:04:15+09:00",
       "last_checked_at": "2027-01-01T10:01:51+09:00",
       "fail_count": 0,
       "voice": "要点先出しの簡潔調",
@@ -55844,7 +55844,7 @@
         "../../../products/food/good-luckbin-10000355/",
         "../../../products/food/dripcoffee-10000572/",
         "../../../products/food/kouragumi-10000004/",
-        "../../../products/food/marukichi-kayano-10000017/"
+        "../../../products/food/kanenakaya-jihee-10000270/"
       ],
       "review_changes": 2
     },
@@ -56365,19 +56365,608 @@
         "../../../products/food/lindt-chocolate-10002111/"
       ],
       "review_changes": 1
+    },
+    "dainichi-corp:10000058": {
+      "item_code": "dainichi-corp:10000058",
+      "slug": "dainichi-corp-10000058",
+      "item_name": "【サンサンスポンジ】 8個セット (4個セット×2組) 全9色 キッチンスポンジ 長持ち 洗いやすい モノトーン キッチン スポンジ 食器 台所 さんさんスポンジ まとめ買い 送料無料 大容量 食器用 食器洗いスポンジ",
+      "display_name": "サンサンスポンジ 8個セット 長持ち 洗いやすい モノトーン",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00r384o.dogkmefe.g00r384o.dogkn7bd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdainichi-corp%2F10000025%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdainichi-corp%2Fi%2F10000058%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00r384o.dogkmefe.g00r384o.dogkn7bd/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdainichi-corp%2F10000025%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "kitchen",
+      "category_label": "キッチン",
+      "keyword": "",
+      "product_type": "キッチンスポンジ",
+      "keywords": [
+        "サンサンスポンジ",
+        "キッチンスポンジ",
+        "長持ち",
+        "泡立ち",
+        "水切れ",
+        "モノトーン"
+      ],
+      "related_needs": [
+        "食器用洗剤",
+        "水切りかご",
+        "スポンジ置き",
+        "ゴム手袋"
+      ],
+      "primary_score": 67.0,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 12.0,
+        "rating": 10.0,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 7.0,
+        "rank": 15
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 93.0,
+      "lp_path": "products/kitchen/dainichi-corp-10000058/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/kitchen/dainichi-corp-10000058/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/dainichi-corp/cabinet/sunsevenhr/10221404/imgrc0100612108.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "サンサンスポンジ8個セットの仕様と特徴を整理",
+      "status": "published",
+      "created_at": "2027-01-02T10:01:22+09:00",
+      "updated_at": "2027-01-02T10:01:22+09:00",
+      "last_checked_at": "2027-01-02T10:01:22+09:00",
+      "fail_count": 0,
+      "voice": "比較検討を手伝う整理調",
+      "auto_fixes": 3,
+      "related": [
+        "../../../products/kitchen/rakuten24-11164781/",
+        "../../../products/kitchen/kurashi-zakka-10002336/",
+        "../../../products/kitchen/roomy-10015766/",
+        "../../../products/kitchen/scope-10005932/"
+      ],
+      "review_changes": 3
+    },
+    "nishikiya-kitchen:10000011": {
+      "item_code": "nishikiya-kitchen:10000011",
+      "slug": "nishikiya-kitchen-10000011",
+      "item_name": "【お試し】カレー食べ比べお試しセット(2食～6食) / ニシキヤキッチン にしきや レトルト 送料無料 常温 保存 レトルトカレー スープカレー 備蓄 防災 日持ち 甘口 中辛 辛口 ギフト 詰め合わせ",
+      "display_name": "ニシキヤキッチン カレー食べ比べお試しセット",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00uagxo.dogkm557.g00uagxo.dogkn56c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnishikiya-kitchen%2F10000010%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnishikiya-kitchen%2Fi%2F10000011%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00uagxo.dogkm557.g00uagxo.dogkn56c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnishikiya-kitchen%2F10000010%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "レトルトカレー",
+      "keywords": [
+        "ニシキヤキッチン",
+        "レトルトカレー",
+        "食べ比べセット",
+        "無添加",
+        "常温保存",
+        "ギフト"
+      ],
+      "related_needs": [
+        "パックご飯",
+        "スープ",
+        "レトルト食品詰め合わせ",
+        "保存水"
+      ],
+      "primary_score": 64.6,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 10.3,
+        "rating": 9.3,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 5.0,
+        "rank": 80
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 91.6,
+      "lp_path": "products/food/nishikiya-kitchen-10000011/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/nishikiya-kitchen-10000011/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/nishikiya-kitchen/cabinet/itempage/10000010curry/se_curry2608_01.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "ニシキヤキッチン カレー食べ比べお試しセットの仕様と特徴",
+      "status": "published",
+      "created_at": "2027-01-02T10:01:59+09:00",
+      "updated_at": "2027-01-02T10:01:59+09:00",
+      "last_checked_at": "2027-01-02T10:01:59+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 0,
+      "related": [
+        "../../../products/food/henri-charpentier-10001755/",
+        "../../../products/food/rl-waffle-10000033/",
+        "../../../products/food/rebun-10007922/",
+        "../../../products/food/henri-charpentier-10001741/"
+      ],
+      "review_changes": 2
+    },
+    "nissoplus:10000178": {
+      "item_code": "nissoplus:10000178",
+      "slug": "nissoplus-10000178",
+      "item_name": "【かまいたちチャンネルで紹介】【楽天総合1位★20%OFFクーポン】レビュー高評価！足 マッサージ器 EMS フットマッサージャー NIPLUX ニップラックス LEG FIT ふくらはぎ マッサージ機 フットマッサージ コンパクト 持ち運び 太もも 足裏 プレゼント 男性 女性 初売り 2027",
+      "display_name": "NIPLUX LEG FIT フットマッサージャー",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00tmc7o.dogkma79.g00tmc7o.dogkn0ee/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnissoplus%2Fnp-lf23%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fnissoplus%2Fi%2F10000178%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00tmc7o.dogkma79.g00tmc7o.dogkn0ee/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fnissoplus%2Fnp-lf23%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "health",
+      "category_label": "健康・リラックス",
+      "keyword": "",
+      "product_type": "EMS運動器",
+      "keywords": [
+        "NIPLUX",
+        "LEG FIT",
+        "ニップラックス",
+        "EMS",
+        "フットマッサージャー",
+        "足マッサージ器"
+      ],
+      "related_needs": [
+        "USB充電器",
+        "リラックスグッズ",
+        "ボディケア家電",
+        "マッサージクッション"
+      ],
+      "primary_score": 66.2,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 12.8,
+        "rating": 8.4,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 3.0,
+        "rank": 120
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 8,
+        "lp_fit": 4
+      },
+      "final_score": 90.2,
+      "lp_path": "products/health/nissoplus-10000178/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/health/nissoplus-10000178/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/nissoplus/cabinet/item/leg_fit3/lfm_s00.gif?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "NIPLUX LEG FIT フットマッサージャーの特徴と仕様",
+      "status": "published",
+      "created_at": "2027-01-02T10:02:18+09:00",
+      "updated_at": "2027-01-02T10:02:18+09:00",
+      "last_checked_at": "2027-01-02T10:02:18+09:00",
+      "fail_count": 0,
+      "voice": "暮らしの場面から入る描写調",
+      "auto_fixes": 2,
+      "related": [
+        "../../../products/health/salua-eyemaskstore-10000000/",
+        "../../../products/health/nissoplus-10000058/",
+        "../../../products/interior/e-kurashi-10006164/",
+        "../../../products/health/luckyspread-10000001/"
+      ],
+      "review_changes": 2
+    },
+    "5000cshop:10000196": {
+      "item_code": "5000cshop:10000196",
+      "item_name": "【12/31！クーポン利用で1,373円】裏起毛 ワイドパンツ レディース 秋冬用 裏ボア 暖かい 厚手 ダブルウエスト ピンタック ゆったり 体型カバー 脚長 美脚効果 ポケット付き パンツ イージーワイドパンツ ショート丈 低身長 高身長 ワンマ",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00u0xao.dogkm9cc.g00u0xao.dogkn97b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2F5000cshop%2Fjrk%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "other",
+      "status": "excluded",
+      "reason": "LPに使える画像がない",
+      "primary_score": 64.3,
+      "created_at": "2027-01-02T10:02:18+09:00",
+      "updated_at": "2027-01-02T10:02:18+09:00"
+    },
+    "wanko-no-haisha:10000001": {
+      "item_code": "wanko-no-haisha:10000001",
+      "slug": "wanko-no-haisha-10000001",
+      "item_name": "【ドクター裕次郎 公式】 犬 猫 歯科専門の動物病院の現場から誕生 [歯磨き・歯石とり・歯垢を徹底サポート]Dr.YUJIRO デンタルパウダー（朝用）　わんこの歯医者さん開発！約3ヶ月分　5000頭以上の犬の歯石除去（歯石取り）を行ってきた獣医師が開発。",
+      "display_name": "Dr.YUJIRO デンタルパウダー 朝用 犬 猫",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rvlpo.dogkm2a6.g00rvlpo.dogkn872/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwanko-no-haisha%2F10000001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwanko-no-haisha%2Fi%2F10000001%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00rvlpo.dogkm2a6.g00rvlpo.dogkn872/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwanko-no-haisha%2F10000001%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "pet",
+      "category_label": "ペット用品",
+      "keyword": "",
+      "product_type": "デンタルパウダー",
+      "keywords": [
+        "Dr.YUJIRO",
+        "デンタルパウダー",
+        "犬 歯磨き",
+        "猫 歯石",
+        "獣医師開発",
+        "ペット用デンタルケア"
+      ],
+      "related_needs": [
+        "ペット用歯ブラシ",
+        "デンタルガム",
+        "ペット用口臭ケアサプリ",
+        "お口拭きシート"
+      ],
+      "primary_score": 63.9,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 11.0,
+        "rating": 8.3,
+        "price": 10,
+        "images": 10,
+        "specificity": 9.6,
+        "trend_bonus": 4.0,
+        "rank": 67
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 89.9,
+      "lp_path": "products/pet/wanko-no-haisha-10000001/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/pet/wanko-no-haisha-10000001/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/wanko-no-haisha/cabinet/shohin02/imgrc0100361431.jpg?_ex=128x128"
+      ],
+      "image_count": 1,
+      "title": "Dr.YUJIRO デンタルパウダー朝用 犬猫の特長と使い方",
+      "status": "published",
+      "created_at": "2027-01-02T10:02:44+09:00",
+      "updated_at": "2027-01-02T10:02:44+09:00",
+      "last_checked_at": "2027-01-02T10:02:44+09:00",
+      "fail_count": 0,
+      "voice": "生活者目線の語りかけ調",
+      "auto_fixes": 9,
+      "related": [
+        "../../../products/living/d-fit-10007938/",
+        "../../../products/living/d-fit-10008883/",
+        "../../../products/health/d-fit-10006249/",
+        "../../../products/living/hanico-10000803/"
+      ],
+      "review_changes": 4
+    },
+    "dengding:10270571": {
+      "item_code": "dengding:10270571",
+      "slug": "dengding-10270571",
+      "item_name": "【7色組】セットでお得♪ショーツ 7色7枚セット ハイウエスト ショーツ レディース 下着 ストレスフリー シンプル マタニティ コットン 快適 無地 アンダーウェア スタンダード グリーン ライトグリーン グレー ベージュ ブラック ピンク ブルー",
+      "display_name": "セットでお得 ショーツ 7色7枚セット ハイウエスト",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00s57eo.dogkm3dd.g00s57eo.dogkn134/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdengding%2Fs175%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fdengding%2Fi%2F10270571%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00s57eo.dogkm3dd.g00s57eo.dogkn134/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdengding%2Fs175%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "fashion",
+      "category_label": "ファッション小物",
+      "keyword": "",
+      "product_type": "ショーツセット",
+      "keywords": [
+        "ショーツ セット",
+        "綿混 ショーツ",
+        "ハイウエスト ショーツ",
+        "マタニティ 下着",
+        "レディース インナー"
+      ],
+      "related_needs": [
+        "ブラジャー ショーツセット",
+        "キャミソール",
+        "インナーウェア",
+        "ソックス"
+      ],
+      "primary_score": 63.8,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 11.4,
+        "rating": 8.4,
+        "price": 10,
+        "images": 10,
+        "specificity": 9.0,
+        "trend_bonus": 4.0,
+        "rank": 55
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 8,
+        "lp_fit": 4
+      },
+      "final_score": 87.8,
+      "lp_path": "products/fashion/dengding-10270571/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/fashion/dengding-10270571/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/dengding/cabinet/shin20/s175_1.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/dengding/cabinet/shin20/s175_5.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "セットでお得なハイウエストショーツ7色7枚セットの特徴",
+      "status": "published",
+      "created_at": "2027-01-02T10:03:02+09:00",
+      "updated_at": "2027-01-02T10:03:02+09:00",
+      "last_checked_at": "2027-01-02T10:03:02+09:00",
+      "fail_count": 0,
+      "voice": "暮らしの場面から入る描写調",
+      "auto_fixes": 2,
+      "related": [
+        "../../../products/fashion/tu-hacci-10004594/",
+        "../../../products/fashion/renfrojapan-10000086/",
+        "../../../products/fashion/tu-hacci-10004733/",
+        "../../../products/fashion/gunze-10039151/"
+      ],
+      "review_changes": 1
+    },
+    "atomya:10003372": {
+      "item_code": "atomya:10003372",
+      "slug": "atomya-10003372",
+      "item_name": "Nobby（ノビー）アレンジアイロン NBS501【ヘアアイロン ヘアーアイロン コテ ストレート アレンジ 縮毛矯正 サロンスタイル アレンジ特化型 ショート ショートヘアー プロ プロ用 プロ仕様 ノビーヘアアイロン 業務用 サロン専売】",
+      "display_name": "Nobby アレンジアイロン NBS501",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00rc6jo.dogkm2ce.g00rc6jo.dogkn609/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fatomya%2Fnb-nbs500%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fatomya%2Fi%2F10003372%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00rc6jo.dogkm2ce.g00rc6jo.dogkn609/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fatomya%2Fnb-nbs500%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "haircare",
+      "category_label": "ヘアケア",
+      "keyword": "",
+      "product_type": "ヘアアイロン",
+      "keywords": [
+        "Nobby",
+        "ノビー",
+        "ヘアアイロン",
+        "NBS501",
+        "ストレートアイロン",
+        "アレンジアイロン"
+      ],
+      "related_needs": [
+        "ヘアスタイリング剤",
+        "耐熱ヘアアイロンケース",
+        "ヘアケアトリートメント"
+      ],
+      "primary_score": 59.0,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 7.3,
+        "rating": 6.7,
+        "price": 10,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 6.0,
+        "rank": 16
+      },
+      "ai_scores": {
+        "problem_solving": 13,
+        "target_clarity": 9,
+        "lp_fit": 5
+      },
+      "final_score": 86.0,
+      "lp_path": "products/haircare/atomya-10003372/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/haircare/atomya-10003372/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/atomya/cabinet/bte02/nb-nbs500_m102.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/atomya/cabinet/bte02/nb-nbs500_m02.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/atomya/cabinet/bte02/nb-nbs500_m03.jpg?_ex=128x128"
+      ],
+      "image_count": 3,
+      "title": "Nobby アレンジアイロン NBS501の特徴と仕様を解説",
+      "status": "published",
+      "created_at": "2027-01-02T10:03:21+09:00",
+      "updated_at": "2027-01-02T10:03:21+09:00",
+      "last_checked_at": "2027-01-02T10:03:21+09:00",
+      "fail_count": 0,
+      "voice": "落ち着いた解説調",
+      "auto_fixes": 1,
+      "related": [
+        "../../../products/haircare/marble-inc-10000649/",
+        "../../../products/haircare/mtgec-beauty-10002127/",
+        "../../../products/haircare/chouchou-store-10001143/",
+        "../../../products/haircare/angelique-10016960/"
+      ],
+      "review_changes": 1
+    },
+    "visionshop:10000551": {
+      "item_code": "visionshop:10000551",
+      "slug": "visionshop-10000551",
+      "item_name": "【年末大感謝祭★毎日4時間限定！最大90％OFF＆いつでも80％OFF】【即納】高品質 ふわとろ毛布 ひざ掛け ブランケット もこもこ 暖かい 厚手 洗える ハーフ/シングル/セミダブル/ダブル 秋冬 寒さ対策 ギフト おしゃれ",
+      "display_name": "高品質 ふわとろ毛布 ひざ掛け ブランケット もこもこ 暖かい 厚手",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00u6uco.dogkm132.g00u6uco.dogkn3c2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvisionshop%2Fhhg-mf001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fvisionshop%2Fi%2F10000551%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00u6uco.dogkm132.g00u6uco.dogkn3c2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvisionshop%2Fhhg-mf001%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "interior",
+      "category_label": "収納・インテリア",
+      "keyword": "",
+      "product_type": "ブランケット",
+      "keywords": [
+        "ふわとろ毛布",
+        "ブランケット",
+        "ひざ掛け",
+        "厚手 毛布",
+        "洗える毛布"
+      ],
+      "related_needs": [
+        "電気毛布",
+        "布団カバー",
+        "枕カバー",
+        "毛布収納袋"
+      ],
+      "primary_score": 60.3,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 12.2,
+        "rating": 8.3,
+        "price": 10,
+        "images": 10,
+        "specificity": 4.8,
+        "trend_bonus": 4.0,
+        "rank": 75
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 8,
+        "lp_fit": 4
+      },
+      "final_score": 84.3,
+      "lp_path": "products/interior/visionshop-10000551/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/interior/visionshop-10000551/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/visionshop/cabinet/11151093/hhg-mf001-1124-2.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/visionshop/cabinet/mf04/hhg-mf001_1.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "ふわとろ毛布のサイズ展開と特徴を解説",
+      "status": "published",
+      "created_at": "2027-01-02T10:03:38+09:00",
+      "updated_at": "2027-01-02T10:03:38+09:00",
+      "last_checked_at": "2027-01-02T10:03:38+09:00",
+      "fail_count": 0,
+      "voice": "落ち着いた解説調",
+      "auto_fixes": 1,
+      "related": [
+        "../../../products/interior/decori-10000575/",
+        "../../../products/interior/dondon-10001586/",
+        "../../../products/living/t-interior-10000113/",
+        "../../../products/living/t-interior-10000256/"
+      ],
+      "review_changes": 1
+    },
+    "marketjapan:10000040": {
+      "item_code": "marketjapan:10000040",
+      "slug": "marketjapan-10000040",
+      "item_name": "■先着30名限定 3.000円OFFクーポン配布中■ ルームランナー MAX16km/h アプリ連携 kinomap zwift ランニングマシン ウォーキングマシン ランニングマシーン トレッドミル ルームランナ ランニングましーん家庭用 ホームジム 健康器具 家庭用 静音 電動 折り畳み 高齢者",
+      "display_name": "ルームランナー MAX16km/h アプリ連携 kinomap zwift ランニングマシン",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00sc6qo.dogkm9b3.g00sc6qo.dogknb3c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarketjapan%2Fbw-rr16%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmarketjapan%2Fi%2F10000040%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00sc6qo.dogkm9b3.g00sc6qo.dogknb3c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarketjapan%2Fbw-rr16%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "sports-outdoor",
+      "category_label": "スポーツ・アウトドア",
+      "keyword": "",
+      "product_type": "ルームランナー",
+      "keywords": [
+        "ルームランナー",
+        "ランニングマシン",
+        "トレッドミル",
+        "アプリ連携",
+        "家庭用",
+        "静音"
+      ],
+      "related_needs": [
+        "防音マット",
+        "トレーニングシューズ",
+        "ヨガマット",
+        "プロテイン"
+      ],
+      "primary_score": 60.3,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 11.9,
+        "rating": 6.4,
+        "price": 7,
+        "images": 10,
+        "specificity": 10,
+        "trend_bonus": 4.0,
+        "rank": 59
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 8,
+        "lp_fit": 4
+      },
+      "final_score": 84.3,
+      "lp_path": "products/sports-outdoor/marketjapan-10000040/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/sports-outdoor/marketjapan-10000040/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/marketjapan/cabinet/12884245/bw-srm16_thum.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/marketjapan/cabinet/bw-srm16_slider.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "室内でウォーキングしたい人に MAX16km/hルームランナーの仕様と特徴",
+      "status": "published",
+      "created_at": "2027-01-02T10:03:57+09:00",
+      "updated_at": "2027-01-02T10:03:57+09:00",
+      "last_checked_at": "2027-01-02T10:03:57+09:00",
+      "fail_count": 0,
+      "voice": "暮らしの場面から入る描写調",
+      "auto_fixes": 3,
+      "related": [
+        "../../../products/sports-outdoor/speed-10022288/",
+        "../../../products/sports-outdoor/verifyst-10000000/",
+        "../../../products/baby/carino-carino-10000044/",
+        "../../../products/baby/soyott-camp-10000031/"
+      ],
+      "review_changes": 3
+    },
+    "senriya4129:10000019": {
+      "item_code": "senriya4129:10000019",
+      "slug": "senriya4129-10000019",
+      "item_name": "お正月 お年賀 肉 お肉 牛肉 和牛 高級肉 最高級 柔らかい すき焼き しゃぶしゃぶ 鍋 お鍋 ギフト 贈答 お祝い お取り寄せ 通販 特選 A5ランク 松阪牛 肩ロース 300～900g 最強配送",
+      "display_name": "お正月 お年賀 肉 お肉 牛肉 和牛 高級肉 最高級 柔らかい すき焼き",
+      "item_url": "https://hb.afl.rakuten.co.jp/hgc/g00u97oo.dogkm950.g00u97oo.dogkn69f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsenriya4129%2Fmatsusakaushi-kataloin300%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsenriya4129%2Fi%2F10000019%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "affiliate_url": "https://hb.afl.rakuten.co.jp/hgc/g00u97oo.dogkm950.g00u97oo.dogkn69f/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsenriya4129%2Fmatsusakaushi-kataloin300%2F&rafcid=wsc_i_ra_b15e91aa-1ad4-46cc-bfe8-d22fd6af9080",
+      "category": "food",
+      "category_label": "食品・飲料",
+      "keyword": "",
+      "product_type": "牛肉",
+      "keywords": [
+        "松阪牛",
+        "A5ランク",
+        "肩ロース",
+        "すき焼き",
+        "しゃぶしゃぶ",
+        "ギフト"
+      ],
+      "related_needs": [
+        "すき焼き用鍋",
+        "高級ポン酢",
+        "牛肉のカタログギフト"
+      ],
+      "primary_score": 60.2,
+      "score_detail": {
+        "info": 15.0,
+        "reviews": 7.5,
+        "rating": 9.0,
+        "price": 10,
+        "images": 10,
+        "specificity": 8.7,
+        "trend_bonus": 4.0,
+        "rank": 52
+      },
+      "ai_scores": {
+        "problem_solving": 12,
+        "target_clarity": 9,
+        "lp_fit": 4
+      },
+      "final_score": 85.2,
+      "lp_path": "products/food/senriya4129-10000019/index.html",
+      "lp_url": "https://aisakahikaru.github.io/aisaka/products/food/senriya4129-10000019/",
+      "images": [
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/senriya4129/cabinet/syabusyabu01/matsu-loin300-00.jpg?_ex=128x128",
+        "https://thumbnail.image.rakuten.co.jp/@0_mall/senriya4129/cabinet/syabusyabu01/matsu-loin300-01.jpg?_ex=128x128"
+      ],
+      "image_count": 2,
+      "title": "A5ランク松阪牛肩ロースのすき焼き・しゃぶしゃぶ肉",
+      "status": "published",
+      "created_at": "2027-01-02T10:04:15+09:00",
+      "updated_at": "2027-01-02T10:04:15+09:00",
+      "last_checked_at": "2027-01-02T10:04:15+09:00",
+      "fail_count": 0,
+      "voice": "落ち着いた解説調",
+      "auto_fixes": 1,
+      "related": [
+        "../../../products/food/auc-oniku-hirai-10000080/",
+        "../../../products/food/1129saisonb-10000102/",
+        "../../../products/food/kouragumi-10001133/",
+        "../../../products/food/katumeshitei-10000066/"
+      ],
+      "review_changes": 1
     }
   },
   "state": {
     "next_category": 4,
     "next_ranking_source": 0,
     "gemini_calls": {
-      "2026-12-26": 45,
       "2026-12-27": 30,
       "2026-12-28": 41,
       "2026-12-29": 32,
       "2026-12-30": 44,
       "2026-12-31": 31,
-      "2027-01-01": 32
+      "2027-01-01": 32,
+      "2027-01-02": 31
     }
   }
 }
